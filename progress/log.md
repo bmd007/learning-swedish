@@ -460,3 +460,9 @@
 - Results file for 070 not committed (private official test); feedback committed.
 - 059 re-voice finished (agent died on auth after building audio): mostly standard casts, 7/21 clips with noise ≤ 0.25.
 - **Next step:** 059; 036 oral mock; 071/072 dress rehearsal.
+
+## 2026-11-29 – Graded 046 (17/17, speak pass A2+/B1) and 050 (11/11)
+
+- 046 Del 3 speak: all 5 bullets incl. other side + question back (new). Weak: bisats word order (*att det är inte*, *undrar vad är*), *väg*=sätt, *olika böckerna*.
+- 050: object pronouns first try 8/11, final 11/11.
+- **Next step:** 059 listening mock, 065 reading Del 4, 036 oral mock.

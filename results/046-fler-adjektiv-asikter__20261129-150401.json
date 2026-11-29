@@ -1,0 +1,298 @@
+{
+  "lessonId": "046-fler-adjektiv-asikter",
+  "attemptId": "2026-11-29T13-51-32-405Z",
+  "final": true,
+  "mode": "practice",
+  "startedAt": "2026-11-29T13:51:33.780Z",
+  "finishedAt": "2026-11-29T14:04:01.027Z",
+  "durationMin": 12,
+  "currentSection": null,
+  "sectionMinutes": {
+    "ord": 2.8,
+    "betyder": 3.2,
+    "motsatser": 0.6,
+    "lyssna": 1.8,
+    "tala": 4
+  },
+  "audioPlays": {
+    "a1": 2,
+    "t1a": 1
+  },
+  "firstTry": {
+    "m1": false,
+    "m2": true,
+    "m3": true,
+    "m4": true,
+    "m5": true,
+    "m6": true,
+    "m7": true,
+    "m8": true,
+    "o1": true,
+    "o2": true,
+    "o3": true,
+    "o4": true,
+    "o5": false,
+    "o6": true,
+    "h3": true,
+    "h1": true,
+    "h2": true
+  },
+  "flags": [],
+  "score": {
+    "betyder": {
+      "correct": 8,
+      "total": 8
+    },
+    "motsatser": {
+      "correct": 6,
+      "total": 6
+    },
+    "lyssna": {
+      "correct": 3,
+      "total": 3
+    }
+  },
+  "items": [
+    {
+      "id": "m1",
+      "section": "betyder",
+      "type": "mcq",
+      "tags": [
+        "ordförråd.adjektiv",
+        "ordförråd.rivstart"
+      ],
+      "prompt": "Alla vet att man ska stanna vid rött ljus. Det är en helt ___ regel.",
+      "given": "självklar",
+      "expected": "självklar",
+      "correct": true
+    },
+    {
+      "id": "m2",
+      "section": "betyder",
+      "type": "mcq",
+      "tags": [
+        "ordförråd.adjektiv",
+        "ordförråd.rivstart"
+      ],
+      "prompt": "Det är ___ att köpa en ny telefon varje år. Den gamla fungerar ju bra.",
+      "given": "onödigt",
+      "expected": "onödigt",
+      "correct": true
+    },
+    {
+      "id": "m3",
+      "section": "betyder",
+      "type": "mcq",
+      "tags": [
+        "ordförråd.adjektiv",
+        "ordförråd.rivstart"
+      ],
+      "prompt": "Läraren ger bara bra betyg till sina favoriter. Hon är ___.",
+      "given": "orättvis",
+      "expected": "orättvis",
+      "correct": true
+    },
+    {
+      "id": "m4",
+      "section": "betyder",
+      "type": "mcq",
+      "tags": [
+        "ordförråd.adjektiv",
+        "ordförråd.rivstart"
+      ],
+      "prompt": "Rökning är ___ för hälsan. Man kan få cancer.",
+      "given": "skadlig",
+      "expected": "skadlig",
+      "correct": true
+    },
+    {
+      "id": "m5",
+      "section": "betyder",
+      "type": "mcq",
+      "tags": [
+        "ordförråd.adjektiv",
+        "ordförråd.rivstart"
+      ],
+      "prompt": "Den nya appen är mycket ___. Jag gör på fem minuter det som tog en timme förut.",
+      "given": "effektiv",
+      "expected": "effektiv",
+      "correct": true
+    },
+    {
+      "id": "m6",
+      "section": "betyder",
+      "type": "mcq",
+      "tags": [
+        "ordförråd.adjektiv",
+        "ordförråd.rivstart"
+      ],
+      "prompt": "Jag tycker att det är ___ att hjälpa andra. Man känner att man gör nytta.",
+      "given": "meningsfullt",
+      "expected": "meningsfullt",
+      "correct": true
+    },
+    {
+      "id": "m7",
+      "section": "betyder",
+      "type": "mcq",
+      "tags": [
+        "ordförråd.adjektiv",
+        "ordförråd.rivstart"
+      ],
+      "prompt": "Det är ___ att lära sig svenska på en dag. Det tar flera år.",
+      "given": "omöjligt",
+      "expected": "omöjligt",
+      "correct": true
+    },
+    {
+      "id": "m8",
+      "section": "betyder",
+      "type": "mcq",
+      "tags": [
+        "ordförråd.adjektiv",
+        "ordförråd.rivstart"
+      ],
+      "prompt": "Det här är ett ___ problem. Vi måste lösa det nu.",
+      "given": "allvarligt",
+      "expected": "allvarligt",
+      "correct": true
+    },
+    {
+      "id": "o1",
+      "section": "motsatser",
+      "type": "select",
+      "tags": [
+        "ordförråd.adjektiv",
+        "ordförråd.rivstart"
+      ],
+      "prompt": "möjlig",
+      "given": "omöjlig",
+      "expected": "omöjlig",
+      "correct": true
+    },
+    {
+      "id": "o2",
+      "section": "motsatser",
+      "type": "select",
+      "tags": [
+        "ordförråd.adjektiv",
+        "ordförråd.rivstart"
+      ],
+      "prompt": "positiv",
+      "given": "negativ",
+      "expected": "negativ",
+      "correct": true
+    },
+    {
+      "id": "o3",
+      "section": "motsatser",
+      "type": "select",
+      "tags": [
+        "ordförråd.adjektiv",
+        "ordförråd.rivstart"
+      ],
+      "prompt": "rättvis",
+      "given": "orättvis",
+      "expected": "orättvis",
+      "correct": true
+    },
+    {
+      "id": "o4",
+      "section": "motsatser",
+      "type": "select",
+      "tags": [
+        "ordförråd.adjektiv",
+        "ordförråd.rivstart"
+      ],
+      "prompt": "onödig",
+      "given": "nödvändig",
+      "expected": "nödvändig",
+      "correct": true
+    },
+    {
+      "id": "o5",
+      "section": "motsatser",
+      "type": "select",
+      "tags": [
+        "ordförråd.adjektiv",
+        "ordförråd.rivstart"
+      ],
+      "prompt": "skadlig",
+      "given": "nyttig",
+      "expected": "nyttig",
+      "correct": true
+    },
+    {
+      "id": "o6",
+      "section": "motsatser",
+      "type": "select",
+      "tags": [
+        "ordförråd.adjektiv",
+        "ordförråd.rivstart"
+      ],
+      "prompt": "vettig",
+      "given": "dum",
+      "expected": "dum",
+      "correct": true
+    },
+    {
+      "id": "h1",
+      "section": "lyssna",
+      "type": "mcq",
+      "tags": [
+        "hör.detalj",
+        "ordförråd.adjektiv"
+      ],
+      "prompt": "Hur beskriver Amir läxor där man bara skriver av en text?",
+      "given": "Onödiga",
+      "expected": "Onödiga",
+      "correct": true
+    },
+    {
+      "id": "h2",
+      "section": "lyssna",
+      "type": "mcq",
+      "tags": [
+        "hör.detalj",
+        "ordförråd.adjektiv"
+      ],
+      "prompt": "Hur beskriver Amir att läsa en bok som läxa?",
+      "given": "Värdefullt och effektivt",
+      "expected": "Värdefullt och effektivt",
+      "correct": true
+    },
+    {
+      "id": "h3",
+      "section": "lyssna",
+      "type": "mcq",
+      "tags": [
+        "hör.detalj",
+        "ordförråd.adjektiv"
+      ],
+      "prompt": "Hur beskriver Amir läxhjälp i skolan?",
+      "given": "En vettig lösning",
+      "expected": "En vettig lösning",
+      "correct": true
+    },
+    {
+      "id": "t1",
+      "section": "tala",
+      "type": "speak",
+      "tags": [
+        "tal.argumentera",
+        "tal.interaktion",
+        "ordförråd.adjektiv"
+      ],
+      "prompt": "Del 3 – Mobilen i skolan",
+      "given": {
+        "recording": "046-fler-adjektiv-asikter__t1__20261129-150358.webm",
+        "transcript": "Jag tycker att det är inte så bra att ha mobiltelefonen i skola  men kan använda mobilen  hemma  men på skola man måste fokusera på skolan måste man fokusera på  kursen och lyssna to läraren där viktig  att man  har  allt fokus  på  kursen  jag använder min mobiltelefonen för mycket Tyvärr  jag undrar vad är en effektiv  väg  för mig för att sluta  använda mig min telefon  för mycket  när  absolut  onödig Jag kan också första om man säger där lugnt  at  Hitta informationen på mobil  i klass i skola  men  att hem hämta år hit men att hitta information från olika böckerna er en viktig sak for studentina  vad tycker du  om studenterna  vars  vet inte hur man kan hitta nya informationen från olika  bockarna eller  fråga från olika personer",
+        "seconds": 181
+      },
+      "expected": null,
+      "correct": null
+    }
+  ],
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+  "savedAt": "2026-11-29T15:04:01"
+}

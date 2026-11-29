@@ -79,3 +79,5 @@ Format: `tag` – count wrong / count seen – examples (lesson id)
 - `hör.detalj` (058 q11) – *Var är konserten om vädret är dåligt?* → wrote *vadret* (Kulturhuset); q18 *tape* (tejp: answer in Swedish).
 - `läs.mening-0` (070 official) – chose a same-topic sentence instead of 0: q27 (25), q30 (31 = home, not work). q24 16 for 14 (*redan på 40-talet* = tidigare).
 - `läs.matcha` (070 del 2) – 3/6: ignored one condition: q11 season (A nov–mars vs G juni–aug), q14 många platser (D one day), q15 money (G café trap vs B billig).
+- `ordföljd.bisats` (046 speak) – *att det är inte så bra* (inte är); *jag undrar vad är en effektiv väg* (vad som är; same as 032). `ord.val` *väg* for way (sätt), *studenter* (elever), *på skolan* (i). `substantiv.bestämd` *olika böckerna*, *nya informationen*.
+- `pronomen.objekt` (050 first try) – hon/han/ni for henne/honom/er. Final 11/11.

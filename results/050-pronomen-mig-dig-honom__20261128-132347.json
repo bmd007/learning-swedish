@@ -1,0 +1,179 @@
+{
+  "lessonId": "050-pronomen-mig-dig-honom",
+  "attemptId": "2026-11-28T12-19-42-511Z",
+  "final": true,
+  "mode": "practice",
+  "startedAt": "2026-11-28T12:19:44.056Z",
+  "finishedAt": "2026-11-28T12:23:47.952Z",
+  "durationMin": 4,
+  "currentSection": null,
+  "sectionMinutes": {
+    "monster": 0.5,
+    "fraser": 2.1,
+    "lyssna": 1.3,
+    "sammanfattning": 0.2
+  },
+  "audioPlays": {
+    "f1": 2,
+    "d1": 1
+  },
+  "firstTry": {
+    "g3": false,
+    "g5": false,
+    "g7": false,
+    "l3": true
+  },
+  "flags": [],
+  "score": {
+    "fraser": {
+      "correct": 8,
+      "total": 8
+    },
+    "lyssna": {
+      "correct": 2,
+      "total": 3
+    }
+  },
+  "items": [
+    {
+      "id": "g1",
+      "section": "fraser",
+      "type": "gap",
+      "tags": [
+        "pronomen.objekt"
+      ],
+      "prompt": "Kan du hjälpa ___?",
+      "given": "mig",
+      "expected": "mig",
+      "correct": true
+    },
+    {
+      "id": "g2",
+      "section": "fraser",
+      "type": "gap",
+      "tags": [
+        "pronomen.objekt"
+      ],
+      "prompt": "Jag ringer ___ sen.",
+      "given": "dig",
+      "expected": "dig",
+      "correct": true
+    },
+    {
+      "id": "g3",
+      "section": "fraser",
+      "type": "gap",
+      "tags": [
+        "pronomen.objekt"
+      ],
+      "prompt": "Hälsa ___ från mig!",
+      "given": "henne",
+      "expected": "henne",
+      "correct": true
+    },
+    {
+      "id": "g4",
+      "section": "fraser",
+      "type": "gap",
+      "tags": [
+        "pronomen.objekt"
+      ],
+      "prompt": "Kom med ___!",
+      "given": "oss",
+      "expected": "oss",
+      "correct": true
+    },
+    {
+      "id": "g5",
+      "section": "fraser",
+      "type": "gap",
+      "tags": [
+        "pronomen.objekt"
+      ],
+      "prompt": "Jag känner ___ inte.",
+      "given": "honom",
+      "expected": "honom",
+      "correct": true
+    },
+    {
+      "id": "g6",
+      "section": "fraser",
+      "type": "gap",
+      "tags": [
+        "pronomen.objekt"
+      ],
+      "prompt": "Jag ser ___ där borta.",
+      "given": "dem",
+      "expected": "dem",
+      "correct": true
+    },
+    {
+      "id": "g7",
+      "section": "fraser",
+      "type": "gap",
+      "tags": [
+        "pronomen.objekt"
+      ],
+      "prompt": "Vi har en present till ___.",
+      "given": "er",
+      "expected": "er",
+      "correct": true
+    },
+    {
+      "id": "g8",
+      "section": "fraser",
+      "type": "gap",
+      "tags": [
+        "pronomen.objekt"
+      ],
+      "prompt": "Vänta på ___! Jag kommer snart.",
+      "given": "mig",
+      "expected": "mig",
+      "correct": true
+    },
+    {
+      "id": "l1",
+      "section": "lyssna",
+      "type": "short",
+      "tags": [
+        "hör.detalj",
+        "pronomen.objekt"
+      ],
+      "prompt": "Vem ska Omar ringa?",
+      "given": "petter",
+      "expected": "peter",
+      "correct": false,
+      "teacherCheck": true
+    },
+    {
+      "id": "l2",
+      "section": "lyssna",
+      "type": "short",
+      "tags": [
+        "hör.detalj",
+        "pronomen.objekt"
+      ],
+      "prompt": "När ska Omar ringa honom?",
+      "given": "i morgon",
+      "expected": "i morgon",
+      "correct": true,
+      "teacherCheck": true
+    },
+    {
+      "id": "l3",
+      "section": "lyssna",
+      "type": "short",
+      "tags": [
+        "hör.detalj",
+        "pronomen.objekt"
+      ],
+      "prompt": "Hur dags ska de träffas på lördag?",
+      "given": "klockan 9",
+      "expected": "nio",
+      "correct": true,
+      "teacherCheck": true
+    }
+  ],
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+  "savedAt": "2026-11-28T13:23:47"
+}
