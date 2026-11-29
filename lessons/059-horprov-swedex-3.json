@@ -32,7 +32,7 @@
       "speakers": {
        "Röst": {
         "voice": "f",
-        "cast": "nst-f28-goteborg-329"
+        "cast": "nok-f-03"
        }
       },
       "script": [
@@ -88,11 +88,11 @@
         "text": "Hej, det här är Mia från förskolan Björken. Det gäller Noa. I morgon åker vi på utflykt till skogen, så han behöver regnkläder, stövlar och matsäck. Frukt får han inte ta med, för det har vi redan. Och så samlas vi klockan nio, inte halv nio som vanligt, så var gärna lite i tid. Okej, det var allt. Tack, hej då!"
        }
       ],
+      "context": "Telefonmeddelande",
       "noise": {
        "sound": "kids",
-       "level": 0.3
-      },
-      "context": "Telefonmeddelande"
+       "level": 0.25
+      }
      },
      "items": [
       {
@@ -125,7 +125,7 @@
       "speakers": {
        "Röst": {
         "voice": "f",
-        "cast": "nst-f41-ostra-sydsverige-424"
+        "cast": "nst-f52-ostergotland-792"
        }
       },
       "script": [
@@ -167,7 +167,7 @@
       "speakers": {
        "Röst": {
         "voice": "m",
-        "cast": "nst-m61-vastsverige-921"
+        "cast": "nst-m30-stockholm-624"
        }
       },
       "script": [
@@ -209,7 +209,7 @@
       "speakers": {
        "Röst": {
         "voice": "m",
-        "cast": "nst-m57-norrland-602"
+        "cast": "nst-m43-stockholm-236"
        }
       },
       "script": [
@@ -218,10 +218,6 @@
         "text": "Hej, det här är Peter på Cykelverkstan. Din cykel är klar. Det blev sexhundrafemtio kronor, med nya bromsar och en ny kedja. Du kan hämta den när som helst, men vi stänger klockan sex i dag. Hej då!"
        }
       ],
-      "noise": {
-       "sound": "car",
-       "level": 0.3
-      },
       "context": "Telefonmeddelande"
      },
      "items": [
@@ -264,11 +260,11 @@
         "text": "Hej, det är Oskar. Vi skulle ju ses vid Folkets hus klockan sju, men jag såg att det är stängt i kväll. Vi kan ses utanför biblioteket i stället … nej, där är det massa folk. Vi tar fontänen på torget, där brukar det vara lugnt. Jag står där från kvart i sju. Ring om du inte hittar mig."
        }
       ],
+      "context": "Telefonmeddelande",
       "noise": {
        "sound": "cafe",
-       "level": 0.3
-      },
-      "context": "Telefonmeddelande"
+       "level": 0.2
+      }
      },
      "items": [
       {
@@ -311,7 +307,7 @@
       "speakers": {
        "Britt": {
         "voice": "f",
-        "cast": "nst-f68-dalarna-241"
+        "cast": "nok-f-00"
        }
       },
       "script": [
@@ -320,10 +316,6 @@
         "text": "Hej Gunnar, det är Britt i trean. Jag ska åka till min dotter i Malmö och blir borta i tre veckor. Kan du vattna blommorna? Jag trodde först att jag skulle åka på söndag, men jag fick en tidigare biljett, så nu åker jag redan i övermorgon, alltså på lördag. Flyget går väldigt tidigt, klockan sex, så jag lägger nyckeln i din brevlåda på fredag kväll. Tack så mycket, hej!"
        }
       ],
-      "noise": {
-       "sound": "kitchen",
-       "level": 0.3
-      },
       "context": "Telefonmeddelande"
      },
      "items": [
@@ -370,7 +362,11 @@
         "text": "Och nu en trafikuppdatering. På E fyra söderut vid Södertälje har en lastbil vält, och bara ett körfält är öppet. För en timme sedan var det tre kilometer kö, men nu har den växt och är fem kilometer lång. Räkna med att resan tar ungefär tjugo minuter längre än vanligt. Du som kan, åk tåg i stället. Nästa trafikrapport kommer klockan tolv."
        }
       ],
-      "context": "Radio"
+      "context": "Radio",
+      "noise": {
+       "sound": "traffic",
+       "level": 0.2
+      }
      },
      "items": [
       {
@@ -403,7 +399,7 @@
       "speakers": {
        "Linus": {
         "voice": "m",
-        "cast": "nst-m19-dalarna-145"
+        "cast": "nok-m-05"
        }
       },
       "script": [
@@ -412,10 +408,6 @@
         "text": "Hej Maria, det är Linus. Jag sitter i bilen och är försenad till mötet. Det börjar klockan nio, men jag är där halv tio, kanske tio. Jag fick ett mejl om att mötet inte är i sal Orion, utan i sal Vega, så kolla på dörren. Och kan du ta med projektorn? Den ligger i skåpet. Tack, vi ses!"
        }
       ],
-      "noise": {
-       "sound": "car",
-       "level": 0.3
-      },
       "context": "Telefonmeddelande"
      },
      "items": [
@@ -489,7 +481,7 @@
       "speakers": {
        "Reporter": {
         "voice": "m",
-        "cast": "nst-m48-ostra-sydsverige-443"
+        "cast": "nok-m-02"
        }
       },
       "script": [
@@ -528,7 +520,7 @@
       "speakers": {
        "Röst": {
         "voice": "f",
-        "cast": "nst-f51-vastergotland-514"
+        "cast": "nst-f63-stockholm-226"
        }
       },
       "script": [
@@ -585,11 +577,11 @@
       "speakers": {
        "Gunilla": {
         "voice": "f",
-        "cast": "nst-f53-vastra-sydsverige-449"
+        "cast": "nst-f47-mellansverige-080"
        },
        "Ola": {
         "voice": "m",
-        "cast": "nst-m29-ostra-sydsverige-x94"
+        "cast": "nst-m19-mellansverige-745"
        }
       },
       "script": [
@@ -654,10 +646,6 @@
         "text": "Tack Ola, du är bäst!"
        }
       ],
-      "noise": {
-       "sound": "kids",
-       "level": 0.25
-      },
       "context": "Dialog mellan två grannar"
      },
      "items": [
@@ -1018,7 +1006,7 @@
        },
        "Lisbeth": {
         "voice": "f",
-        "cast": "nst-f63-ostra-sydsverige-451"
+        "cast": "nst-f30-mellansverige-x97"
        }
       },
       "script": [
@@ -1039,11 +1027,11 @@
         "text": "Ja, alltså, folk behöver inte ge mig nåt. Hellre en bra middag."
        }
       ],
+      "context": "Intervju",
       "noise": {
        "sound": "cafe",
-       "level": 0.3
-      },
-      "context": "Intervju"
+       "level": 0.25
+      }
      },
      "items": [
       {
@@ -1113,11 +1101,11 @@
         "text": "Ja, den ligger ju en bit bort, jag är bara trettiofyra. Men jag har faktiskt tänkt på det. Jag skulle vilja åka till Thailand med hela släkten, mina föräldrar, syskon och så. Jag har alltid velat se Bangkok. Min fru vill hellre ha en stor fest hemma, men jag är inte så festig av mig, så vi får se."
        }
       ],
+      "context": "Intervju",
       "noise": {
        "sound": "traffic",
-       "level": 0.3
-      },
-      "context": "Intervju"
+       "level": 0.25
+      }
      },
      "items": [
       {
@@ -1168,7 +1156,7 @@
        },
        "Elin": {
         "voice": "f",
-        "cast": "nst-f19-norrland-844",
+        "cast": "nst-f52-ostergotland-792",
         "rate": "+12%"
        }
       },
@@ -1182,11 +1170,11 @@
         "text": "Haha, femtio, det är ju typ hundra år bort! Men okej, jag vill nog ha en överraskningsfest. Jag vill inte planera nåt själv, kompisarna får fixa allt, bara jag slipper veta. Det enda är att jag inte vill ha tårta, jag tycker inte om det. Pizza är mycket bättre, tycker jag. Så pizza och sen dans!"
        }
       ],
+      "context": "Intervju",
       "noise": {
        "sound": "kids",
-       "level": 0.3
-      },
-      "context": "Intervju"
+       "level": 0.2
+      }
      },
      "items": [
       {
@@ -1237,7 +1225,7 @@
        },
        "Stig": {
         "voice": "m",
-        "cast": "nst-m77-vastra-sydsverige-889"
+        "cast": "nst-m43-stockholm-236"
        }
       },
       "script": [
@@ -1250,7 +1238,11 @@
         "text": "Jag fyller sjuttio nästa år, så femtio är länge sen. Men jag minns den dagen väl. Då åkte jag till fjällen med mina barn, vi åkte skidor hela veckan och lagade mat tillsammans på kvällarna. Det var det bästa kalaset jag haft. Sextio fyllde jag med stor fest i föreningshuset, men det var jobbigt och högljutt. Så om jag skulle göra om det skulle jag göra precis som i fjällen."
        }
       ],
-      "context": "Intervju"
+      "context": "Intervju",
+      "noise": {
+       "sound": "cafe",
+       "level": 0.2
+      }
      },
      "items": [
       {
