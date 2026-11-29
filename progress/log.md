@@ -451,3 +451,12 @@
   6–7 correction traps (official: few). 025 (clean edge voices) was 24/30. → 058 is not a fair level check.
 - 059 (untaken): lesson-author re-voicing it to mostly standard voices, noise on ~7/21 clips, none on number answers.
 - **Next step:** 059 after the re-voice; 036 oral mock; official 070–072 dress rehearsal 1–2 Dec.
+
+## 2026-11-29 – Graded 070 official Swedex reading model test: 22/30 = B1 (on the line)
+
+- Del 1 9/10, Del 2 3/6, Del 3 5/6, Del 4 5/8. All keys checked against the official facit: all match.
+- Learner asked about "Mening: 0" → it is in the official instruction (2 of 8 answers); our pre-065 tests lacked it.
+- Weak: Del 2 (one condition ignored per miss) and Del 4 zeros. 45 of 60 min used.
+- Results file for 070 not committed (private official test); feedback committed.
+- 059 re-voice finished (agent died on auth after building audio): mostly standard casts, 7/21 clips with noise ≤ 0.25.
+- **Next step:** 059; 036 oral mock; 071/072 dress rehearsal.

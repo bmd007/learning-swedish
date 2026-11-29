@@ -77,3 +77,5 @@ Format: `tag` – count wrong / count seen – examples (lesson id)
 - `hör.korrigering` (058) – took the first-said item instead of the correction: q2 måndag (skulle ha varit → inte förrän torsdag), q8 500/700 (nej förlåt, fyrahundra), q14 fem (flyttad till sex), q3 blommor (har jag redan), q4 jackan (plånboken), q30 cyklar hela vintern (bussen när halt → Fel). 6 of 9 misses. NB 058 had far more such traps than the official sample.
 - `hör.tid` (058 q10) – *tisdag … i övermorgon* → onsdag (torsdag). Second time (028 q18).
 - `hör.detalj` (058 q11) – *Var är konserten om vädret är dåligt?* → wrote *vadret* (Kulturhuset); q18 *tape* (tejp: answer in Swedish).
+- `läs.mening-0` (070 official) – chose a same-topic sentence instead of 0: q27 (25), q30 (31 = home, not work). q24 16 for 14 (*redan på 40-talet* = tidigare).
+- `läs.matcha` (070 del 2) – 3/6: ignored one condition: q11 season (A nov–mars vs G juni–aug), q14 många platser (D one day), q15 money (G café trap vs B billig).
