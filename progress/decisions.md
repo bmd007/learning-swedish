@@ -236,3 +236,9 @@ Newest first. Write down anything that changes the plan, a preference, or a fact
 - → Exam mocks: ≥ 80% standard voices (Stockholm/Mellansverige/Östergötland/NOK), max 2–3 mild regional, none on
   number answers; noise on ≤ 1/3 of clips, never on number answers; correction traps ≤ 2–3 per test.
   Regional accents belong in practice lessons (like 027), not in level checks.
+
+## 2026-11-29 – Official reading sample harder than our mocks
+- Learner after 070 (official Swedex A2B1 reading model test, 22/30): "required more focus, slightly harder than expected".
+- 070 is now used up as a calibration test (no unseen official reading test left).
+- → Reading practice before 4 Dec: Del 2 (all conditions must fit; one trap word per person) and Del 4 with ~2 zeros in 8 (065).
+  New reading mocks must match 070 in text length, paraphrase strength and trap types, not be easier.
