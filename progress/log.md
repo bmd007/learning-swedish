@@ -501,3 +501,12 @@
 - Audio queue (Chatterbox + check_tts + paper track) running: 078, 079, then 080, 081. Logs /tmp/pe/queue-*.log.
 - **Next step:** learner prints and takes them on paper; check audio queue result; grade paper results (mode "paper").
 - 2026-11-30 18:44: audio queue done. Paper tracks: 059 (29.3 min), 078 (29.1), 079 (29.1), 080 (30.0), 081 (28.6); check_tts no failures. Edge fallback build failed (not needed: app and tracks use materials/tts).
+
+## 2026-11-30 – hiss fix in listening audio
+- Learner heard "blowing into the mic" sounds in paper listening test 3. Cause: Chatterbox breath/hiss with no
+  words (059 a3 had ~6 s). Whisper check compared only text. Fix in `tools/human_voice.py`: `scan()` finds loud
+  stretches without words; edges get trimmed, takes with hiss inside get re-made; old cached takes are re-checked once
+  (`materials/tts/.cache/checked.txt`).
+- Rebuilt 059, 078–081 + examiner lines + paper tracks (29.0 / 28.4 / 28.7 / 29.5 / 28.2 min). check_tts all ok.
+  Lessons in the app get checked the next time their audio is built.
+- Next step: grade paper results when they come in; 036 oral mock; 071/072 dress rehearsal before 2026-12-04.
