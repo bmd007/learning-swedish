@@ -474,3 +474,10 @@
   Del 2 salient-word traps (q11 café, q12 age, q14 matematik); Del 1 three vs five days (q5); Del 3 reversal (q18).
 - All 30 keys re-checked by Claude against the texts: correct.
 - **Next step:** 059, 068, 065, 036.
+
+## 2026-11-30 – Graded 068 reading mock: 27/30 B1
+
+- Del 1 10/10, Del 2 4/6, Del 3 5/6, Del 4 8/8 (zeros + time paraphrase right). 41 of 60 min.
+- Misses: Del 2 salient-word trap ×2 (café, matematik), headline q20 (opposite of text).
+- Learner: "a little easier than 070; paid more attention; missed some from impatience". → Next reading mock: Del 2 harder (more key-word ads), use full time.
+- **Next step:** short Del 2 matching drill (condition checklist), 059, 065, 036.

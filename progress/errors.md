@@ -81,3 +81,6 @@ Format: `tag` – count wrong / count seen – examples (lesson id)
 - `läs.matcha` (070 del 2) – 3/6: ignored one condition: q11 season (A nov–mars vs G juni–aug), q14 många platser (D one day), q15 money (G café trap vs B billig).
 - `ordföljd.bisats` (046 speak) – *att det är inte så bra* (inte är); *jag undrar vad är en effektiv väg* (vad som är; same as 032). `ord.val` *väg* for way (sätt), *studenter* (elever), *på skolan* (i). `substantiv.bestämd` *olika böckerna*, *nya informationen*.
 - `pronomen.objekt` (050 first try) – hon/han/ni for henne/honom/er. Final 11/11.
+- `läs.matcha` (068 del 2) – same salient-word trap again: q11 *kafé* → A (weekends + summer only; she studies weekends, wants long-term), q14 *matematik* → D (teenagers, afternoons vs vuxna, en kväll). 3rd + 4th+5th miss of this type (070: 3). Only 6.6 min on Del 2, 19 min left over.
+- `läs.huvudtanke` (068 q20) – chose *Kortare arbetsdagar*, text says *längre, inte kortare*; main idea = loneliness.
+- `läs.mening-0` (068) – 8/8 Del 4 incl. both zeros. Fixed for now.

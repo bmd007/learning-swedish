@@ -1,0 +1,424 @@
+{
+  "lessonId": "068-lasprov-swedex-2",
+  "attemptId": "2026-11-30T11-43-53-548Z",
+  "final": true,
+  "mode": "exam",
+  "startedAt": "2026-11-30T11:43:54.959Z",
+  "finishedAt": "2026-11-30T12:24:46.689Z",
+  "durationMin": 41,
+  "timeLimitMin": 60,
+  "overtime": false,
+  "currentSection": null,
+  "sectionMinutes": {
+    "del1": 8.1,
+    "del2": 6.6,
+    "del3": 12.1,
+    "del4": 14.1
+  },
+  "audioPlays": {},
+  "firstTry": {},
+  "flags": [
+    "l12",
+    "l18",
+    "l26",
+    "l29"
+  ],
+  "score": {
+    "del1": {
+      "correct": 10,
+      "total": 10
+    },
+    "del2": {
+      "correct": 4,
+      "total": 6
+    },
+    "del3": {
+      "correct": 5,
+      "total": 6
+    },
+    "del4": {
+      "correct": 8,
+      "total": 8
+    }
+  },
+  "items": [
+    {
+      "id": "l1",
+      "section": "del1",
+      "type": "mcq",
+      "tags": [
+        "läs.janej"
+      ],
+      "prompt": "Maja och Tomas har bott i huset i många år.",
+      "given": "Nej",
+      "expected": "Nej",
+      "correct": true
+    },
+    {
+      "id": "l2",
+      "section": "del1",
+      "type": "mcq",
+      "tags": [
+        "läs.janej",
+        "läs.synonym"
+      ],
+      "prompt": "Huset måste renoveras.",
+      "given": "Ja",
+      "expected": "Ja",
+      "correct": true
+    },
+    {
+      "id": "l3",
+      "section": "del1",
+      "type": "mcq",
+      "tags": [
+        "läs.janej",
+        "läs.slutsats"
+      ],
+      "prompt": "Maja är ledig från jobbet några dagar i veckan.",
+      "given": "Ja",
+      "expected": "Ja",
+      "correct": true
+    },
+    {
+      "id": "l4",
+      "section": "del1",
+      "type": "mcq",
+      "tags": [
+        "läs.janej"
+      ],
+      "prompt": "Daniel kan låna stövlar av Maja och Tomas.",
+      "given": "Nej",
+      "expected": "Nej",
+      "correct": true
+    },
+    {
+      "id": "l5",
+      "section": "del1",
+      "type": "mcq",
+      "tags": [
+        "läs.janej",
+        "läs.detalj"
+      ],
+      "prompt": "Skördefesten är fem dagar lång.",
+      "given": "Nej",
+      "expected": "Nej",
+      "correct": true
+    },
+    {
+      "id": "l6",
+      "section": "del1",
+      "type": "mcq",
+      "tags": [
+        "läs.janej"
+      ],
+      "prompt": "På festen kan man köpa mat från bönder i området.",
+      "given": "Ja",
+      "expected": "Ja",
+      "correct": true
+    },
+    {
+      "id": "l7",
+      "section": "del1",
+      "type": "mcq",
+      "tags": [
+        "läs.janej",
+        "läs.detalj"
+      ],
+      "prompt": "Man måste betala för att komma in på festen.",
+      "given": "Nej",
+      "expected": "Nej",
+      "correct": true
+    },
+    {
+      "id": "l8",
+      "section": "del1",
+      "type": "mcq",
+      "tags": [
+        "läs.janej"
+      ],
+      "prompt": "Man kan hyra cykel hos Sjöhaga Kanot & Cykel hela året.",
+      "given": "Nej",
+      "expected": "Nej",
+      "correct": true
+    },
+    {
+      "id": "l9",
+      "section": "del1",
+      "type": "mcq",
+      "tags": [
+        "läs.janej",
+        "läs.synonym"
+      ],
+      "prompt": "Man måste boka plats på nybörjarkursen i förväg.",
+      "given": "Ja",
+      "expected": "Ja",
+      "correct": true
+    },
+    {
+      "id": "l10",
+      "section": "del1",
+      "type": "mcq",
+      "tags": [
+        "läs.janej",
+        "läs.synonym"
+      ],
+      "prompt": "Det går att gå en kortare promenad än hela Sjöleden.",
+      "given": "Ja",
+      "expected": "Ja",
+      "correct": true
+    },
+    {
+      "id": "l11",
+      "section": "del2",
+      "type": "select",
+      "tags": [
+        "läs.matcha"
+      ],
+      "prompt": "Leila har arbetat på ett kafé i Teheran och vill gärna göra något liknande i Sverige. Hon läser svenska på lördagar och söndagar. Hon söker ett jobb som hon kan ha länge.",
+      "given": "A.",
+      "expected": "H.",
+      "correct": false
+    },
+    {
+      "id": "l12",
+      "section": "del2",
+      "type": "select",
+      "tags": [
+        "läs.matcha"
+      ],
+      "prompt": "Elsa är 17 år och går på gymnasiet. Hon vill tjäna pengar under sommarlovet. Hon talar flera språk och tycker om att hjälpa människor.",
+      "given": "B.",
+      "expected": "B.",
+      "correct": true
+    },
+    {
+      "id": "l13",
+      "section": "del2",
+      "type": "select",
+      "tags": [
+        "läs.matcha"
+      ],
+      "prompt": "Omid jobbar natt på ett lager och sover på förmiddagen. Runt lunch är han ledig. Han tycker om djur och vill gärna röra på sig mer.",
+      "given": "C.",
+      "expected": "C.",
+      "correct": true
+    },
+    {
+      "id": "l14",
+      "section": "del2",
+      "type": "select",
+      "tags": [
+        "läs.matcha"
+      ],
+      "prompt": "Sofia har undervisat i matematik i trettio år och är nu pensionär. Hon saknar att undervisa men vill bara arbeta en kväll i veckan. Hon tycker bäst om att arbeta med vuxna.",
+      "given": "D.",
+      "expected": "G.",
+      "correct": false
+    },
+    {
+      "id": "l15",
+      "section": "del2",
+      "type": "select",
+      "tags": [
+        "läs.matcha"
+      ],
+      "prompt": "Ahmed läser till sjuksköterska och har sommarlov från juni till slutet av augusti. Han har körkort och vill gärna arbeta med gamla människor.",
+      "given": "E.",
+      "expected": "E.",
+      "correct": true
+    },
+    {
+      "id": "l16",
+      "section": "del2",
+      "type": "select",
+      "tags": [
+        "läs.matcha"
+      ],
+      "prompt": "Jonas studerar på universitetet och har föreläsningar från klockan nio varje vardag. Han vill jobba innan han åker till universitetet och få lite motion samtidigt.",
+      "given": "F.",
+      "expected": "F.",
+      "correct": true
+    },
+    {
+      "id": "l17",
+      "section": "del3",
+      "type": "mcq",
+      "tags": [
+        "läs.detalj"
+      ],
+      "prompt": "När skribenten började arbeta hemma trodde hon att hon skulle…",
+      "given": "…få mer tid över till annat än jobbet.",
+      "expected": "…få mer tid över till annat än jobbet.",
+      "correct": true
+    },
+    {
+      "id": "l18",
+      "section": "del3",
+      "type": "mcq",
+      "tags": [
+        "läs.slutsats"
+      ],
+      "prompt": "Vad tycker skribenten i dag om resan till jobbet?",
+      "given": "Den hjälpte henne att skilja på arbete och fritid.",
+      "expected": "Den hjälpte henne att skilja på arbete och fritid.",
+      "correct": true
+    },
+    {
+      "id": "l19",
+      "section": "del3",
+      "type": "mcq",
+      "tags": [
+        "läs.detalj"
+      ],
+      "prompt": "Vad föreslår skribenten?",
+      "given": "Att gruppen ska ha gemensamma kontorsdagar.",
+      "expected": "Att gruppen ska ha gemensamma kontorsdagar.",
+      "correct": true
+    },
+    {
+      "id": "l20",
+      "section": "del3",
+      "type": "mcq",
+      "tags": [
+        "läs.huvudtanke"
+      ],
+      "prompt": "Vilket alternativ passar som rubrik för texten från Saknar fikarummet?",
+      "given": "Kortare arbetsdagar.",
+      "expected": "Ensam vid köksbordet.",
+      "correct": false
+    },
+    {
+      "id": "l21",
+      "section": "del3",
+      "type": "mcq",
+      "tags": [
+        "läs.slutsats"
+      ],
+      "prompt": "Trött fotgängare tycker att…",
+      "given": "…det behövs bestämda platser där man ställer cyklarna.",
+      "expected": "…det behövs bestämda platser där man ställer cyklarna.",
+      "correct": true
+    },
+    {
+      "id": "l22",
+      "section": "del3",
+      "type": "mcq",
+      "tags": [
+        "läs.huvudtanke"
+      ],
+      "prompt": "Vilket alternativ passar som rubrik för texten från Trött fotgängare?",
+      "given": "Ordning på trottoaren.",
+      "expected": "Ordning på trottoaren.",
+      "correct": true
+    },
+    {
+      "id": "l23",
+      "section": "del4",
+      "type": "select",
+      "tags": [
+        "läs.synonym",
+        "läs.del4"
+      ],
+      "prompt": "Förr hade de flesta ett arbete där de rörde sig mycket.",
+      "given": "4",
+      "expected": "4",
+      "correct": true
+    },
+    {
+      "id": "l24",
+      "section": "del4",
+      "type": "select",
+      "tags": [
+        "läs.synonym",
+        "läs.del4"
+      ],
+      "prompt": "Man upptäckte tidigt att personer som rörde sig i arbetet hade friskare hjärtan.",
+      "given": "8",
+      "expected": "8",
+      "correct": true
+    },
+    {
+      "id": "l25",
+      "section": "del4",
+      "type": "select",
+      "tags": [
+        "läs.synonym",
+        "läs.del4"
+      ],
+      "prompt": "Även personer som motionerar regelbundet kan få problem av att sitta för mycket.",
+      "given": "14",
+      "expected": "14",
+      "correct": true
+    },
+    {
+      "id": "l26",
+      "section": "del4",
+      "type": "select",
+      "tags": [
+        "läs.synonym",
+        "läs.del4"
+      ],
+      "prompt": "Man ska inte sitta still längre än en halvtimme i taget.",
+      "given": "19",
+      "expected": "19",
+      "correct": true
+    },
+    {
+      "id": "l27",
+      "section": "del4",
+      "type": "select",
+      "tags": [
+        "läs.synonym",
+        "läs.del4",
+        "läs.mening-0"
+      ],
+      "prompt": "Det kostar mycket att köpa en klocka som säger till när man har suttit för länge.",
+      "given": "0",
+      "expected": "0",
+      "correct": true
+    },
+    {
+      "id": "l28",
+      "section": "del4",
+      "type": "select",
+      "tags": [
+        "läs.synonym",
+        "läs.del4"
+      ],
+      "prompt": "En del kollegor diskuterar arbetet medan de promenerar.",
+      "given": "26",
+      "expected": "26",
+      "correct": true
+    },
+    {
+      "id": "l29",
+      "section": "del4",
+      "type": "select",
+      "tags": [
+        "läs.synonym",
+        "läs.del4",
+        "läs.mening-0"
+      ],
+      "prompt": "Man kan låna ett höj- och sänkbart skrivbord av arbetsgivaren och ta hem det.",
+      "given": "0",
+      "expected": "0",
+      "correct": true
+    },
+    {
+      "id": "l30",
+      "section": "del4",
+      "type": "select",
+      "tags": [
+        "läs.synonym",
+        "läs.del4"
+      ],
+      "prompt": "Efter att ha rört på sig orkar eleverna fokusera bättre på skolarbetet.",
+      "given": "32",
+      "expected": "32",
+      "correct": true
+    }
+  ],
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+  "savedAt": "2026-11-30T13:24:46"
+}
