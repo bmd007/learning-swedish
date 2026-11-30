@@ -6,9 +6,9 @@ Output (private, gitignored): materials/paper/<lessonId>/
   reading:   textbok.pdf (texts/ads) + svarshafte.pdf (questions, answer boxes)
   listening: fragehafte.pdf + horprov.mp3 (instructions, reading pauses, every clip twice) + timeline.json
 The app page #/papper/<id> plays horprov.mp3 by the clock (no pause) and opens the answer entry (#/svar/<id>).
-Needs Google Chrome (PDF), ffmpeg, edge-tts (examiner voice).
+Needs Google Chrome (PDF), ffmpeg, .venv-tts (Chatterbox, examiner = voice cloned from the official Swedex sample examiner (refs/swedex-examinator.wav)).
 """
-import asyncio
+import hashlib
 import html
 import json
 import re
@@ -19,7 +19,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
-EXAMINER = "sv-SE-SofieNeural"
+EXAMINER_LESSON = "paper-examinator"
+EXAMINER_CAST = "swedex-examinator"
 NUM = ("noll ett två tre fyra fem sex sju åtta nio tio elva tolv tretton fjorton femton sexton sjutton arton nitton tjugo "
        "tjugoett tjugotvå tjugotre tjugofyra tjugofem tjugosex tjugosju tjugoåtta tjugonio trettio").split()
 RATE = 24000
@@ -216,9 +217,36 @@ def clip_file(lesson_id, a):
     raise SystemExit(f"missing audio for {lesson_id}/{a['id']}: {cands}")
 
 
+def clean(text):
+    return re.sub(r"\s+", " ", re.sub(r"(\d)\s*–\s*(\d)", r"\1 till \2", text).replace("–", ",").replace(":", ",")).strip()
+
+
+def examiner_file(text):
+    return ROOT / "materials" / "tts" / EXAMINER_LESSON / (hashlib.sha1(text.encode()).hexdigest()[:12] + ".m4a")
+
+
+def synth_examiner(lines):
+    """All examiner lines with local Chatterbox (one NOK actor voice), via build_audio.py; cached by text hash."""
+    todo = sorted({clean(x) for x in lines if not examiner_file(clean(x)).exists()})
+    if not todo:
+        return
+    print(f"  chatterbox: {len(todo)} examiner lines")
+    spec = {"id": EXAMINER_LESSON, "sections": [{"id": "s", "parts": [{"audio": {
+        "id": examiner_file(x).stem, "speakers": {"Examinator": {"voice": "f", "cast": EXAMINER_CAST}},
+        "script": [{"speaker": "Examinator", "text": x}]}, "items": []} for x in todo]}]}
+    with tempfile.TemporaryDirectory() as d:
+        f = Path(d) / f"{EXAMINER_LESSON}.json"
+        f.write_text(json.dumps(spec, ensure_ascii=False), encoding="utf-8")
+        subprocess.run([str(ROOT / ".venv-tts" / "bin" / "python"), str(ROOT / "tools" / "build_audio.py"), "--chatterbox", str(f)],
+                       check=True)
+    missing = [x for x in todo if not examiner_file(x).exists()]
+    if missing:
+        raise SystemExit(f"chatterbox did not make: {missing}")
+
+
 class Track:
-    def __init__(self, tmp):
-        self.tmp, self.segs, self.t, self.timeline, self.n = Path(tmp), [], 0.0, [], 0
+    def __init__(self, tmp, dry=False):
+        self.tmp, self.segs, self.t, self.timeline, self.n, self.dry, self.lines = Path(tmp), [], 0.0, [], 0, dry, []
 
     def _norm(self, src):
         self.n += 1
@@ -230,11 +258,15 @@ class Track:
         self.timeline.append({"t": round(self.t, 2), "label": label, **kw})
 
     def add(self, src):
+        if self.dry:
+            return
         f = self._norm(src)
         self.segs.append(f)
         self.t += duration(f)
 
     def silence(self, sec):
+        if self.dry:
+            return
         self.n += 1
         out = self.tmp / f"z{self.n:04d}.wav"
         ff("-f", "lavfi", "-i", f"anullsrc=r={RATE}:cl=mono", "-t", f"{sec}", str(out))
@@ -242,30 +274,10 @@ class Track:
         self.t += sec
 
     def say(self, text):
-        import hashlib
-        import time
-        import edge_tts
-        text = re.sub(r"\s+", " ", re.sub(r"(\d)\s*–\s*(\d)", r"\1 till \2", text).replace("–", ",").replace(":", ",")).strip()
-        cache = ROOT / "materials" / "paper" / ".cache"
-        cache.mkdir(parents=True, exist_ok=True)
-        mp3 = cache / (hashlib.sha1(f"{EXAMINER}|{text}".encode()).hexdigest()[:16] + ".mp3")
-        # the edge service drops requests now and then: retry with a growing pause
-        for k in range(5):
-            if mp3.exists() and mp3.stat().st_size > 1000:
-                return self.add(mp3)
-            if mp3.with_suffix(".aiff").exists():
-                return self.add(mp3.with_suffix(".aiff"))
-            try:
-                asyncio.run(edge_tts.Communicate(text, EXAMINER).save(str(mp3)))
-            except edge_tts.exceptions.EdgeTTSException:
-                mp3.unlink(missing_ok=True)
-                time.sleep(2 * (k + 1))
-        if mp3.exists() and mp3.stat().st_size > 1000:
-            return self.add(mp3)
-        aiff = mp3.with_suffix(".aiff")
-        print(f"  edge-tts failed, macOS voice Alva for: {text[:60]}")
-        subprocess.run(["say", "-v", "Alva", "-o", str(aiff), text], check=True)
-        self.add(aiff)
+        if self.dry:
+            self.lines.append(text)
+            return
+        self.add(examiner_file(clean(text)))
 
     def write(self, out_mp3):
         lst = self.tmp / "list.txt"
@@ -274,8 +286,19 @@ class Track:
 
 
 def build_track(lesson, out_dir, tmp):
-    lid = lesson["id"]
+    dry = Track(tmp, dry=True)
+    script(lesson, dry)
+    synth_examiner(dry.lines)
     tr = Track(tmp)
+    script(lesson, tr)
+    tr.write(out_dir / "horprov.mp3")
+    (out_dir / "timeline.json").write_text(json.dumps({"lessonId": lesson["id"], "duration": round(tr.t, 2), "marks": tr.timeline},
+                                                      ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"  wrote {(out_dir / 'horprov.mp3').relative_to(ROOT)} ({tr.t / 60:.1f} min)")
+
+
+def script(lesson, tr):
+    lid = lesson["id"]
     reps = lambda a: 1 if a.get("includesRepeat") else a.get("maxPlays", 2)
     tr.mark("Start")
     tr.silence(2)
@@ -319,7 +342,7 @@ def build_track(lesson, out_dir, tmp):
                     if (c := cue(a, nums, ids, head, True)):
                         tr.say(c)
                         tr.silence(1)
-                    tr.add(clip_file(lid, a))
+                    tr.add(None if tr.dry else clip_file(lid, a))
             tr.silence(8)
         else:
             for k, (a, nums, ids, head) in enumerate(clips):
@@ -330,16 +353,12 @@ def build_track(lesson, out_dir, tmp):
                     if (c := cue(a, nums, ids, head, r == 0)):
                         tr.say(c)
                         tr.silence(1)
-                    tr.add(clip_file(lid, a))
+                    tr.add(None if tr.dry else clip_file(lid, a))
                     tr.silence(2.5 if r < n - 1 else (5 if len(nums) == 1 else 12))
         tr.silence(3)
     tr.mark("Slut")
     tr.say("Provet är slut. Lägg ner pennan. Skriv sedan in dina svar i appen.")
     tr.silence(2)
-    tr.write(out_dir / "horprov.mp3")
-    (out_dir / "timeline.json").write_text(json.dumps({"lessonId": lid, "duration": round(tr.t, 2), "marks": tr.timeline},
-                                                      ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"  wrote {(out_dir / 'horprov.mp3').relative_to(ROOT)} ({tr.t / 60:.1f} min)")
 
 
 def main():
