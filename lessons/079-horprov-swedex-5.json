@@ -1,0 +1,1344 @@
+{
+ "id": "079-horprov-swedex-5",
+ "title": "Hörprov: Swedex A2B1 – provtest 5",
+ "titleEn": "Listening test: Swedex A2B1 – mock test 5",
+ "mode": "exam",
+ "paced": true,
+ "timeLimit": 35,
+ "minutes": 35,
+ "scoring": {
+  "max": 30,
+  "A2": 14,
+  "B1": 22
+ },
+ "intro": "Det här är ett helt hörprov som på riktiga Swedex. 30 poäng, fem delar. Provet styrs av inspelningen: du trycker Starta för varje del, sedan går allt av sig självt. Först får du tid att läsa frågorna. I del 1–3 spelas varje inspelning två gånger i rad. I del 4 och 5 hör du alla inspelningar en gång, sedan alla en gång till. Du skriver medan du lyssnar. Några inspelningar har bakgrundsljud, och några personer pratar snabbt. Läs frågorna först. Lyssna i lugn och ro, utan att pausa. Gränser: A2 = 14 poäng, B1 = 22 poäng. Använd hörlurar.",
+ "introEn": "A full listening test like the real Swedex. 30 points, five parts. The recording sets the pace: press Start for each part, then it runs by itself. First you get time to read the questions. In parts 1–3 each recording plays twice in a row. In parts 4 and 5 you hear all recordings once, then all again. You write while listening. Some recordings have background noise, and some speakers are fast. Read the questions first. Do not pause. Limits: A2 = 14, B1 = 22. Use headphones.",
+ "sections": [
+  {
+   "id": "del1",
+   "readSeconds": 20,
+   "title": "Hör del 1: Meddelanden",
+   "titleEn": "Listening part 1: Messages",
+   "instructions": "Du hör sex korta meddelanden. Välj rätt svar (A, B, C eller D). Varje meddelande spelas två gånger.",
+   "instructionsEn": "Six short messages. Choose the right answer. Each plays twice.",
+   "parts": [
+    {
+     "heading": "Meddelande 1",
+     "headingEn": "Message 1",
+     "audio": {
+      "id": "m1",
+      "title": "Meddelande 1 – gymmet",
+      "maxPlays": 2,
+      "speakers": {
+       "Röst": {
+        "voice": "f",
+        "cast": "nok-f-03"
+       }
+      },
+      "script": [
+       {
+        "speaker": "Röst",
+        "text": "Hej Fatima, det här är receptionen på Friskis och Svettis. Du ringde i morse och frågade efter dina nycklar. Dom har vi tyvärr inte hittat. Men i omklädningsrummet låg ett par glasögon i ett fodral med ditt namn på. Dom kan du hämta här i receptionen. Vi har öppet till klockan nio i kväll. Hej!"
+       }
+      ],
+      "context": "Telefonmeddelande"
+     },
+     "items": [
+      {
+       "id": "q1",
+       "type": "mcq",
+       "tags": [
+        "hör.detalj"
+       ],
+       "q": "Vad kan Fatima hämta i receptionen?",
+       "qEn": "What can Fatima collect at the reception?",
+       "options": [
+        "Nycklar",
+        "Mössa",
+        "Glasögon",
+        "Vattenflaska"
+       ],
+       "answer": 2,
+       "explain": "Nycklarna har de inte hittat. Glasögonen med hennes namn kan hon hämta.",
+       "explainEn": "The keys were not found. She can collect her glasses.",
+       "optionImages": [
+        {
+         "src": "m1-a.svg",
+         "alt": "Nycklar"
+        },
+        {
+         "src": "m1-b.svg",
+         "alt": "En mössa"
+        },
+        {
+         "src": "m1-c.svg",
+         "alt": "Glasögon"
+        },
+        {
+         "src": "m1-d.svg",
+         "alt": "En vattenflaska"
+        }
+       ]
+      }
+     ],
+     "image": {
+      "src": "hor-del-1.svg",
+      "alt": "En telefon med en röstbrevlåda och sex meddelanden",
+      "caption": "Del 1: sex korta meddelanden"
+     }
+    },
+    {
+     "heading": "Meddelande 2",
+     "headingEn": "Message 2",
+     "audio": {
+      "id": "m2",
+      "title": "Meddelande 2 – föräldramötet",
+      "maxPlays": 2,
+      "speakers": {
+       "Röst": {
+        "voice": "m",
+        "cast": "nst-m43-stockholm-236"
+       }
+      },
+      "script": [
+       {
+        "speaker": "Röst",
+        "text": "Hej, det här är Lars Holm, Elias mentor. Jag vill påminna om föräldramötet på torsdag. I lappen stod det klockan sju, men det var fel. Mötet börjar halv sju, i matsalen. Från klockan sex finns det kaffe för den som vill komma tidigt, och vi slutar senast klockan åtta. Välkomna!"
+       }
+      ],
+      "context": "Telefonmeddelande"
+     },
+     "items": [
+      {
+       "id": "q2",
+       "type": "mcq",
+       "tags": [
+        "hör.tid"
+       ],
+       "q": "När börjar föräldramötet?",
+       "qEn": "When does the parents' meeting start?",
+       "options": [
+        "18.00",
+        "18.30",
+        "19.00",
+        "20.00"
+       ],
+       "answer": 1,
+       "explain": "Klockan sju i lappen var fel. Mötet börjar halv sju (18.30). Sex = kaffe, åtta = slut.",
+       "explainEn": "Seven was wrong. It starts at 18.30. Six = coffee, eight = end.",
+       "optionImages": [
+        {
+         "src": "m2-a.svg",
+         "alt": "En klocka som visar sex"
+        },
+        {
+         "src": "m2-b.svg",
+         "alt": "En klocka som visar halv sju"
+        },
+        {
+         "src": "m2-c.svg",
+         "alt": "En klocka som visar sju"
+        },
+        {
+         "src": "m2-d.svg",
+         "alt": "En klocka som visar åtta"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Meddelande 3",
+     "headingEn": "Message 3",
+     "audio": {
+      "id": "m3",
+      "title": "Meddelande 3 – kursen",
+      "maxPlays": 2,
+      "speakers": {
+       "Röst": {
+        "voice": "f",
+        "cast": "nst-f47-mellansverige-080"
+       }
+      },
+      "script": [
+       {
+        "speaker": "Röst",
+        "text": "Hej Omid, det är Eva på Studieförbundet. Du stod i kö till gitarrkursen, men den blev tyvärr full. Men du skrev att fotografering var ditt andra val, och där finns det en plats kvar. Kursen börjar på tisdag. Vill du ha platsen? Ring mig i dag eller i morgon, annars går den till nästa person."
+       }
+      ],
+      "context": "Telefonmeddelande"
+     },
+     "items": [
+      {
+       "id": "q3",
+       "type": "mcq",
+       "tags": [
+        "hör.detalj"
+       ],
+       "q": "Vilken kurs kan Omid gå?",
+       "qEn": "Which course can Omid take?",
+       "options": [
+        "Gitarr",
+        "Måla",
+        "Laga mat",
+        "Fotografera"
+       ],
+       "answer": 3,
+       "explain": "Gitarrkursen är full. Det finns en plats på fotokursen, hans andra val.",
+       "explainEn": "Guitar is full. There is a place in photography.",
+       "optionImages": [
+        {
+         "src": "m3-a.svg",
+         "alt": "En gitarr"
+        },
+        {
+         "src": "m3-b.svg",
+         "alt": "En målning på ett staffli"
+        },
+        {
+         "src": "m3-c.svg",
+         "alt": "En kastrull på en spis"
+        },
+        {
+         "src": "m3-d.svg",
+         "alt": "En kamera"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Meddelande 4",
+     "headingEn": "Message 4",
+     "audio": {
+      "id": "m4",
+      "title": "Meddelande 4 – flygplatsen",
+      "maxPlays": 2,
+      "speakers": {
+       "Röst": {
+        "voice": "m",
+        "cast": "nok-m-05"
+       }
+      },
+      "script": [
+       {
+        "speaker": "Röst",
+        "text": "Hej Ella, det är pappa. Jag kan tyvärr inte hämta dig på flygplatsen i kväll, bilen är på verkstan. Ta inte taxi, det kostar alldeles för mycket. Tåget går inte så sent heller. Ta flygbussen till centralen i stället, den går var tjugonde minut, så möter jag dig där. Puss!"
+       }
+      ],
+      "context": "Telefonmeddelande",
+      "noise": {
+       "sound": "kitchen",
+       "level": 0.2
+      }
+     },
+     "items": [
+      {
+       "id": "q4",
+       "type": "mcq",
+       "tags": [
+        "hör.detalj"
+       ],
+       "q": "Hur ska Ella åka från flygplatsen?",
+       "qEn": "How will Ella get from the airport?",
+       "options": [
+        "Taxi",
+        "Buss",
+        "Bil",
+        "Tåg"
+       ],
+       "answer": 1,
+       "explain": "Bilen är på verkstan, taxi är för dyrt och tåget går inte så sent. Hon tar flygbussen.",
+       "explainEn": "No car, no taxi, no late train: the airport bus.",
+       "optionImages": [
+        {
+         "src": "m4-a.svg",
+         "alt": "En taxi"
+        },
+        {
+         "src": "m4-b.svg",
+         "alt": "En buss"
+        },
+        {
+         "src": "m4-c.svg",
+         "alt": "En bil"
+        },
+        {
+         "src": "m4-d.svg",
+         "alt": "Ett tåg"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Meddelande 5",
+     "headingEn": "Message 5",
+     "audio": {
+      "id": "m5",
+      "title": "Meddelande 5 – djurkliniken",
+      "maxPlays": 2,
+      "speakers": {
+       "Röst": {
+        "voice": "f",
+        "cast": "nst-f29-stockholm-302"
+       }
+      },
+      "script": [
+       {
+        "speaker": "Röst",
+        "text": "Hej, det här är Djurkliniken i Solna. Jag ringer om er katt, Misse. Operationen gick bra, och hon mår fint. Ni kan hämta henne efter klockan tre i dag. Operationen kostar tvåtusen fyrahundra kronor, och då ingår medicinen. Återbesöket om tio dagar är gratis. Välkomna!"
+       }
+      ],
+      "context": "Telefonmeddelande"
+     },
+     "items": [
+      {
+       "id": "q5",
+       "type": "mcq",
+       "tags": [
+        "hör.siffror"
+       ],
+       "q": "Vad kostar operationen?",
+       "qEn": "What does the operation cost?",
+       "options": [
+        "1 400 kronor",
+        "2 040 kronor",
+        "2 400 kronor",
+        "4 200 kronor"
+       ],
+       "answer": 2,
+       "explain": "Tvåtusen fyrahundra = 2 400 kronor. Medicinen ingår, återbesöket är gratis.",
+       "explainEn": "2,400 kronor, medicine included."
+      }
+     ]
+    },
+    {
+     "heading": "Meddelande 6",
+     "headingEn": "Message 6",
+     "audio": {
+      "id": "m6",
+      "title": "Meddelande 6 – grannen",
+      "maxPlays": 2,
+      "speakers": {
+       "Röst": {
+        "voice": "m",
+        "cast": "nst-m25-mellansverige-697"
+       }
+      },
+      "script": [
+       {
+        "speaker": "Röst",
+        "text": "Hej, det är Tomas, din granne på andra våningen. Brevbäraren kom med ett paket till dig i dag, men du var inte hemma, så jag tog emot det. Det står i min hall nu. Jag är hemma hela kvällen, så knacka på när det passar. Hej då!"
+       }
+      ],
+      "context": "Telefonmeddelande"
+     },
+     "items": [
+      {
+       "id": "q6",
+       "type": "mcq",
+       "tags": [
+        "hör.huvudtanke"
+       ],
+       "q": "Varför ringer Tomas?",
+       "qEn": "Why is Tomas calling?",
+       "options": [
+        "Han har ett paket till grannen",
+        "Han vill skicka ett paket",
+        "Han vill att grannen är tystare",
+        "Han har tappat sin nyckel"
+       ],
+       "answer": 0,
+       "explain": "Han tog emot grannens paket. Grannen kan hämta det i kväll.",
+       "explainEn": "He received the neighbour's parcel."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "del2",
+   "readSeconds": 20,
+   "title": "Hör del 2: Meddelanden och radio",
+   "titleEn": "Listening part 2: Messages and radio",
+   "instructions": "Du hör tre meddelanden och tre radioinslag. Svara på varje fråga med 1–5 ord. Skriv kort.",
+   "instructionsEn": "Three messages and three radio items. Answer with 1–5 words.",
+   "parts": [
+    {
+     "heading": "Inslag 7",
+     "headingEn": "Item 7",
+     "audio": {
+      "id": "a1",
+      "title": "Telefonmeddelande – innebandy",
+      "maxPlays": 2,
+      "speakers": {
+       "Peter": {
+        "voice": "m",
+        "cast": "nst-m30-stockholm-624"
+       }
+      },
+      "script": [
+       {
+        "speaker": "Peter",
+        "text": "Hej alla föräldrar, det är Peter, tränare i innebandylaget. Matchen på lördag är en bortamatch, i Fittja sporthall. Vi samlas vid skolan klockan nio och åker buss tillsammans. Matchen börjar klockan elva, och vi är tillbaka ungefär klockan två. Glöm inte vattenflaska och matsäck!"
+       }
+      ],
+      "context": "Telefonmeddelande"
+     },
+     "items": [
+      {
+       "id": "q7",
+       "type": "short",
+       "tags": [
+        "hör.tid",
+        "hör.kortsvar"
+       ],
+       "q": "Vilken tid samlas laget vid skolan?",
+       "qEn": "What time does the team meet at the school?",
+       "answers": [
+        "9",
+        "nio"
+       ],
+       "explain": "Samling klockan nio. Matchen börjar elva, hemma ungefär två.",
+       "explainEn": "Meet at nine; match at eleven."
+      }
+     ],
+     "image": {
+      "src": "hor-del-2.svg",
+      "alt": "En telefon, ett utrop och en radio – sex korta inslag",
+      "caption": "Del 2: svara med 1–5 ord"
+     }
+    },
+    {
+     "heading": "Inslag 8",
+     "headingEn": "Item 8",
+     "audio": {
+      "id": "a2",
+      "title": "Utrop – stationen",
+      "maxPlays": 2,
+      "speakers": {
+       "Utrop": {
+        "voice": "f",
+        "cast": "nok-f-00"
+       }
+      },
+      "script": [
+       {
+        "speaker": "Utrop",
+        "text": "Viktigt meddelande till resenärer mot Göteborg. På grund av spårarbete går inga tåg mellan Alingsås och Göteborg i kväll. Ersättningsbussar avgår från hållplats C, utanför stationshuset. Buss nummer åttiotvå går klockan nitton och femton. Restiden är ungefär femtio minuter."
+       }
+      ],
+      "context": "Utrop på stationen"
+     },
+     "items": [
+      {
+       "id": "q8",
+       "type": "short",
+       "tags": [
+        "hör.siffror",
+        "hör.kortsvar"
+       ],
+       "q": "Vilket nummer har bussen?",
+       "qEn": "What number is the bus?",
+       "answers": [
+        "82",
+        "åttiotvå",
+        "åttio två",
+        "attiotvå",
+        "åtti två",
+        "åttitvå"
+       ],
+       "explain": "Buss nummer åttiotvå. 19.15 är tiden, femtio minuter är restiden.",
+       "explainEn": "Bus 82. 19.15 is the time."
+      }
+     ]
+    },
+    {
+     "heading": "Inslag 9",
+     "headingEn": "Item 9",
+     "audio": {
+      "id": "a3",
+      "title": "Telefonmeddelande – bokcirkeln",
+      "maxPlays": 2,
+      "speakers": {
+       "Emma": {
+        "voice": "f",
+        "cast": "nst-f19-ostergotland-063"
+       }
+      },
+      "script": [
+       {
+        "speaker": "Emma",
+        "text": "Hej Lisa, det är Emma. Jag kan tyvärr inte komma på bokcirkeln i kväll. Min son vaknade med feber i morse, och min man jobbar sent. Kan du ta med dig min bok till dom andra? Den ligger i min brevlåda, du har ju koden till porten. Tack, och ha en trevlig kväll!"
+       }
+      ],
+      "context": "Telefonmeddelande",
+      "noise": {
+       "sound": "kids",
+       "level": 0.2
+      }
+     },
+     "items": [
+      {
+       "id": "q9",
+       "type": "short",
+       "tags": [
+        "hör.detalj",
+        "hör.kortsvar"
+       ],
+       "q": "Varför kan Emma inte komma?",
+       "qEn": "Why can't Emma come?",
+       "answers": [
+        "sjuk",
+        "feber",
+        "fiber"
+       ],
+       "explain": "Sonen har feber, och mannen jobbar sent.",
+       "explainEn": "Her son has a fever."
+      }
+     ]
+    },
+    {
+     "heading": "Inslag 10",
+     "headingEn": "Item 10",
+     "audio": {
+      "id": "a4",
+      "title": "Radio – polisen varnar",
+      "maxPlays": 2,
+      "speakers": {
+       "Reporter": {
+        "voice": "m",
+        "cast": "nst-m60-mellansverige-078"
+       }
+      },
+      "script": [
+       {
+        "speaker": "Reporter",
+        "text": "Och så en varning från polisen. Den senaste veckan har många äldre i länet fått samtal från personer som säger att de ringer från banken. De säger att kontot är i fara och ber om koden till bankdosan. Polisen påminner: banken frågar aldrig efter din kod i telefon. Lägg på och ring din bank själv."
+       }
+      ],
+      "context": "Radio"
+     },
+     "items": [
+      {
+       "id": "q10",
+       "type": "short",
+       "tags": [
+        "hör.detalj",
+        "hör.kortsvar"
+       ],
+       "q": "Vad frågar banken aldrig efter i telefon?",
+       "qEn": "What does the bank never ask for on the phone?",
+       "answers": [
+        "kod",
+        "lösenord",
+        "losenord"
+       ],
+       "explain": "Banken frågar aldrig efter din kod.",
+       "explainEn": "Your code."
+      }
+     ]
+    },
+    {
+     "heading": "Inslag 11",
+     "headingEn": "Item 11",
+     "audio": {
+      "id": "a5",
+      "title": "Radio – blodgivning",
+      "maxPlays": 2,
+      "speakers": {
+       "Programledare": {
+        "voice": "f",
+        "cast": "nst-f76-stockholm-014"
+       }
+      },
+      "script": [
+       {
+        "speaker": "Programledare",
+        "text": "Blodcentralen behöver fler blodgivare inför sommaren. Just nu räcker blodet bara i fem dagar, och det borde räcka i minst sju. Du kan ge blod om du är mellan arton och sextio år och väger mer än femtio kilo. På onsdag står blodbussen på Stora torget mellan tio och sex."
+       }
+      ],
+      "context": "Radio"
+     },
+     "items": [
+      {
+       "id": "q11",
+       "type": "short",
+       "tags": [
+        "hör.siffror",
+        "hör.kortsvar"
+       ],
+       "q": "Hur mycket måste man minst väga för att ge blod?",
+       "qEn": "What is the minimum weight to give blood?",
+       "answers": [
+        "50",
+        "femtio"
+       ],
+       "explain": "Mer än femtio kilo. 18–60 är åldern.",
+       "explainEn": "Over 50 kilos. 18–60 is the age."
+      }
+     ]
+    },
+    {
+     "heading": "Inslag 12",
+     "headingEn": "Item 12",
+     "audio": {
+      "id": "a6",
+      "title": "Utrop – museet",
+      "maxPlays": 2,
+      "speakers": {
+       "Röst": {
+        "voice": "m",
+        "cast": "nok-m-06"
+       }
+      },
+      "script": [
+       {
+        "speaker": "Röst",
+        "text": "Hej och välkommen till Stadsmuseet. Museet stänger om tjugo minuter. Utställningen om vikingarna på andra våningen har redan stängt. Kaféet stänger om fem minuter, men butiken vid entrén är öppen tills museet stänger. Glöm inte att hämta dina saker i garderoben. Tack för besöket!"
+       }
+      ],
+      "context": "Utrop på museet",
+      "noise": {
+       "sound": "cafe",
+       "level": 0.2
+      }
+     },
+     "items": [
+      {
+       "id": "q12",
+       "type": "short",
+       "tags": [
+        "hör.detalj",
+        "hör.kortsvar"
+       ],
+       "q": "Vad på museet har redan stängt?",
+       "qEn": "What in the museum has already closed?",
+       "answers": [
+        "utställning",
+        "viking",
+        "andra våningen"
+       ],
+       "explain": "Utställningen om vikingarna. Kaféet stänger om fem minuter, butiken är öppen.",
+       "explainEn": "The Viking exhibition."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "del3",
+   "readSeconds": 20,
+   "title": "Hör del 3: Dialog",
+   "titleEn": "Listening part 3: Dialogue",
+   "instructions": "Du hör en dialog. Svara på frågorna med 1–5 ord. Frågorna kommer i samma ordning som i samtalet.",
+   "instructionsEn": "A dialogue. Answer with 1–5 words. The questions follow the order of the conversation.",
+   "parts": [
+    {
+     "heading": "Dialog: Nadia ringer till ett hotell",
+     "headingEn": "Dialogue: Nadia calls a hotel",
+     "audio": {
+      "id": "d1",
+      "title": "Dialog – hotellet",
+      "maxPlays": 2,
+      "speakers": {
+       "Henrik": {
+        "voice": "m",
+        "cast": "nst-m57-stockholm-112"
+       },
+       "Nadia": {
+        "voice": "f",
+        "cast": "nok-f-04"
+       }
+      },
+      "script": [
+       {
+        "speaker": "Henrik",
+        "text": "Hotell Strandviken, Henrik här. Vad kan jag hjälpa till med?"
+       },
+       {
+        "speaker": "Nadia",
+        "text": "Hej! Jag heter Nadia. Jag skulle vilja boka ett rum över midsommar, från fredag till söndag."
+       },
+       {
+        "speaker": "Henrik",
+        "text": "Midsommar, ja … då är det nästan fullt. Hur många är ni?"
+       },
+       {
+        "speaker": "Nadia",
+        "text": "Vi är två vuxna och tre barn."
+       },
+       {
+        "speaker": "Henrik",
+        "text": "Då har jag ett familjerum kvar. Det har fyra sängar, men vi kan ställa in en extrasäng."
+       },
+       {
+        "speaker": "Nadia",
+        "text": "Perfekt. Vad kostar det?"
+       },
+       {
+        "speaker": "Henrik",
+        "text": "Rummet kostar artonhundra kronor per natt, med frukost. Extrasängen kostar tvåhundra till."
+       },
+       {
+        "speaker": "Nadia",
+        "text": "Okej. Finns det parkering?"
+       },
+       {
+        "speaker": "Henrik",
+        "text": "Ja, men bara tio platser vid hotellet, och dom tar slut fort. Annars finns det en stor parkering vid kyrkan, fem minuter härifrån."
+       },
+       {
+        "speaker": "Nadia",
+        "text": "Bra. Och kan barnen bada nånstans? Dom älskar att simma."
+       },
+       {
+        "speaker": "Henrik",
+        "text": "Ja, stranden ligger precis nedanför hotellet. Poolen är tyvärr stängd i sommar, den ska renoveras."
+       },
+       {
+        "speaker": "Nadia",
+        "text": "Ingen fara, då blir det havet. När kan vi checka in?"
+       },
+       {
+        "speaker": "Henrik",
+        "text": "Från klockan tre på fredag. Och på söndag checkar ni ut senast klockan elva."
+       },
+       {
+        "speaker": "Nadia",
+        "text": "Toppen, jag tar rummet."
+       },
+       {
+        "speaker": "Henrik",
+        "text": "Vad bra! Då skickar jag en bekräftelse till din mejl. Vad är din mejladress?"
+       }
+      ],
+      "context": "Telefonsamtal"
+     },
+     "items": [
+      {
+       "id": "q13",
+       "type": "short",
+       "tags": [
+        "hör.siffror"
+       ],
+       "q": "Hur många personer ska bo i rummet?",
+       "qEn": "How many people will stay in the room?",
+       "answers": [
+        "5",
+        "fem"
+       ],
+       "explain": "Två vuxna och tre barn = fem personer.",
+       "explainEn": "Two adults + three children = five."
+      },
+      {
+       "id": "q14",
+       "type": "short",
+       "tags": [
+        "hör.siffror"
+       ],
+       "q": "Vad kostar rummet per natt?",
+       "qEn": "What does the room cost per night?",
+       "answers": [
+        "1800",
+        "1 800",
+        "artonhundra",
+        "arton hundra",
+        "tusen åttahundra",
+        "tusen åtta hundra"
+       ],
+       "explain": "Artonhundra kronor per natt med frukost. Extrasängen kostar tvåhundra till.",
+       "explainEn": "1,800 per night; the extra bed is 200 more."
+      },
+      {
+       "id": "q15",
+       "type": "short",
+       "tags": [
+        "hör.detalj"
+       ],
+       "q": "Var finns det fler parkeringsplatser?",
+       "qEn": "Where is there more parking?",
+       "answers": [
+        "kyrk",
+        "chyrk"
+       ],
+       "explain": "Vid hotellet finns bara tio platser. Den stora parkeringen är vid kyrkan.",
+       "explainEn": "By the church."
+      },
+      {
+       "id": "q16",
+       "type": "short",
+       "tags": [
+        "hör.detalj"
+       ],
+       "q": "Var kan barnen bada?",
+       "qEn": "Where can the children swim?",
+       "answers": [
+        "strand",
+        "hav",
+        "nedanför hotellet"
+       ],
+       "explain": "Poolen är stängd. Stranden ligger nedanför hotellet.",
+       "explainEn": "The pool is closed: the beach."
+      },
+      {
+       "id": "q17",
+       "type": "short",
+       "tags": [
+        "hör.tid"
+       ],
+       "q": "Från vilken tid kan de checka in?",
+       "qEn": "From what time can they check in?",
+       "answers": [
+        "tre",
+        "15",
+        "kl 3",
+        "klockan 3"
+       ],
+       "explain": "Incheckning från klockan tre. Elva är utcheckningen på söndag.",
+       "explainEn": "Check-in from three; check-out at eleven."
+      },
+      {
+       "id": "q18",
+       "type": "short",
+       "tags": [
+        "hör.detalj"
+       ],
+       "q": "Vad ska Henrik skicka till Nadia?",
+       "qEn": "What will Henrik send Nadia?",
+       "answers": [
+        "bekräft",
+        "bekreft",
+        "bekräftlse"
+       ],
+       "explain": "En bekräftelse till hennes mejl.",
+       "explainEn": "A confirmation by email."
+      }
+     ],
+     "image": {
+      "src": "hor-del-3.svg",
+      "alt": "Nadia och Henrik och ett hotell",
+      "caption": "Del 3: en dialog"
+     }
+    }
+   ]
+  },
+  {
+   "id": "del4",
+   "readSeconds": 45,
+   "repeat": "afterAll",
+   "title": "Hör del 4: Radioinslag och rubriker",
+   "titleEn": "Listening part 4: Radio items and headlines",
+   "instructions": "Du hör fyra radioinslag. Välj rätt rubrik till varje inslag. Två rubriker passar inte. Du hör alla fyra inslagen en gång, sedan alla en gång till.",
+   "instructionsEn": "Four radio items. Match each to a headline. Two headlines are extra.",
+   "parts": [
+    {
+     "heading": "Radioinslag 1",
+     "headingEn": "Radio item 1",
+     "options": [
+      "A. Försvunnen katt hittades efter tre år",
+      "B. Vildsvin gräver sönder trädgårdar",
+      "C. Nu får hunden åka med på stadsbussen",
+      "D. Elever säljer honung från skolans tak",
+      "E. Hundar förbjuds i stadens parker",
+      "F. Kommunen ska skjuta vildsvinen"
+     ],
+     "audio": {
+      "id": "r1",
+      "title": "Inslag 1 – vildsvin",
+      "maxPlays": 2,
+      "speakers": {
+       "Nyheter": {
+        "voice": "m",
+        "cast": "nok-m-02"
+       },
+       "Anna": {
+        "voice": "f",
+        "cast": "nst-f28-goteborg-329"
+       }
+      },
+      "script": [
+       {
+        "speaker": "Nyheter",
+        "text": "I villaområdet Kärra norr om Göteborg har vildsvin kommit in i trädgårdarna flera nätter i rad. Djuren gräver upp gräsmattor och äter blomlökar och äpplen. Många boende är oroliga, och kommunen har fått över femtio samtal den senaste månaden. Kommunen vill inte jaga djuren så nära husen. I stället ska ett högt staket byggas längs skogen. Vi pratade med Anna, som bor i området."
+       },
+       {
+        "speaker": "Anna",
+        "text": "Min gräsmatta ser ut som en åker nu. Och man vågar knappt gå ut med hunden på kvällen. Staketet kan inte komma fort nog, tycker jag."
+       }
+      ],
+      "context": "Radioinslag 1 av 4"
+     },
+     "items": [
+      {
+       "id": "q19",
+       "type": "select",
+       "tags": [
+        "hör.matcha"
+       ],
+       "q": "Vilken rubrik passar inslag 1?",
+       "qEn": "Which headline fits?",
+       "answer": 1,
+       "explain": "Vildsvinen gräver i trädgårdarna = B. Kommunen vill inte jaga dem, så F är fel.",
+       "explainEn": "Wild boars dig up gardens = B. The council won't hunt them, so F is wrong."
+      }
+     ],
+     "image": {
+      "src": "hor-del-4.svg",
+      "alt": "En radio och sex rubriker, fyra pilar till inslagen",
+      "caption": "Del 4: fyra inslag, sex rubriker – två blir över"
+     }
+    },
+    {
+     "heading": "Radioinslag 2",
+     "headingEn": "Radio item 2",
+     "options": [
+      "A. Försvunnen katt hittades efter tre år",
+      "B. Vildsvin gräver sönder trädgårdar",
+      "C. Nu får hunden åka med på stadsbussen",
+      "D. Elever säljer honung från skolans tak",
+      "E. Hundar förbjuds i stadens parker",
+      "F. Kommunen ska skjuta vildsvinen"
+     ],
+     "audio": {
+      "id": "r2",
+      "title": "Inslag 2 – hundar på bussen",
+      "maxPlays": 2,
+      "speakers": {
+       "Nyheter": {
+        "voice": "m",
+        "cast": "nok-m-02"
+       },
+       "Hundägare": {
+        "voice": "f",
+        "cast": "nst-f47-mellansverige-080"
+       }
+      },
+      "script": [
+       {
+        "speaker": "Nyheter",
+        "text": "Från första januari får hundar åka med på alla stadsbussar i Uppsala. Hittills har det bara varit tillåtet på några linjer. Hunden ska ha koppel och får inte ligga på sätena. Den som är allergisk kan sitta längst fram i bussen, där hundar inte får vara. Vi pratade med en glad hundägare."
+       },
+       {
+        "speaker": "Hundägare",
+        "text": "Äntligen! Jag har ingen bil, så när hunden skulle till veterinären fick jag gå i nästan en timme. Nu tar det tio minuter med bussen. Och hunden älskar att åka buss, han tittar ut genom fönstret hela vägen."
+       }
+      ],
+      "context": "Radioinslag 2 av 4",
+      "noise": {
+       "sound": "traffic",
+       "level": 0.2
+      }
+     },
+     "items": [
+      {
+       "id": "q20",
+       "type": "select",
+       "tags": [
+        "hör.matcha"
+       ],
+       "q": "Vilken rubrik passar inslag 2?",
+       "qEn": "Which headline fits?",
+       "answer": 2,
+       "explain": "Hundar får åka med på alla stadsbussar = C. Inget sägs om parker (E).",
+       "explainEn": "Dogs allowed on all city buses = C. Nothing about parks (E)."
+      }
+     ]
+    },
+    {
+     "heading": "Radioinslag 3",
+     "headingEn": "Radio item 3",
+     "options": [
+      "A. Försvunnen katt hittades efter tre år",
+      "B. Vildsvin gräver sönder trädgårdar",
+      "C. Nu får hunden åka med på stadsbussen",
+      "D. Elever säljer honung från skolans tak",
+      "E. Hundar förbjuds i stadens parker",
+      "F. Kommunen ska skjuta vildsvinen"
+     ],
+     "audio": {
+      "id": "r3",
+      "title": "Inslag 3 – katten",
+      "maxPlays": 2,
+      "speakers": {
+       "Nyheter": {
+        "voice": "m",
+        "cast": "nok-m-02"
+       },
+       "Maria": {
+        "voice": "f",
+        "cast": "nst-f52-ostergotland-792"
+       }
+      },
+      "script": [
+       {
+        "speaker": "Nyheter",
+        "text": "En katt i Linköping har kommit hem efter tre år. Katten Smulan försvann en sommar när familjen var på semester. Förra veckan hittades hon två mil hemifrån. Tack vare ett chip i nacken kunde veterinären se vem som ägde henne. Vi ringde till familjen."
+       },
+       {
+        "speaker": "Maria",
+        "text": "Vi hade gett upp hoppet helt. När veterinären ringde trodde jag först att det var ett skämt. Barnen grät av glädje. Hon är lite tjockare nu, så nån har nog gett henne mat. Nu får hon stanna inne ett tag, tycker vi."
+       }
+      ],
+      "context": "Radioinslag 3 av 4"
+     },
+     "items": [
+      {
+       "id": "q21",
+       "type": "select",
+       "tags": [
+        "hör.matcha"
+       ],
+       "q": "Vilken rubrik passar inslag 3?",
+       "qEn": "Which headline fits?",
+       "answer": 0,
+       "explain": "Katten Smulan kom hem efter tre år = A.",
+       "explainEn": "The cat came home after three years = A."
+      }
+     ]
+    },
+    {
+     "heading": "Radioinslag 4",
+     "headingEn": "Radio item 4",
+     "options": [
+      "A. Försvunnen katt hittades efter tre år",
+      "B. Vildsvin gräver sönder trädgårdar",
+      "C. Nu får hunden åka med på stadsbussen",
+      "D. Elever säljer honung från skolans tak",
+      "E. Hundar förbjuds i stadens parker",
+      "F. Kommunen ska skjuta vildsvinen"
+     ],
+     "audio": {
+      "id": "r4",
+      "title": "Inslag 4 – bin på skolan",
+      "maxPlays": 2,
+      "speakers": {
+       "Nyheter": {
+        "voice": "m",
+        "cast": "nok-m-02"
+       },
+       "Elev": {
+        "voice": "m",
+        "cast": "nst-m19-mellansverige-745"
+       }
+      },
+      "script": [
+       {
+        "speaker": "Nyheter",
+        "text": "På taket till Ekbackens skola i Örebro bor det i dag över femtiotusen bin. Eleverna i åttan sköter bikuporna tillsammans med en biodlare, och i höstas fick de sin första honung, nästan fyrtio kilo. Den säljs nu i skolans kafé, och pengarna går till klassresan. Flera andra skolor har redan hört av sig och vill göra likadant."
+       },
+       {
+        "speaker": "Elev",
+        "text": "Först var jag livrädd för bina. Men man blir nästan aldrig stucken om man är lugn. Och honungen är jättegod, den tar slut varje vecka. Nästa år vill vi ha två kupor till."
+       }
+      ],
+      "context": "Radioinslag 4 av 4"
+     },
+     "items": [
+      {
+       "id": "q22",
+       "type": "select",
+       "tags": [
+        "hör.matcha"
+       ],
+       "q": "Vilken rubrik passar inslag 4?",
+       "qEn": "Which headline fits?",
+       "answer": 3,
+       "explain": "Bin på skolans tak, eleverna säljer honungen = D.",
+       "explainEn": "Bees on the school roof, pupils sell the honey = D."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "del5",
+   "readSeconds": 30,
+   "repeat": "afterAll",
+   "title": "Hör del 5: Intervjuer",
+   "titleEn": "Listening part 5: Interviews",
+   "instructions": "Du hör fyra intervjuer. Alla får samma fråga. Är påståendena rätt eller fel? Du hör alla fyra en gång, sedan alla en gång till.",
+   "instructionsEn": "Four interviews, the same question to everyone. Are the statements right or wrong?",
+   "parts": [
+    {
+     "heading": "Intervju 1: Agneta",
+     "headingEn": "Interview 1",
+     "audio": {
+      "id": "i1",
+      "title": "Intervju 1: Agneta",
+      "maxPlays": 2,
+      "speakers": {
+       "Reporter": {
+        "voice": "f",
+        "cast": "nst-f30-mellansverige-x97"
+       },
+       "Agneta": {
+        "voice": "f",
+        "cast": "nst-f63-stockholm-226"
+       }
+      },
+      "script": [
+       {
+        "speaker": "Reporter",
+        "text": "Hej! Vi gör ett program om stress. Vad gör du när du vill koppla av?"
+       },
+       {
+        "speaker": "Agneta",
+        "text": "Koppla av … ja, det är inte så lätt med tre barn och heltidsjobb! Men en kväll i veckan går jag på kör. Vi sjunger i två timmar, och då tänker jag inte på nånting annat. Efteråt går vi ofta och fikar, hela kören, och när jag kommer hem är jag alltid på bättre humör. Förut försökte jag med yoga, men jag somnade på mattan varje gång, haha. Så det har jag slutat med. Sången är min grej."
+       },
+       {
+        "speaker": "Reporter",
+        "text": "Sjunger du hemma också?"
+       },
+       {
+        "speaker": "Agneta",
+        "text": "Nej, inte alls. Barnen säger att jag sjunger falskt! Men i kören hörs det inte så mycket."
+       }
+      ],
+      "context": "Intervju"
+     },
+     "items": [
+      {
+       "id": "q23",
+       "type": "mcq",
+       "tags": [
+        "hör.detalj"
+       ],
+       "q": "Agneta sjunger i kör en gång i veckan.",
+       "qEn": "Rätt eller fel?",
+       "options": [
+        "Rätt",
+        "Fel"
+       ],
+       "answer": 0,
+       "explain": "'en kväll i veckan går jag på kör'.",
+       "explainEn": "One evening a week in a choir."
+      },
+      {
+       "id": "q24",
+       "type": "mcq",
+       "tags": [
+        "hör.detalj"
+       ],
+       "q": "Agneta håller fortfarande på med yoga.",
+       "qEn": "Rätt eller fel?",
+       "options": [
+        "Rätt",
+        "Fel"
+       ],
+       "answer": 1,
+       "explain": "Hon somnade på mattan och har slutat med yoga.",
+       "explainEn": "She stopped doing yoga."
+      }
+     ],
+     "image": {
+      "src": "hor-del-5.svg",
+      "alt": "En mikrofon mellan två rutor med Rätt och Fel",
+      "caption": "Del 5: Rätt eller Fel?"
+     }
+    },
+    {
+     "heading": "Intervju 2: Kalle",
+     "headingEn": "Interview 2",
+     "audio": {
+      "id": "i2",
+      "title": "Intervju 2: Kalle",
+      "maxPlays": 2,
+      "speakers": {
+       "Reporter": {
+        "voice": "f",
+        "cast": "nst-f30-mellansverige-x97"
+       },
+       "Kalle": {
+        "voice": "m",
+        "cast": "nst-m19-dalarna-145"
+       }
+      },
+      "script": [
+       {
+        "speaker": "Reporter",
+        "text": "Vad gör du när du vill koppla av?"
+       },
+       {
+        "speaker": "Kalle",
+        "text": "Jag går ut i skogen. Varje helg, vad det än är för väder. Jag tar med kaffe i en termos och sätter mig vid en sjö. Mobilen lämnar jag i bilen, för då kan ingen störa mig. Min sambo tycker att jag är lite konstig. Hon vill hellre åka till ett spa och ligga i varmt vatten. Det är inget för mig. Jag behöver tystnaden. Ibland ser jag en älg, och det är det bästa som finns. På vintern åker jag skidor dit i stället och gör upp en eld. Efter en sån dag sover jag som en stock."
+       }
+      ],
+      "context": "Intervju",
+      "noise": {
+       "sound": "rain",
+       "level": 0.2
+      }
+     },
+     "items": [
+      {
+       "id": "q25",
+       "type": "mcq",
+       "tags": [
+        "hör.detalj"
+       ],
+       "q": "Kalle tar med mobilen ut i skogen.",
+       "qEn": "Rätt eller fel?",
+       "options": [
+        "Rätt",
+        "Fel"
+       ],
+       "answer": 1,
+       "explain": "Mobilen lämnar han i bilen.",
+       "explainEn": "He leaves the phone in the car."
+      },
+      {
+       "id": "q26",
+       "type": "mcq",
+       "tags": [
+        "hör.detalj"
+       ],
+       "q": "Kalle och hans sambo kopplar av på olika sätt.",
+       "qEn": "Rätt eller fel?",
+       "options": [
+        "Rätt",
+        "Fel"
+       ],
+       "answer": 0,
+       "explain": "Han går i skogen, hon vill hellre åka till ett spa.",
+       "explainEn": "He: forest. She: spa."
+      }
+     ]
+    },
+    {
+     "heading": "Intervju 3: Soraya",
+     "headingEn": "Interview 3",
+     "audio": {
+      "id": "i3",
+      "title": "Intervju 3: Soraya",
+      "maxPlays": 2,
+      "speakers": {
+       "Reporter": {
+        "voice": "f",
+        "cast": "nst-f30-mellansverige-x97"
+       },
+       "Soraya": {
+        "voice": "f",
+        "cast": "nok-f-03"
+       }
+      },
+      "script": [
+       {
+        "speaker": "Reporter",
+        "text": "Vad gör du när du vill koppla av?"
+       },
+       {
+        "speaker": "Soraya",
+        "text": "Jag lagar mat. Många tycker att det är stressigt, men för mig är det tvärtom. På vardagarna hinner jag inte, men på söndagar sätter jag på musik och står i köket hela eftermiddagen. Gärna persisk mat som tar lång tid, som min mamma lagade. Det är som terapi för mig, jag glömmer allt annat. Det bästa är när vänner kommer och äter. Ibland bjuder jag grannarna också, då blir vi tolv runt bordet. Fast diska, det gör jag inte gärna. Det får min man göra, så har vi bestämt. Han klagar lite, men han äter ju också!"
+       }
+      ],
+      "context": "Intervju",
+      "noise": {
+       "sound": "kitchen",
+       "level": 0.2
+      }
+     },
+     "items": [
+      {
+       "id": "q27",
+       "type": "mcq",
+       "tags": [
+        "hör.detalj"
+       ],
+       "q": "Soraya tycker att det är stressigt att laga mat.",
+       "qEn": "Rätt eller fel?",
+       "options": [
+        "Rätt",
+        "Fel"
+       ],
+       "answer": 1,
+       "explain": "'för mig är det tvärtom' – det är avkopplande.",
+       "explainEn": "For her it is the opposite: relaxing."
+      },
+      {
+       "id": "q28",
+       "type": "mcq",
+       "tags": [
+        "hör.detalj"
+       ],
+       "q": "Det är Sorayas man som diskar.",
+       "qEn": "Rätt eller fel?",
+       "options": [
+        "Rätt",
+        "Fel"
+       ],
+       "answer": 0,
+       "explain": "'Det får min man göra'.",
+       "explainEn": "Her husband does the dishes."
+      }
+     ]
+    },
+    {
+     "heading": "Intervju 4: Göran",
+     "headingEn": "Interview 4",
+     "audio": {
+      "id": "i4",
+      "title": "Intervju 4: Göran",
+      "maxPlays": 2,
+      "speakers": {
+       "Reporter": {
+        "voice": "f",
+        "cast": "nst-f30-mellansverige-x97"
+       },
+       "Göran": {
+        "voice": "m",
+        "cast": "nst-m43-stockholm-236"
+       }
+      },
+      "script": [
+       {
+        "speaker": "Reporter",
+        "text": "Vad gör du när du vill koppla av?"
+       },
+       {
+        "speaker": "Göran",
+        "text": "Förr spelade jag golf, men knät klarar inte det längre, tyvärr. Golfklubborna har jag gett till min son. Så nu har jag andra vanor, lugnare vanor. Varje morgon löser jag korsord till frukosten, och på eftermiddagen tar jag en liten tupplur i soffan. En halvtimme, inte mer. Ibland tittar jag på gamla filmer med barnbarnen. Dom tycker att filmerna är tråkiga, men dom stannar för godiset, haha! Och på sommaren sitter jag på balkongen och lyssnar på radio. Min fru säger att jag har blivit en riktig pensionär. Och det har jag ju! Det är skönt att inte ha bråttom längre."
+       }
+      ],
+      "context": "Intervju"
+     },
+     "items": [
+      {
+       "id": "q29",
+       "type": "mcq",
+       "tags": [
+        "hör.detalj"
+       ],
+       "q": "Göran spelar golf varje vecka.",
+       "qEn": "Rätt eller fel?",
+       "options": [
+        "Rätt",
+        "Fel"
+       ],
+       "answer": 1,
+       "explain": "Han spelade golf förr, men knät klarar det inte längre.",
+       "explainEn": "He used to play golf."
+      },
+      {
+       "id": "q30",
+       "type": "mcq",
+       "tags": [
+        "hör.detalj"
+       ],
+       "q": "Göran sover en stund på eftermiddagen.",
+       "qEn": "Rätt eller fel?",
+       "options": [
+        "Rätt",
+        "Fel"
+       ],
+       "answer": 0,
+       "explain": "'på eftermiddagen tar jag en liten tupplur' (tupplur = kort sömn).",
+       "explainEn": "An afternoon nap."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
