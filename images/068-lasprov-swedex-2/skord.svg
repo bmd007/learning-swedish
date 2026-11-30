@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300"><rect width="600" height="300" fill="#ffffff"/>
+<polygon points="150,60 300,20 450,60" fill="#d9534f"/><rect x="150" y="60" width="300" height="20" fill="#f0ad4e"/>
+<line x1="160" y1="80" x2="160" y2="200" stroke="#555" stroke-width="5"/><line x1="440" y1="80" x2="440" y2="200" stroke="#555" stroke-width="5"/>
+<rect x="120" y="200" width="360" height="20" fill="#8a6d3b"/>
+<path d="M170 200 q60 -70 120 0 z" fill="#c69c6d"/>
+<g fill="#c9302c"><circle cx="200" cy="185" r="13"/><circle cx="225" cy="178" r="13"/><circle cx="250" cy="185" r="13"/></g>
+<g fill="#b58a52"><ellipse cx="340" cy="188" rx="16" ry="11"/><ellipse cx="370" cy="190" rx="16" ry="11"/><ellipse cx="355" cy="175" rx="16" ry="11"/></g>
+<ellipse cx="420" cy="186" rx="30" ry="15" fill="#d9a066"/>
+<text x="300" y="262" font-family="system-ui, sans-serif" font-size="22" text-anchor="middle" fill="#222">Skördefest: äpplen, potatis, bröd</text>
+</svg>

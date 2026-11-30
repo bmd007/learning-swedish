@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300"><rect width="600" height="300" fill="#ffffff"/>
+<rect x="40" y="40" width="520" height="240" rx="10" fill="#c69c6d"/>
+<text x="300" y="28" font-family="system-ui, sans-serif" font-size="22" text-anchor="middle" fill="#222">Extrajobb – åtta annonser</text>
+<g font-family="system-ui, sans-serif" font-size="20" font-weight="bold" fill="#222" text-anchor="middle">
+<rect x="60" y="60" width="110" height="95" fill="#fffbe6"/><text x="115" y="115">A</text>
+<rect x="185" y="60" width="110" height="95" fill="#e8f4ff"/><text x="240" y="115">B</text>
+<rect x="310" y="60" width="110" height="95" fill="#fdecef"/><text x="365" y="115">C</text>
+<rect x="435" y="60" width="110" height="95" fill="#eef9ea"/><text x="490" y="115">D</text>
+<rect x="60" y="170" width="110" height="95" fill="#eef9ea"/><text x="115" y="225">E</text>
+<rect x="185" y="170" width="110" height="95" fill="#fffbe6"/><text x="240" y="225">F</text>
+<rect x="310" y="170" width="110" height="95" fill="#e8f4ff"/><text x="365" y="225">G</text>
+<rect x="435" y="170" width="110" height="95" fill="#fdecef"/><text x="490" y="225">H</text></g>
+<g fill="#d9534f"><circle cx="115" cy="66" r="5"/><circle cx="240" cy="66" r="5"/><circle cx="365" cy="66" r="5"/><circle cx="490" cy="66" r="5"/><circle cx="115" cy="176" r="5"/><circle cx="240" cy="176" r="5"/><circle cx="365" cy="176" r="5"/><circle cx="490" cy="176" r="5"/></g>
+</svg>

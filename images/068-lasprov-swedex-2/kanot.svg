@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300"><rect width="600" height="300" fill="#ffffff"/>
+<rect width="600" height="150" fill="#e6f2fb"/><rect y="150" width="600" height="150" fill="#7fb3d9"/>
+<g fill="#2f6b34"><polygon points="0,150 30,60 60,150"/><polygon points="50,150 85,40 120,150"/><polygon points="110,150 140,70 170,150"/><polygon points="440,150 470,60 500,150"/><polygon points="490,150 525,45 560,150"/><polygon points="545,150 575,75 600,150"/></g>
+<path d="M200 205 q100 30 200 0 l-15 15 q-85 20 -170 0 z" fill="#c0392b"/>
+<circle cx="300" cy="180" r="12" fill="#f2c9a0"/><rect x="290" y="192" width="20" height="18" fill="#f0ad4e"/>
+<line x1="250" y1="230" x2="350" y2="170" stroke="#5b3a29" stroke-width="5"/>
+<text x="300" y="275" font-family="system-ui, sans-serif" font-size="22" text-anchor="middle" fill="#ffffff">Paddla, cykla, vandra</text>
+</svg>

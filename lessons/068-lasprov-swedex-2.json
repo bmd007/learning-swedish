@@ -1,0 +1,657 @@
+{
+ "id": "068-lasprov-swedex-2",
+ "title": "Läsprov: Swedex A2B1 – provtest 2",
+ "titleEn": "Reading test: Swedex A2B1 – mock test 2",
+ "mode": "exam",
+ "timeLimit": 60,
+ "hardStop": true,
+ "minutes": 60,
+ "scoring": {
+  "max": 30,
+  "A2": 17,
+  "B1": 22
+ },
+ "intro": "Ett helt läsprov som på riktiga Swedex A2B1, lika svårt som det officiella modellprovet. 60 minuter, 30 poäng, fyra delar, inga hjälpmedel. A2 = 17 poäng, B1 = 22 poäng. Tips: i del 2 måste alla villkor stämma, inte bara ett ord. I del 4 kan svaret vara 0. Använd tiden som blir över till att kontrollera del 2 och del 4.",
+ "introEn": "A full reading test like the real Swedex A2B1, as hard as the official model test. 60 minutes, 30 points, four parts, no aids. A2 = 17, B1 = 22. Tips: in part 2 every condition must fit, not just one word. In part 4 the answer can be 0. Use spare time to recheck parts 2 and 4.",
+ "sections": [
+  {
+   "id": "del1",
+   "title": "Läsförståelse Del 1",
+   "titleEn": "Reading Part 1",
+   "instructions": "Läs texterna och svara Ja eller Nej på fråga 1-10. Vilket alternativ är rätt? Kryssa för rätt alternativ!",
+   "instructionsEn": "Read the texts and answer Yes or No to questions 1–10.",
+   "parts": [
+    {
+     "heading": "Text 1",
+     "headingEn": "Text 1",
+     "passageTitle": "Brev från Maja",
+     "passage": "Sjöhaga den 3 september\n\nHej Daniel!\nTack för ditt långa mejl! Förlåt att jag inte har svarat förrän nu, men vi har haft fullt upp sedan vi flyttade hit i våras. Du vet ju att Tomas och jag länge har drömt om ett hus på landet. Nu har vi det: ett gammalt rött trähus vid en sjö, femton minuter från Arvika. Huset är fint, men det behöver mycket arbete. Taket läcker lite och köket är från 1960-talet, så vi målar och snickrar nästan varje kväll.\nJag har fått jobb på biblioteket inne i stan. Jag jobbar bara tisdagar, onsdagar och torsdagar, så resten av veckan kan jag vara här hemma och arbeta med huset.\nNu undrar jag om du vill komma och hälsa på oss i slutet av september. Då är det skördefest i byn, och det brukar vara mycket folk och god mat. Du kan ta tåget till Arvika, så hämtar jag dig vid stationen. Du behöver inte ta med lakan och handdukar, för vi har en gästsäng som är bäddad och klar. Men glöm inte stövlar! Det är ofta lerigt här på hösten, och våra egna stövlar är för små för dig.\nHälsa din mamma!\nKram,\nMaja",
+     "image": {
+      "src": "huset.svg",
+      "alt": "Ett rött trähus vid en sjö, en stege mot väggen och ett par stövlar",
+      "size": "small"
+     },
+     "items": [
+      {
+       "id": "l1",
+       "type": "mcq",
+       "tags": [
+        "läs.janej"
+       ],
+       "q": "Maja och Tomas har bott i huset i många år.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 1,
+       "explain": "Nej. De flyttade dit i våras (\"sedan vi flyttade hit i våras\"). De har länge drömt om ett hus, men inte bott där länge.",
+       "explainEn": "No. They moved there this spring. They dreamed of a house for a long time, but have not lived there long."
+      },
+      {
+       "id": "l2",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.synonym"
+       ],
+       "q": "Huset måste renoveras.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 0,
+       "explain": "Ja. \"Huset ... behöver mycket arbete\": taket läcker och köket är gammalt, så de målar och snickrar.",
+       "explainEn": "Yes. The house needs a lot of work: the roof leaks and the kitchen is old."
+      },
+      {
+       "id": "l3",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.slutsats"
+       ],
+       "q": "Maja är ledig från jobbet några dagar i veckan.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 0,
+       "explain": "Ja. Hon jobbar bara tisdag–torsdag. Resten av veckan är hon hemma.",
+       "explainEn": "Yes. She only works Tuesday–Thursday."
+      },
+      {
+       "id": "l4",
+       "type": "mcq",
+       "tags": [
+        "läs.janej"
+       ],
+       "q": "Daniel kan låna stövlar av Maja och Tomas.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 1,
+       "explain": "Nej. \"Glöm inte stövlar!\" – deras egna stövlar är för små för Daniel. Det han inte behöver ta med är lakan och handdukar.",
+       "explainEn": "No. He must bring boots; theirs are too small. He doesn't need to bring sheets and towels."
+      }
+     ]
+    },
+    {
+     "heading": "Text 2",
+     "headingEn": "Text 2",
+     "passageTitle": "Skördefesten i Sjöhaga",
+     "passage": "Sedan 1992 firar vi hösten i Sjöhaga den sista helgen i september. Själva festen pågår i tre dagar, från fredag till söndag. Men redan på torsdagen öppnar byns gårdar för besökare, och på måndagen avslutar vi med en stor loppmarknad vid skolan.\n\nUnder festen säljer bönder från hela Värmland potatis, äpplen, ost, honung och nybakat bröd. I tältet vid sjön kan du lyssna på folkmusik, och barnen kan rida på ponny eller lära sig pressa äppelmust. På lördagskvällen dansar vi till levande musik på bryggan, och på söndagen röstar besökarna fram årets bästa äppelkaka. Alla aktiviteter för barn är utomhus, så klä dig efter vädret!\n\nEntrén är gratis. Parkering finns vid skolan och kostar 40 kronor per dag.\n\nVarmt välkommen!",
+     "image": {
+      "src": "skord.svg",
+      "alt": "En korg med äpplen, potatis och ett bröd framför ett marknadstält",
+      "size": "small"
+     },
+     "items": [
+      {
+       "id": "l5",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.detalj"
+       ],
+       "q": "Skördefesten är fem dagar lång.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 1,
+       "explain": "Nej. \"Själva festen pågår i tre dagar\" (fredag–söndag). Torsdag och måndag finns andra aktiviteter (gårdarna, loppmarknaden), men det är inte festen.",
+       "explainEn": "No. The festival itself lasts three days. Thursday and Monday have extra activities, but they are not the festival."
+      },
+      {
+       "id": "l6",
+       "type": "mcq",
+       "tags": [
+        "läs.janej"
+       ],
+       "q": "På festen kan man köpa mat från bönder i området.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 0,
+       "explain": "Ja. \"Bönder från hela Värmland\" säljer potatis, äpplen, ost, honung och bröd.",
+       "explainEn": "Yes. Farmers from Värmland sell potatoes, apples, cheese, honey and bread."
+      },
+      {
+       "id": "l7",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.detalj"
+       ],
+       "q": "Man måste betala för att komma in på festen.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 1,
+       "explain": "Nej. \"Entrén är gratis.\" Det är parkeringen som kostar 40 kronor.",
+       "explainEn": "No. Entry is free. Only parking costs 40 kronor."
+      }
+     ]
+    },
+    {
+     "heading": "Text 3",
+     "headingEn": "Text 3",
+     "passageTitle": "Sjöhaga Kanot & Cykel – paddla, cykla, vandra",
+     "passage": "Värmland är skog och vatten så långt ögat når. Hos oss vid kyrkan i Sjöhaga kan du hyra kanoter, kajaker och cyklar från första maj till sista september. I juli har vi öppet varje dag kl. 9–20, resten av säsongen kl. 10–18. Du får karta, flytväst och goda råd om vilka vägar du ska välja.\n\nÄr du ny på att paddla? Varje lördag i juni och juli har vi en nybörjarkurs på tre timmar. Kursen hålls på svenska och engelska. Barn under tolv år får paddla tillsammans med en vuxen. Anmäl dig senast dagen före.\n\nVill du hellre gå? Sjöleden är tolv kilometer lång och går runt hela sjön. Den som inte orkar gå hela vägen kan vända vid badplatsen efter halva sträckan eller ta vår båt tillbaka.\n\nHundar är välkomna!",
+     "image": {
+      "src": "kanot.svg",
+      "alt": "En kanot på en sjö med skog runt omkring",
+      "size": "small"
+     },
+     "items": [
+      {
+       "id": "l8",
+       "type": "mcq",
+       "tags": [
+        "läs.janej"
+       ],
+       "q": "Man kan hyra cykel hos Sjöhaga Kanot & Cykel hela året.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 1,
+       "explain": "Nej. Uthyrningen är öppen \"från första maj till sista september\".",
+       "explainEn": "No. Rental is open from 1 May to 30 September."
+      },
+      {
+       "id": "l9",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.synonym"
+       ],
+       "q": "Man måste boka plats på nybörjarkursen i förväg.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 0,
+       "explain": "Ja. \"Anmäl dig senast dagen före.\" Anmäla sig = boka plats.",
+       "explainEn": "Yes. \"Sign up the day before at the latest.\""
+      },
+      {
+       "id": "l10",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.synonym"
+       ],
+       "q": "Det går att gå en kortare promenad än hela Sjöleden.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 0,
+       "explain": "Ja. Man kan vända vid badplatsen efter halva sträckan (sex kilometer) eller ta båten tillbaka.",
+       "explainEn": "Yes. You can turn back halfway or take the boat back."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "del2",
+   "title": "Läsförståelse Del 2",
+   "titleEn": "Reading Part 2",
+   "instructions": "Välj vilken annons som passar bäst och svara på frågorna 11-16. Alla personerna (11-16) söker ett extrajobb. Vilken annons (A-H) passar bäst för de olika personerna (11–16)? Du kan inte välja samma annons flera gånger. Skriv till exempel: Annons: L",
+   "instructionsEn": "Which ad (A–H) fits each person best? You cannot choose the same ad twice.",
+   "parts": [
+    {
+     "heading": "Annons A",
+     "headingEn": "Ad A",
+     "passageTitle": "Annons A:",
+     "passage": "Café Solrosen i Hamnparken\nsöker glad sommarpersonal!\n\nJobba helger i juni, juli och augusti.\nDu är minst 18 år och kan prata svenska och engelska.\nErfarenhet av kassa är ett plus.\n\nSkicka din ansökan till\njobb@cafesolrosen.se",
+     "image": {
+      "src": "annonser.svg",
+      "alt": "En anslagstavla med åtta lappar: jobbannonser",
+      "size": "small"
+     }
+    },
+    {
+     "heading": "Annons B",
+     "headingEn": "Ad B",
+     "passageTitle": "Annons B:",
+     "passage": "Sommarjobb på Turistbyrån\nHjälp våra besökare att hitta rätt i stan!\n\nDu svarar på frågor i disken, i telefon och på mejl.\nPeriod: 15 juni – 15 augusti\nDu är minst 16 år och talar svenska och engelska.\nTyska eller franska är en fördel.\n\nTuristbyrån, Stora torget 2\nwww.besokstan.se"
+    },
+    {
+     "heading": "Annons C",
+     "headingEn": "Ad C",
+     "passageTitle": "Annons C:",
+     "passage": "Hundvakt sökes!\n\nVi är två hundägare på Lindvägen som arbetar heltid.\nVåra hundar Sixten och Molly behöver en lång promenad mitt på dagen,\nmåndag–fredag kl. 11–13.\nVi betalar 120 kr i timmen.\n\nRing Karin: 070-312 45 67"
+    },
+    {
+     "heading": "Annons D",
+     "headingEn": "Ad D",
+     "passageTitle": "Annons D:",
+     "passage": "Läxhjälpen söker lärare i matematik!\n\nHjälp elever i årskurs 7–9 med läxorna.\nMåndag–torsdag kl. 15–17.\nDu har läst matematik på universitetet eller är utbildad lärare.\nLön enligt avtal.\n\nwww.laxhjalpen.se"
+    },
+    {
+     "heading": "Annons E",
+     "headingEn": "Ad E",
+     "passageTitle": "Annons E:",
+     "passage": "Sommarvikarier till hemtjänsten\n\nVill du göra skillnad för äldre i vår kommun?\nVi söker personal som kan arbeta hela sommaren, vecka 24–33.\nDu har körkort och gärna erfarenhet av vård.\nArbetstider: dag, kväll och helg enligt schema.\n\nAnsök senast 15 april på\nwww.kommunen.se/jobb"
+    },
+    {
+     "heading": "Annons F",
+     "headingEn": "Ad F",
+     "passageTitle": "Annons F:",
+     "passage": "Morgonpigg? Bli tidningsbud!\n\nDela ut tidningar i ditt område innan staden vaknar.\nArbetstid: kl. 4.00–6.30, måndag–fredag.\nVi lånar ut cykel och regnkläder.\nFrån 16 år. Året runt.\n\nRing oss: 0771-15 15 15"
+    },
+    {
+     "heading": "Annons G",
+     "headingEn": "Ad G",
+     "passageTitle": "Annons G:",
+     "passage": "Studieförbundet Kunskap söker cirkelledare\n\nLed en grupp vuxna i Vardagsekonomi:\nbudget, räkningar och procent.\nTisdagar kl. 18–20, september–december.\nDu är bra på siffror och tycker om att förklara.\n\nMejla oss: kurs@sfkunskap.se"
+    },
+    {
+     "heading": "Annons H",
+     "headingEn": "Ad H",
+     "passageTitle": "Annons H:",
+     "passage": "Bageriet på Hörnet söker personal\n\nVi bakar bröd och bullar och har tolv bord för gäster.\nDu serverar kaffe, tar betalt och håller rent.\nMåndag–fredag kl. 7–15. På helgerna har vi stängt.\nFast anställning, året runt.\n\nKom in med ditt CV!"
+    },
+    {
+     "heading": "Frågor 11–16",
+     "headingEn": "Questions 11–16",
+     "options": [
+      "A.",
+      "B.",
+      "C.",
+      "D.",
+      "E.",
+      "F.",
+      "G.",
+      "H."
+     ],
+     "items": [
+      {
+       "id": "l11",
+       "type": "select",
+       "tags": [
+        "läs.matcha"
+       ],
+       "q": "Leila har arbetat på ett kafé i Teheran och vill gärna göra något liknande i Sverige. Hon läser svenska på lördagar och söndagar. Hon söker ett jobb som hon kan ha länge.",
+       "answer": 7,
+       "explain": "Annons H: servering i ett bageri (\"tolv bord för gäster\", \"serverar kaffe\"), måndag–fredag, fast anställning året runt. Fällan är A (\"Café\"): där jobbar man på helger och bara på sommaren.",
+       "explainEn": "Ad H: a bakery with tables, coffee, weekdays only, permanent all year. Trap: A says 'Café' but is weekends and summer only."
+      },
+      {
+       "id": "l12",
+       "type": "select",
+       "tags": [
+        "läs.matcha"
+       ],
+       "q": "Elsa är 17 år och går på gymnasiet. Hon vill tjäna pengar under sommarlovet. Hon talar flera språk och tycker om att hjälpa människor.",
+       "answer": 1,
+       "explain": "Annons B: sommarjobb, minst 16 år, svenska och engelska (tyska/franska en fördel), man hjälper besökare. Fällan är A: sommar och engelska, men man måste vara minst 18 år. E kräver körkort (inte möjligt vid 17 år).",
+       "explainEn": "Ad B: summer job, age 16+, languages, helping visitors. Trap: A (summer, English) needs age 18."
+      },
+      {
+       "id": "l13",
+       "type": "select",
+       "tags": [
+        "läs.matcha"
+       ],
+       "q": "Omid jobbar natt på ett lager och sover på förmiddagen. Runt lunch är han ledig. Han tycker om djur och vill gärna röra på sig mer.",
+       "answer": 2,
+       "explain": "Annons C: hundpromenader måndag–fredag kl. 11–13, mitt på dagen. F (tidningsbud kl. 4–6.30) passar inte en som jobbar natt och sover på morgonen.",
+       "explainEn": "Ad C: walking dogs at midday. F is early morning, when Omid works or sleeps."
+      },
+      {
+       "id": "l14",
+       "type": "select",
+       "tags": [
+        "läs.matcha"
+       ],
+       "q": "Sofia har undervisat i matematik i trettio år och är nu pensionär. Hon saknar att undervisa men vill bara arbeta en kväll i veckan. Hon tycker bäst om att arbeta med vuxna.",
+       "answer": 6,
+       "explain": "Annons G: vuxna, vardagsekonomi (budget, procent = matematik), en kväll i veckan (tisdagar 18–20). Fällan är D (\"matematik\"): där är det elever i årskurs 7–9 och fyra eftermiddagar i veckan.",
+       "explainEn": "Ad G: adults, everyday maths, one evening a week. Trap: D says 'mathematics' but is teenagers, four afternoons."
+      },
+      {
+       "id": "l15",
+       "type": "select",
+       "tags": [
+        "läs.matcha"
+       ],
+       "q": "Ahmed läser till sjuksköterska och har sommarlov från juni till slutet av augusti. Han har körkort och vill gärna arbeta med gamla människor.",
+       "answer": 4,
+       "explain": "Annons E: hemtjänst för äldre (= gamla människor), hela sommaren, körkort krävs.",
+       "explainEn": "Ad E: home care for the elderly, the whole summer, driving licence."
+      },
+      {
+       "id": "l16",
+       "type": "select",
+       "tags": [
+        "läs.matcha"
+       ],
+       "q": "Jonas studerar på universitetet och har föreläsningar från klockan nio varje vardag. Han vill jobba innan han åker till universitetet och få lite motion samtidigt.",
+       "answer": 5,
+       "explain": "Annons F: tidningsbud kl. 4–6.30 måndag–fredag, med cykel (= motion). Klart före klockan nio.",
+       "explainEn": "Ad F: newspaper delivery by bike before 6.30 on weekdays."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "del3",
+   "title": "Läsförståelse Del 3",
+   "titleEn": "Reading Part 3",
+   "instructions": "Läs texterna och svara på frågorna 17-22. Vilket alternativ är rätt? Kryssa för rätt alternativ!",
+   "instructionsEn": "Read the texts and answer questions 17–22. Choose the right option.",
+   "parts": [
+    {
+     "heading": "Text 1",
+     "headingEn": "Text 1",
+     "passage": "När mitt företag för tre år sedan sa att vi fick arbeta hemifrån så mycket vi ville, blev jag glad. Äntligen slapp jag väckarklockan klockan sex och den fulla bussen in till stan. Jag räknade ut att jag skulle spara nästan en och en halv timme varje dag. Den tiden skulle jag använda till träning, böcker och vänner. Så blev det inte.\n\nI början var allt nytt och roligt. Jag jobbade i mjukisbyxor, drack kaffe på balkongen och kunde tvätta mellan mötena. Lunchen åt jag ofta stående vid diskbänken. Men efter några månader märkte jag att arbetsdagarna blev längre, inte kortare. Datorn stod ju på köksbordet. Jag svarade på mejl sent på kvällen och på helgerna, för det fanns ingen dörr att stänga efter mig.\n\nDet värsta var ändå tystnaden. På kontoret pratade vi i fikarummet, skrattade i korridoren och hjälpte varandra med små problem. Hemma ser jag mina kollegor bara som små rutor på en skärm. Ingen märker om jag har en dålig dag, och de nyanställda har jag aldrig träffat på riktigt. Ibland går det en hel dag utan att jag säger ett enda ord.\n\nNu förstår jag också att bussresan inte var bortkastad tid. Det var min egen stund. På morgonen hann jag tänka igenom dagen, och på eftermiddagen kunde jag lämna jobbet bakom mig innan jag kom hem. I dag går jag direkt från ett videomöte till middagen, och huvudet är fortfarande fullt av arbete.\n\nJag vet att många trivs med att jobba hemma, och jag tycker inte att någon ska tvingas tillbaka. Men jag skulle önska att fler chefer förstod att ett kontor är mer än skrivbord och datorer. Det är en plats där man hör till. Därför föreslår jag att vi som vill ska kunna träffas på kontoret minst två dagar i veckan, samma dagar för hela gruppen. Annars sitter vi där ensamma igen, bara på en annan stol.\n\nSaknar fikarummet",
+     "image": {
+      "src": "insandare.svg",
+      "alt": "En tidningssida med rubriken Insändare",
+      "size": "small"
+     },
+     "items": [
+      {
+       "id": "l17",
+       "type": "mcq",
+       "tags": [
+        "läs.detalj"
+       ],
+       "q": "När skribenten började arbeta hemma trodde hon att hon skulle…",
+       "options": [
+        "…få mer tid över till annat än jobbet.",
+        "…arbeta mer än förut.",
+        "…träffa sina kollegor oftare."
+       ],
+       "answer": 0,
+       "explain": "Hon räknade med att spara en och en halv timme om dagen till träning, böcker och vänner. Att hon jobbade mer är det som hände sedan, inte det hon trodde.",
+       "explainEn": "She expected to save 1.5 hours a day for training, books and friends. Working more is what actually happened."
+      },
+      {
+       "id": "l18",
+       "type": "mcq",
+       "tags": [
+        "läs.slutsats"
+       ],
+       "q": "Vad tycker skribenten i dag om resan till jobbet?",
+       "options": [
+        "Den tog för mycket tid från dagen.",
+        "Den hjälpte henne att skilja på arbete och fritid.",
+        "Den var bra för att hon kunde läsa i bussen."
+       ],
+       "answer": 1,
+       "explain": "\"Bussresan var inte bortkastad tid. Det var min egen stund\" – hon kunde lämna jobbet bakom sig innan hon kom hem. Alternativ A använder ordet tid, men säger motsatsen.",
+       "explainEn": "The bus trip was 'her own moment' to leave work behind. Option A reuses 'time' but says the opposite."
+      },
+      {
+       "id": "l19",
+       "type": "mcq",
+       "tags": [
+        "läs.detalj"
+       ],
+       "q": "Vad föreslår skribenten?",
+       "options": [
+        "Att alla ska arbeta på kontoret varje dag.",
+        "Att cheferna ska bestämma när var och en arbetar hemma.",
+        "Att gruppen ska ha gemensamma kontorsdagar."
+       ],
+       "answer": 2,
+       "explain": "\"Minst två dagar i veckan, samma dagar för hela gruppen.\" Hon vill inte att någon ska tvingas tillbaka varje dag.",
+       "explainEn": "At least two days a week, the same days for the whole group."
+      },
+      {
+       "id": "l20",
+       "type": "mcq",
+       "tags": [
+        "läs.huvudtanke"
+       ],
+       "q": "Vilket alternativ passar som rubrik för texten från Saknar fikarummet?",
+       "options": [
+        "Frihet i mjukisbyxor.",
+        "Kortare arbetsdagar.",
+        "Ensam vid köksbordet."
+       ],
+       "answer": 2,
+       "explain": "Huvudtanken: hemma är hon ensam och saknar kollegorna (tystnaden, datorn på köksbordet). A är det hon tyckte i början. B är fel: dagarna blev längre.",
+       "explainEn": "Main idea: working at home made her lonely. A is only how it started; B is wrong (the days got longer)."
+      }
+     ]
+    },
+    {
+     "heading": "Text 2",
+     "headingEn": "Text 2",
+     "passage": "Varje morgon på väg till jobbet måste jag kliva över minst tre elsparkcyklar. De ligger mitt på trottoaren, vid busshållplatsen och utanför ingången till vårdcentralen. Förra veckan såg jag en äldre man med rollator som inte kom förbi och fick gå ut i gatan bland bilarna. Det kunde ha slutat illa.\n\nJag har inget emot själva cyklarna. Många av mina grannar använder dem för att komma till tåget, och det är bättre än att ta bilen. Men det kan inte vara så svårt att ställa dem rätt. Varför finns det inga särskilda parkeringar för dem, som för vanliga cyklar? Det skulle göra trottoarerna säkrare för alla. Den som lämnar sin cykel någon annanstans borde få betala en avgift.\n\nTrött fotgängare",
+     "image": {
+      "src": "sparkcykel.svg",
+      "alt": "En elsparkcykel ligger på trottoaren framför en man med rollator",
+      "size": "small"
+     },
+     "items": [
+      {
+       "id": "l21",
+       "type": "mcq",
+       "tags": [
+        "läs.slutsats"
+       ],
+       "q": "Trött fotgängare tycker att…",
+       "options": [
+        "…elsparkcyklar inte borde finnas i staden.",
+        "…äldre personer ska gå på andra gator.",
+        "…det behövs bestämda platser där man ställer cyklarna."
+       ],
+       "answer": 2,
+       "explain": "Han vill ha \"särskilda parkeringar\" för elsparkcyklar. Han skriver: \"Jag har inget emot själva cyklarna.\"",
+       "explainEn": "He wants special parking places. He has nothing against the scooters themselves."
+      },
+      {
+       "id": "l22",
+       "type": "mcq",
+       "tags": [
+        "läs.huvudtanke"
+       ],
+       "q": "Vilket alternativ passar som rubrik för texten från Trött fotgängare?",
+       "options": [
+        "Ordning på trottoaren.",
+        "Förbjud sparkcyklarna!",
+        "Snabbare till tåget."
+       ],
+       "answer": 0,
+       "explain": "Han vill att cyklarna ställs rätt, inte att de förbjuds. B säger motsatsen till hans åsikt; C är bara en detalj.",
+       "explainEn": "He wants order, not a ban. B is the opposite of his view; C is a detail."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "del4",
+   "title": "Läsförståelse Del 4",
+   "titleEn": "Reading Part 4",
+   "instructions": "Läs texten och svara på frågorna 23-30. Läs texten om att sitta stilla. Var exakt i texten står det? I vilken mening? Numret står före meningen. Exempel: Man sitter både hemma, på jobbet och när man reser. Mening: 2. Observera att du kanske inte hittar svaret till någon eller några uppgifter i texten. Exempel: Det är farligare att sitta i bilen än på bussen. Mening: 0. Frågorna är i kronologisk ordning.",
+   "instructionsEn": "Read the text and answer 23–30. In which sentence does it say this? Write the number, or 0 if it is not in the text. The questions are in chronological order.",
+   "parts": [
+    {
+     "heading": "Text",
+     "headingEn": "Text",
+     "passage": "Sitt mindre – rör dig mer\n\n(1)Enligt flera undersökningar sitter vuxna svenskar stilla ungefär nio timmar om dagen. (2)Vi sitter vid frukostbordet, i bilen eller på bussen, framför datorn på jobbet och i soffan på kvällen. (3)Om man räknar med sömnen tillbringar många av oss nästan hela dygnet utan att röra sig särskilt mycket. (4)För hundra år sedan såg livet helt annorlunda ut, eftersom de flesta då arbetade med kroppen på gårdar, i skogen eller i fabriker. (5)I dag sköter maskiner och datorer en stor del av det tunga arbetet. (6)Det har gjort vardagen lättare på många sätt, men det har också gett oss nya hälsoproblem som våra far- och morföräldrar inte hade.\n\n(7)Forskare har länge undrat hur kroppen påverkas när vi sitter för mycket, och de har gjort många undersökningar. (8)Redan på 1950-talet visade en undersökning i London att konduktörerna på stadens dubbeldäckade bussar, som gick upp och ner för trapporna hela dagen, fick hjärtproblem mer sällan än chaufförerna, som satt still. (9)Den tidens forskare trodde att skillnaden berodde på att chaufförerna hade ett mer stressigt arbete. (10)I dag vet man att själva sittandet är en viktig orsak.\n\n(11)När vi sitter still länge, till exempel framför en film eller under en lång bilresa, arbetar musklerna i benen nästan inte alls. (12)Då förbränner kroppen mindre socker och fett, och blodet rör sig långsammare. (13)Det ökar på sikt risken för hjärtsjukdomar, diabetes och problem med ryggen. (14)Det som överraskar många är att det inte alltid hjälper att träna: den som springer en mil på morgonen men sedan sitter still resten av dagen kan ändå få samma problem. (15)Därför ser forskarna i dag stillasittande som ett eget hälsoproblem.\n\n(16)Vad kan man då göra? (17)Det viktigaste rådet från forskarna är att bryta de långa perioderna av sittande. (18)Man behöver inte göra något svårt eller ansträngande. (19)Det räcker att resa sig upp och röra lite på sig minst en gång i halvtimmen. (20)Man kan till exempel hämta ett glas vatten, gå bort till skrivaren eller ta trappan i stället för hissen. (21)Många glömmer ändå pauserna när de har mycket att göra eller är mitt i en intressant uppgift. (22)Därför finns det appar och armbandsklockor som vibrerar när man har suttit still för länge. (23)Apparna laddar man ner till mobilen, och klockorna säljs i de flesta sportaffärer.\n\n(24)Även på arbetsplatserna har man börjat tänka nytt, eftersom friska medarbetare är bra för både personalen och företaget. (25)På allt fler kontor finns det skrivbord som man kan höja och sänka, så att personalen kan stå upp en del av dagen. (26)Vissa företag har också infört gående möten, där kollegorna tar en promenad tillsammans i stället för att sitta i ett mötesrum. (27)Många säger att de får bättre idéer och att mötena blir kortare när de är i rörelse.\n\n(28)Skrivbord som går att höja och sänka har också blivit populära i hemmen de senaste åren. (29)Särskilt de som arbetar hemifrån några dagar i veckan vill gärna ha ett sådant bord i arbetsrummet.\n\n(30)Barn sitter också mer än förr, både i skolan och på fritiden, där mobilen och datorn tar allt mer tid. (31)Många skolor har därför infört korta rörelsepauser mitt i lektionerna, då eleverna dansar, hoppar eller sträcker på sig i några minuter. (32)Lärarna berättar att eleverna ofta blir lugnare och har lättare att koncentrera sig efteråt.",
+     "image": {
+      "src": "sitta.svg",
+      "alt": "En person står upp bredvid ett skrivbord och en stol, en klocka på väggen",
+      "size": "small"
+     },
+     "options": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32"
+     ],
+     "items": [
+      {
+       "id": "l23",
+       "type": "select",
+       "input": "number",
+       "tags": [
+        "läs.synonym",
+        "läs.del4"
+       ],
+       "q": "Förr hade de flesta ett arbete där de rörde sig mycket.",
+       "answer": 4,
+       "explain": "Mening 4: för hundra år sedan arbetade de flesta med kroppen. Mening 5 handlar om i dag.",
+       "explainEn": "Sentence 4: a hundred years ago most people worked with their bodies."
+      },
+      {
+       "id": "l24",
+       "type": "select",
+       "input": "number",
+       "tags": [
+        "läs.synonym",
+        "läs.del4"
+       ],
+       "q": "Man upptäckte tidigt att personer som rörde sig i arbetet hade friskare hjärtan.",
+       "answer": 8,
+       "explain": "Mening 8: redan på 1950-talet (= tidigt) fick konduktörerna, som gick i trapporna, hjärtproblem mer sällan. Mening 9 (\"den tidens forskare\") handlar om vad man trodde var orsaken, och mening 10 handlar om i dag.",
+       "explainEn": "Sentence 8: already in the 1950s (= early). Sentence 9 points back ('those days') and is about the cause they believed in."
+      },
+      {
+       "id": "l25",
+       "type": "select",
+       "input": "number",
+       "tags": [
+        "läs.synonym",
+        "läs.del4"
+       ],
+       "q": "Även personer som motionerar regelbundet kan få problem av att sitta för mycket.",
+       "answer": 14,
+       "explain": "Mening 14: den som springer en mil på morgonen men sedan sitter still kan ändå få samma problem. Motionera = träna, springa.",
+       "explainEn": "Sentence 14: even someone who runs in the morning can get the same problems."
+      },
+      {
+       "id": "l26",
+       "type": "select",
+       "input": "number",
+       "tags": [
+        "läs.synonym",
+        "läs.del4"
+       ],
+       "q": "Man ska inte sitta still längre än en halvtimme i taget.",
+       "answer": 19,
+       "explain": "Mening 19: resa sig upp minst en gång i halvtimmen = aldrig sitta mer än 30 minuter. Mening 17 är för allmän (\"bryta de långa perioderna\").",
+       "explainEn": "Sentence 19: stand up at least once every half hour = never sit more than 30 minutes."
+      },
+      {
+       "id": "l27",
+       "type": "select",
+       "input": "number",
+       "tags": [
+        "läs.synonym",
+        "läs.del4",
+        "läs.mening-0"
+       ],
+       "q": "Det kostar mycket att köpa en klocka som säger till när man har suttit för länge.",
+       "answer": 0,
+       "explain": "0. Mening 22–23 handlar om klockorna och var man köper dem (sportaffärer), men texten säger inget om priset.",
+       "explainEn": "0. Sentences 22–23 say where you buy the watches, not what they cost."
+      },
+      {
+       "id": "l28",
+       "type": "select",
+       "input": "number",
+       "tags": [
+        "läs.synonym",
+        "läs.del4"
+       ],
+       "q": "En del kollegor diskuterar arbetet medan de promenerar.",
+       "answer": 26,
+       "explain": "Mening 26: gående möten, kollegorna tar en promenad i stället för att sitta i ett mötesrum.",
+       "explainEn": "Sentence 26: walking meetings."
+      },
+      {
+       "id": "l29",
+       "type": "select",
+       "input": "number",
+       "tags": [
+        "läs.synonym",
+        "läs.del4",
+        "läs.mening-0"
+       ],
+       "q": "Man kan låna ett höj- och sänkbart skrivbord av arbetsgivaren och ta hem det.",
+       "answer": 0,
+       "explain": "0. Mening 25 handlar om skrivbord på kontoret, mening 28–29 om skrivbord hemma. Ingen mening säger att man lånar ett bord av jobbet.",
+       "explainEn": "0. Sentence 25 = desks at the office, 28–29 = desks at home. Nothing about borrowing one from your employer."
+      },
+      {
+       "id": "l30",
+       "type": "select",
+       "input": "number",
+       "tags": [
+        "läs.synonym",
+        "läs.del4"
+       ],
+       "q": "Efter att ha rört på sig orkar eleverna fokusera bättre på skolarbetet.",
+       "answer": 32,
+       "explain": "Mening 32: eleverna har lättare att koncentrera sig efteråt (= efter rörelsepauserna).",
+       "explainEn": "Sentence 32: pupils find it easier to concentrate afterwards."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
