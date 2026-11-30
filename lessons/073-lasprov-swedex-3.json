@@ -1,0 +1,660 @@
+{
+ "id": "073-lasprov-swedex-3",
+ "title": "Läsprov: Swedex A2B1 – provtest 3",
+ "titleEn": "Reading test: Swedex A2B1 – mock test 3",
+ "mode": "exam",
+ "timeLimit": 60,
+ "hardStop": true,
+ "minutes": 60,
+ "scoring": {
+  "max": 30,
+  "A2": 17,
+  "B1": 22
+ },
+ "intro": "Ett helt läsprov som på riktiga Swedex A2B1, minst lika svårt som det officiella modellprovet. 60 minuter, 30 poäng, fyra delar, inga hjälpmedel. A2 = 17 poäng, B1 = 22 poäng. Tips: i del 2 måste alla villkor stämma, inte bara ett ord. I del 4 kan svaret vara 0. Använd tiden som blir över till att kontrollera del 2 och del 4.",
+ "introEn": "A full reading test like the real Swedex A2B1, at least as hard as the official model test. 60 minutes, 30 points, four parts, no aids. A2 = 17, B1 = 22. Tips: in part 2 every condition must fit, not just one word. In part 4 the answer can be 0. Use spare time to recheck parts 2 and 4.",
+ "sections": [
+  {
+   "id": "del1",
+   "title": "Läsförståelse Del 1",
+   "titleEn": "Reading Part 1",
+   "instructions": "Läs texterna och svara Ja eller Nej på fråga 1-10. Vilket alternativ är rätt? Kryssa för rätt alternativ!",
+   "instructionsEn": "Read the texts and answer Yes or No to questions 1–10.",
+   "parts": [
+    {
+     "heading": "Text 1",
+     "headingEn": "Text 1",
+     "passageTitle": "Brev från Ellen",
+     "passage": "Göteborg den 2 april\n\nHej Farid!\nTack för vykortet från Kreta! Det såg ut som en härlig semester, och jag hoppas att barnen fick bada mycket. Förlåt att jag inte har hört av mig på så länge. Sedan jul har jag nästan inte gjort något annat än att jobba och träna. Jag har nämligen anmält mig till Hamnloppet, ett halvmaraton här i Göteborg den 18 maj. Jag har aldrig sprungit så långt förut, så jag är ganska nervös. För ett år sedan blev jag andfådd bara av att springa till bussen!\nMin kollega Petra, som har sprungit många lopp, har gjort ett träningsschema åt mig. Jag springer fyra gånger i veckan. Oftast är det korta pass på fem eller sex kilometer, men på söndagarna springer jag långt, ungefär femton kilometer. Jag har också köpt nya skor. De var dyra, men nu har jag inte ont i fötterna längre.\nNu undrar jag om du vill komma hit och heja på mig. Min bror Adam kommer också, så ni kan stå tillsammans vid målet. Du får gärna sova på min bäddsoffa, men ta med en egen kudde, för jag har bara en. Efter loppet bjuder jag på middag – det har jag lovat mig själv.\nHör av dig snart!\nKram,\nEllen",
+     "image": {
+      "src": "brev.svg",
+      "alt": "Ett brev och ett par löparskor",
+      "size": "small"
+     },
+     "items": [
+      {
+       "id": "l1",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.synonym"
+       ],
+       "q": "Ellen har haft ont om tid de senaste månaderna.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 0,
+       "explain": "Ja. \"Sedan jul har jag nästan inte gjort något annat än att jobba och träna.\" Brevet är skrivet den 2 april, så det är flera månader.",
+       "explainEn": "Yes. Since Christmas she has done almost nothing but work and train; the letter is from 2 April."
+      },
+      {
+       "id": "l2",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.slutsats"
+       ],
+       "q": "Ellen har alltid varit i bra form.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 1,
+       "explain": "Nej. \"För ett år sedan blev jag andfådd bara av att springa till bussen.\" Hon har aldrig sprungit så långt förut.",
+       "explainEn": "No. A year ago she got out of breath just running for the bus."
+      },
+      {
+       "id": "l3",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.detalj"
+       ],
+       "q": "Ellen springer ungefär femton kilometer varje gång hon tränar.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 1,
+       "explain": "Nej. Femton kilometer springer hon bara på söndagarna. \"Oftast är det korta pass på fem eller sex kilometer.\"",
+       "explainEn": "No. Fifteen km only on Sundays; most runs are five or six km."
+      },
+      {
+       "id": "l4",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.synonym"
+       ],
+       "q": "Farid kommer att få sällskap när han tittar på loppet.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 0,
+       "explain": "Ja. Ellens bror Adam kommer också, \"så ni kan stå tillsammans vid målet\". Sällskap = någon att vara med.",
+       "explainEn": "Yes. Her brother Adam is coming too, so they can stand together at the finish."
+      }
+     ]
+    },
+    {
+     "heading": "Text 2",
+     "headingEn": "Text 2",
+     "passageTitle": "Hamnloppet – 21 kilometer längs vattnet",
+     "passage": "Lördagen den 18 maj springer 12 000 löpare genom hamnen och centrum i Göteborg. Loppet startar klockan 13.00 vid Operan. Löparna startar i grupper med några minuters mellanrum, så det dröjer nästan en timme innan de sista är i väg. Banan är platt och passar även dig som springer ditt första lopp. Du har tre och en halv timme på dig att ta dig i mål.\n\nAnmälan kostar 650 kronor till och med den 1 mars, därefter 800 kronor. I priset ingår nummerlapp, tidtagning, vatten och bananer längs banan och en medalj i mål. Samma kväll kan du se din tid på vår webbplats.\n\nPubliken är välkommen längs hela banan. Tänk på att många gator är avstängda för trafik under eftermiddagen – ta spårvagnen!",
+     "image": {
+      "src": "lopp.svg",
+      "alt": "Två löpare springer längs vattnet mot en mållinje",
+      "size": "small"
+     },
+     "items": [
+      {
+       "id": "l5",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.detalj"
+       ],
+       "q": "Alla löpare börjar springa på samma gång.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 1,
+       "explain": "Nej. \"Löparna startar i grupper med några minuters mellanrum\" – de sista startar nästan en timme efter de första.",
+       "explainEn": "No. Runners start in groups a few minutes apart; the last ones start almost an hour later."
+      },
+      {
+       "id": "l6",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.detalj"
+       ],
+       "q": "Den som anmäler sig i april betalar mer än den som anmäler sig i februari.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 0,
+       "explain": "Ja. Till och med den 1 mars kostar det 650 kronor, därefter 800 kronor. Februari = före 1 mars, april = efter.",
+       "explainEn": "Yes. 650 kr up to 1 March, then 800 kr. February is before, April is after."
+      },
+      {
+       "id": "l7",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.synonym"
+       ],
+       "q": "Löparna kan få något att äta under loppet.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 0,
+       "explain": "Ja. I priset ingår \"vatten och bananer längs banan\".",
+       "explainEn": "Yes. Water and bananas along the course are included."
+      }
+     ]
+    },
+    {
+     "heading": "Text 3",
+     "headingEn": "Text 3",
+     "passageTitle": "Ut i skärgården – med samma biljett som på spårvagnen",
+     "passage": "Visste du att du kan åka ut till öarna i Göteborgs södra skärgård med en vanlig biljett från Västtrafik? Ta spårvagn 11 till Saltholmen och byt där till färjan. Resan ut till öarna tar mellan tio och femtio minuter.\n\nPå öarna finns det nästan inga bilar, så där går man eller cyklar. På Styrsö finns flera badplatser, en matbutik och ett kafé med utsikt över havet. Vrångö ligger längst ut och har en fem kilometer lång naturstig. Ta gärna med matsäck och badkläder.\n\nTänk på att färjorna går mer sällan på kvällar och helger. Kontrollera tidtabellen innan du åker, så att du inte missar den sista båten tillbaka!",
+     "image": {
+      "src": "skargard.svg",
+      "alt": "En färja på havet och en liten ö med ett rött hus",
+      "size": "small"
+     },
+     "items": [
+      {
+       "id": "l8",
+       "type": "mcq",
+       "tags": [
+        "läs.janej"
+       ],
+       "q": "Man måste köpa en särskild biljett för att åka färja ut till öarna.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 1,
+       "explain": "Nej. Man kan åka \"med en vanlig biljett från Västtrafik\", samma som på spårvagnen.",
+       "explainEn": "No. A normal Västtrafik ticket works, the same as on the tram."
+      },
+      {
+       "id": "l9",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.synonym"
+       ],
+       "q": "Man kan handla mat på Styrsö.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 0,
+       "explain": "Ja. På Styrsö finns \"en matbutik och ett kafé\".",
+       "explainEn": "Yes. Styrsö has a food shop and a café."
+      },
+      {
+       "id": "l10",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.slutsats"
+       ],
+       "q": "Båtarna går lika ofta på lördagar som på tisdagar.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 1,
+       "explain": "Nej. \"Färjorna går mer sällan på kvällar och helger.\" Lördag = helg, tisdag = vardag.",
+       "explainEn": "No. The ferries run less often in the evenings and at weekends."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "del2",
+   "title": "Läsförståelse Del 2",
+   "titleEn": "Reading Part 2",
+   "instructions": "Välj vilken annons som passar bäst och svara på frågorna 11-16. Alla personerna (11-16) söker en ny bostad. Vilken annons (A-H) passar bäst för de olika personerna (11–16)? Du kan inte välja samma annons flera gånger. Skriv till exempel: Annons: L",
+   "instructionsEn": "Which ad (A–H) fits each person best? You cannot choose the same ad twice.",
+   "parts": [
+    {
+     "heading": "Annons A",
+     "headingEn": "Ad A",
+     "passageTitle": "Annons A:",
+     "passage": "Möblerad tvåa i Majorna\n2 rum och kök, 52 kvm, andra våningen. Balkong mot en lugn innergård.\nUthyres i andra hand 1 juli – 31 december.\nHyra: 8 900 kr/mån, el och internet ingår.\nIngen rökning, inga husdjur.\n\nRing Johan: 073-418 22 90",
+     "image": {
+      "src": "bostader.svg",
+      "alt": "En anslagstavla med åtta lappar: bostadsannonser",
+      "size": "small"
+     }
+    },
+    {
+     "heading": "Annons B",
+     "headingEn": "Ad B",
+     "passageTitle": "Annons B:",
+     "passage": "Lindgården – tryggt boende för dig som har fyllt 55\nNu har vi en ledig trea på 78 kvm.\nHiss i alla hus. Gemensam trädgård och en samlingssal där hyresgästerna träffas för kaffe, bingo och föreläsningar varje vecka.\nHyra: 10 400 kr/mån.\nBusshållplats och vårdcentral precis utanför.\n\nRing värden: 031-55 40 10"
+    },
+    {
+     "heading": "Annons C",
+     "headingEn": "Ad C",
+     "passageTitle": "Annons C:",
+     "passage": "Rum i villa – passar student!\nMöblerat rum på 14 kvm med egen ingång. Du delar kök och badrum med mig, en pensionerad lärare på 74 år. Lugnt område, 25 minuter med buss till universitetet.\nHyra: 3 800 kr/mån.\nRökfritt hus.\n\nRing Birgit efter kl. 17: 031-29 18 44"
+    },
+    {
+     "heading": "Annons D",
+     "headingEn": "Ad D",
+     "passageTitle": "Annons D:",
+     "passage": "Rymlig fyra i Kortedala\n4 rum och kök, 98 kvm, tredje våningen, hiss.\nFörstahandskontrakt – du kan bo kvar så länge du vill.\nGrundskola och förskola två minuter bort. 25 minuter med spårvagn till centrum.\nHusdjur är tillåtna.\nHyra: 12 900 kr/mån.\n\nAnmäl intresse på www.bostadkortedala.se"
+    },
+    {
+     "heading": "Annons E",
+     "headingEn": "Ad E",
+     "passageTitle": "Annons E:",
+     "passage": "Studentkorridoren Västan\nRum på 18 kvm med egen dusch och toalett. Du delar ett stort kök och ett vardagsrum med åtta andra studenter. Bara för dig som studerar minst halvtid.\nHyra: 3 900 kr/mån.\nLedigt från 1 augusti.\n\nSök på www.vastan-student.se"
+    },
+    {
+     "heading": "Annons F",
+     "headingEn": "Ad F",
+     "passageTitle": "Annons F:",
+     "passage": "Etta i gammalt skolhus på landet\n1 rum med kokvrå, 34 kvm, i ett hus från 1910, tre mil från stan. Stor trädgård, och skogen börjar bakom huset. Hundar och katter är välkomna.\nHyra: 5 200 kr/mån.\nBussen går bara två gånger om dagen, så du behöver bil.\n\nRing Lisa: 070-664 31 08"
+    },
+    {
+     "heading": "Annons G",
+     "headingEn": "Ad G",
+     "passageTitle": "Annons G:",
+     "passage": "Byte: trea i centrum mot mindre\nVi har en trea på 82 kvm mitt i stan, nära affärer, teatrar och spårvagn. Fjärde våningen, ingen hiss.\nHyra: 9 800 kr/mån.\nVi är pensionärer och vill byta mot en mindre lägenhet med hiss, gärna i en förort.\n\nRing Anders och Gun: 031-12 63 75"
+    },
+    {
+     "heading": "Annons H",
+     "headingEn": "Ad H",
+     "passageTitle": "Annons H:",
+     "passage": "Radhus för barnfamilj\n5 rum och kök, 120 kvm, egen trädgård med gungor. Lugnt område nära skola och fritidsgård.\nUthyres i andra hand i ett år från 1 september, medan vi är utomlands.\nVi är allergiska, så inga djur.\nHyra: 14 500 kr/mån.\n\nMejla: radhuset.hyrs@exempel.se"
+    },
+    {
+     "heading": "Frågor 11–16",
+     "headingEn": "Questions 11–16",
+     "options": [
+      "A.",
+      "B.",
+      "C.",
+      "D.",
+      "E.",
+      "F.",
+      "G.",
+      "H."
+     ],
+     "items": [
+      {
+       "id": "l11",
+       "type": "select",
+       "tags": [
+        "läs.matcha"
+       ],
+       "q": "Gunnel är 76 år och har bott ensam i ett stort hus sedan hennes man dog. Knäna har blivit sämre, och trappor är svåra för henne. Hon känner sig ofta ensam och skulle vilja lära känna andra i sin egen ålder.",
+       "answer": 1,
+       "explain": "Annons B: för dig som har fyllt 55 (= hennes ålder), hiss i alla hus (= inga trappor), samlingssal där hyresgästerna träffas (= lära känna andra). Fällan är G: där står \"pensionärer\", \"mindre lägenhet\" och \"hiss\" – men det är vad G söker. Lägenheten som G har ligger på fjärde våningen utan hiss.",
+       "explainEn": "Ad B: 55+, lift, a hall where tenants meet. Trap: G mentions pensioners, smaller flat and lift – but that is what G wants. G's own flat is on the 4th floor with no lift."
+      },
+      {
+       "id": "l12",
+       "type": "select",
+       "tags": [
+        "läs.matcha"
+       ],
+       "q": "Familjen Haddad har tre barn i skolåldern och en katt som barnen älskar. De har hyrt i andra hand i flera år och är trötta på att flytta hela tiden. Nu vill de hitta ett hem där de kan stanna.",
+       "answer": 3,
+       "explain": "Annons D: fyra rum, skola nära, husdjur tillåtna (= katten), förstahandskontrakt \"du kan bo kvar så länge du vill\" (= stanna). Fällan är H (\"barnfamilj\", nära skola): andra hand i bara ett år och inga djur.",
+       "explainEn": "Ad D: school nearby, pets allowed, first-hand contract – stay as long as you like. Trap: H says 'family with children' but is a one-year sublet with no animals."
+      },
+      {
+       "id": "l13",
+       "type": "select",
+       "tags": [
+        "läs.matcha"
+       ],
+       "q": "Linus är 19 år och ska börja plugga heltid på universitetet i höst. Han har ont om pengar. Han har aldrig bott hemifrån och vill inte sitta ensam på kvällarna, utan gärna laga mat och umgås med andra i samma situation.",
+       "answer": 4,
+       "explain": "Annons E: studentkorridor, billigt, för den som studerar minst halvtid, man delar kök och vardagsrum med åtta andra studenter (= andra i samma situation). Fällan är C (\"passar student\", \"universitetet\"): där delar han kök med en pensionär på 74 år, inte med andra studenter.",
+       "explainEn": "Ad E: student corridor, cheap, shared kitchen with eight other students. Trap: C says 'suits a student' but you share with a 74-year-old retiree."
+      },
+      {
+       "id": "l14",
+       "type": "select",
+       "tags": [
+        "läs.matcha"
+       ],
+       "q": "Sara bor i Malmö men har fått ett vikariat på ett sjukhus i Göteborg från juli till och med december. Hon vill inte ta med sig sina möbler. Hon vill bo för sig själv och inte dela kök och badrum med någon.",
+       "answer": 0,
+       "explain": "Annons A: möblerad (= hon behöver inga egna möbler), andra hand 1 juli – 31 december (= juli till och med december), en egen tvåa. C är också möblerat, men där delar man kök och badrum.",
+       "explainEn": "Ad A: furnished, 1 July – 31 December, her own flat. C is furnished too, but kitchen and bathroom are shared."
+      },
+      {
+       "id": "l15",
+       "type": "select",
+       "tags": [
+        "läs.matcha"
+       ],
+       "q": "Mikael har två stora hundar som behöver mycket plats. Han är trött på stadens trafik och buller och vill bo nära naturen. Han har bil, men lönen är inte hög, så hyran måste vara låg.",
+       "answer": 5,
+       "explain": "Annons F: på landet, skogen bakom huset, hundar välkomna, låg hyra (5 200 kr), bil behövs. Fällan är D (\"husdjur är tillåtna\"): men D ligger i stan och kostar 12 900 kr.",
+       "explainEn": "Ad F: countryside, forest, dogs welcome, low rent, car needed. Trap: D allows pets but is in the city and expensive."
+      },
+      {
+       "id": "l16",
+       "type": "select",
+       "tags": [
+        "läs.matcha"
+       ],
+       "q": "Nora och Jonas är 32 år och har ett eget kontrakt på en liten tvåa i ett hus med hiss utanför stan. De arbetar båda i centrum och går ofta på teater. Nu vill de ha ett rum till och bo mitt i stan, och de har inget emot att gå i trappor.",
+       "answer": 6,
+       "explain": "Annons G: ett byte. G har en trea i centrum (= ett rum till, nära jobbet och teatrar) utan hiss (= trappor är inget problem) och vill ha en mindre lägenhet med hiss i en förort – precis vad Nora och Jonas har. D är en fyra, men 25 minuter från centrum. B är bara för den som har fyllt 55.",
+       "explainEn": "Ad G: a swap. G has a 3-room flat in the centre without a lift and wants a smaller flat with a lift in a suburb – exactly what Nora and Jonas have."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "del3",
+   "title": "Läsförståelse Del 3",
+   "titleEn": "Reading Part 3",
+   "instructions": "Läs texterna och svara på frågorna 17-22. Vilket alternativ är rätt? Kryssa för rätt alternativ!",
+   "instructionsEn": "Read the texts and answer questions 17–22. Choose the right option.",
+   "parts": [
+    {
+     "heading": "Text 1",
+     "headingEn": "Text 1",
+     "passage": "Jag är 38 år, arbetar med it och har ingen smartphone. Jag har en vanlig mobil som man kan ringa och skicka sms med, och det räcker för mig. För tio år sedan var det inget konstigt med det. I dag får jag höra att jag har valt att leva utanför samhället.\n\nDet började med bussen. Förra året slutade bussbolaget i vår stad att sälja biljetter ombord, och samtidigt togs automaten vid stationen bort. Nu kan man bara köpa biljett i en app. Sedan kom parkeringen. När jag skulle hälsa på min syster ställde jag bilen på en gata där man bara kunde betala med en app. Jag hittade inget annat sätt att betala och fick en parkeringsbot på 700 kronor.\n\nFörra månaden fick jag ett brev från min sons skola. Där stod det att all information från lärarna i fortsättningen bara skickas via skolans app. Ska jag inte få veta när det är föräldramöte bara för att jag inte har rätt telefon?\n\nJag vill vara tydlig: jag är inte emot teknik. Jag arbetar med datorer varje dag och tycker att mycket av det nya är bra. Appar är smidiga för de flesta. Men det finns många som av olika skäl inte kan eller vill använda dem: äldre som har svårt att se små knappar, personer som inte har råd med en dyr telefon och nyanlända som ännu inte har fått BankID. Vi är inte få.\n\nDärför tycker jag att kommunen, skolorna och bussbolagen ska erbjuda minst ett sätt till, till exempel ett telefonnummer, ett kort eller en disk där man kan prata med en människa. Det kostar lite mer, men det är priset för ett samhälle där alla får vara med.\n\nUtan smart telefon",
+     "image": {
+      "src": "mobil.svg",
+      "alt": "En tidningssida med rubriken Insändare och en vanlig mobiltelefon med knappar",
+      "size": "small"
+     },
+     "items": [
+      {
+       "id": "l17",
+       "type": "mcq",
+       "tags": [
+        "läs.detalj"
+       ],
+       "q": "Vad hände när skribenten skulle hälsa på sin syster?",
+       "options": [
+        "Han kom för sent eftersom det inte gick att köpa biljett på bussen.",
+        "Han fick böter eftersom han inte kunde betala för parkeringen.",
+        "Han lånade sin systers telefon för att kunna betala med appen."
+       ],
+       "answer": 1,
+       "explain": "Han parkerade på en gata där man bara kunde betala med app, hittade inget annat sätt och \"fick en parkeringsbot på 700 kronor\". Bussbiljetten är en annan händelse.",
+       "explainEn": "He parked where you could only pay by app and got a 700 kr parking fine. The bus ticket is a different story."
+      },
+      {
+       "id": "l18",
+       "type": "mcq",
+       "tags": [
+        "läs.slutsats"
+       ],
+       "q": "Vad tycker skribenten om appar?",
+       "options": [
+        "De är praktiska för många, men passar inte alla.",
+        "De är så smidiga att alla borde lära sig använda dem.",
+        "De är dyra och krångliga och borde förbjudas."
+       ],
+       "answer": 0,
+       "explain": "\"Appar är smidiga för de flesta. Men det finns många som … inte kan eller vill använda dem.\" B använder ordet smidiga, men säger att alla ska använda dem – motsatsen till hans åsikt. C: han är inte emot teknik.",
+       "explainEn": "Apps are handy for most people, but many can't or won't use them. B reuses 'smidiga' but says the opposite of his view."
+      },
+      {
+       "id": "l19",
+       "type": "mcq",
+       "tags": [
+        "läs.detalj"
+       ],
+       "q": "Vad föreslår skribenten?",
+       "options": [
+        "Att kommunen ska ge alla invånare en smartphone.",
+        "Att skolan ska sluta skicka information i appen.",
+        "Att det alltid ska finnas ett annat sätt än appen."
+       ],
+       "answer": 2,
+       "explain": "\"Minst ett sätt till\": ett telefonnummer, ett kort eller en disk. Han vill inte ta bort apparna (B), bara att det också finns ett alternativ.",
+       "explainEn": "At least one more way: a phone number, a card or a desk. He does not want to remove the apps (B)."
+      },
+      {
+       "id": "l20",
+       "type": "mcq",
+       "tags": [
+        "läs.huvudtanke"
+       ],
+       "q": "Vilket alternativ passar som rubrik för texten från Utan smart telefon?",
+       "options": [
+        "Bort med apparna!",
+        "Ge oss ett val.",
+        "En dyr parkering."
+       ],
+       "answer": 1,
+       "explain": "Huvudtanken: alla ska kunna välja ett annat sätt än appen. A säger motsatsen till texten (\"jag är inte emot teknik\", \"appar är smidiga för de flesta\"). C är bara en detalj i andra stycket.",
+       "explainEn": "Main idea: people should have a choice. A is the opposite of what he says; C is only one detail."
+      }
+     ]
+    },
+    {
+     "heading": "Text 2",
+     "headingEn": "Text 2",
+     "passage": "Nu har kommunen bestämt att biblioteket i Norrby ska hålla stängt på lördagar från och med januari, för att spara pengar. Jag tror inte att politikerna vet vilka som besöker biblioteket den dagen. På vardagarna stänger biblioteket klockan fyra, och då är jag och många andra föräldrar fortfarande på jobbet. Lördagen är den enda dagen då vi kan gå dit med barnen och låna böcker tillsammans. Dessutom har biblioteket sagostund för de minsta varje lördagsförmiddag, och den är alltid full. För många barn i Norrby är biblioteket också ett lugnt ställe att göra läxor på, eftersom de inte har någon egen plats hemma.\n\nJag förstår att kommunen måste spara. Men varför inte stänga en vardagsförmiddag i stället, när nästan ingen är där?\n\nMamma till två bokmalar",
+     "image": {
+      "src": "bibliotek.svg",
+      "alt": "Bokhyllor på ett bibliotek",
+      "size": "small"
+     },
+     "items": [
+      {
+       "id": "l21",
+       "type": "mcq",
+       "tags": [
+        "läs.slutsats"
+       ],
+       "q": "Mamma till två bokmalar tycker att kommunen…",
+       "options": [
+        "…inte behöver spara pengar på biblioteket.",
+        "…ska ha fler sagostunder för barnen.",
+        "…borde stänga biblioteket när det har minst besökare."
+       ],
+       "answer": 2,
+       "explain": "\"Varför inte stänga en vardagsförmiddag i stället, när nästan ingen är där?\" A är fel: \"Jag förstår att kommunen måste spara.\" B: hon säger bara att sagostunden är full, inte att det ska bli fler.",
+       "explainEn": "She suggests closing on a weekday morning when almost nobody is there. A is wrong: she understands the council must save."
+      },
+      {
+       "id": "l22",
+       "type": "mcq",
+       "tags": [
+        "läs.huvudtanke"
+       ],
+       "q": "Vilket alternativ passar som rubrik för texten från Mamma till två bokmalar?",
+       "options": [
+        "Spara på rätt dag.",
+        "Ingen läser böcker längre.",
+        "Sagostund varje lördag."
+       ],
+       "answer": 0,
+       "explain": "Hon accepterar att kommunen sparar, men vill att man stänger en annan dag. B säger motsatsen till texten: sagostunden är alltid full och familjerna lånar böcker. C är bara en detalj.",
+       "explainEn": "She accepts saving but wants a different day closed. B is the opposite of the text; C is only a detail."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "del4",
+   "title": "Läsförståelse Del 4",
+   "titleEn": "Reading Part 4",
+   "instructions": "Läs texten och svara på frågorna 23-30. Läs texten om allemansrätten. Var exakt i texten står det? I vilken mening? Numret står före meningen. Exempel: Man behöver inte äga marken för att få gå där. Mening: 1. Observera att du kanske inte hittar svaret till någon eller några uppgifter i texten. Exempel: Allemansrätten finns bara i Sverige. Mening: 0. Frågorna är i kronologisk ordning.",
+   "instructionsEn": "Read the text and answer 23–30. In which sentence does it say this? Write the number, or 0 if it is not in the text. The questions are in chronological order.",
+   "parts": [
+    {
+     "heading": "Text",
+     "headingEn": "Text",
+     "passage": "Allemansrätten – frihet med ansvar\n\n(1)I Sverige får alla människor röra sig fritt i naturen, även på mark som någon annan äger. (2)Den här friheten kallas allemansrätten, och den är en viktig del av den svenska kulturen. (3)Allemansrätten är ingen vanlig lag med många paragrafer, utan en gammal tradition som har vuxit fram under flera hundra år. (4)Förr i tiden behövde människor kunna gå genom skogar och över ängar för att komma till kyrkan, till marknaden eller till grannbyn. (5)Sedan 1994 står det i Sveriges grundlag att alla ska ha tillgång till naturen. (6)Exakt vad man får och inte får göra står däremot inte där.\n\n(7)Kort sagt handlar allemansrätten om två saker: att inte störa och att inte förstöra. (8)Man får till exempel promenera, cykla, rida och åka skidor i skogen, så länge man inte skadar marken eller växterna. (9)Det är också tillåtet att bada och att åka båt i sjöar och vattendrag, men man får inte använda någon annans brygga utan lov. (10)Man får plocka svamp, bär och de flesta blommor, men vissa sällsynta växter är skyddade, och dem får man inte ta. (11)Däremot får man inte gå över någons tomt eller komma för nära ett hus där det bor människor. (12)Hur nära man får gå beror på platsen, men den som bor där ska kunna vara i fred.\n\n(13)Många turister från andra länder blir förvånade över att det är tillåtet att tälta på någon annans mark. (14)Man får sätta upp sitt tält en eller två nätter på samma ställe utan att fråga markägaren. (15)Vill man stanna längre, eller om man är en stor grupp, måste man först be om lov. (16)Tältet ska stå en bit från bostadshus och åkrar, där det inte stör någon. (17)Den som vill tälta i ett naturreservat ska först ta reda på vilka regler som gäller där, eftersom de kan vara strängare än på andra ställen.\n\n(18)Att göra upp eld i naturen kräver särskild försiktighet. (19)På sommaren är skogen ofta torr, och en liten brasa kan snabbt bli en stor skogsbrand. (20)När det är stor risk för brand kan kommunen förbjuda all eldning utomhus, och ibland gäller förbudet även på grillplatser. (21)Man ska aldrig elda direkt på en klippa, eftersom stenen kan spricka av värmen. (22)Innan man går därifrån måste elden vara helt släckt.\n\n(23)Det finns också saker som allemansrätten aldrig tillåter. (24)Man får inte köra bil eller motorcykel i terrängen, alltså utanför vägarna. (25)Man får inte heller bryta grenar eller fälla träd, och fåglarnas bon och ägg ska få vara i fred. (26)Skräp tar man med sig hem eller lägger i en soptunna, även om det bara är ett litet godispapper. (27)Hundar måste vara kopplade i naturen från den 1 mars till den 20 augusti, när många vilda djur får ungar.\n\n(28)Allemansrätten bygger på att människor visar hänsyn till naturen, djuren och varandra. (29)Den som är osäker på vad som gäller kan läsa mer på Naturvårdsverkets webbplats, där det finns information på flera språk. (30)Många kommuner ordnar också guidade naturvandringar för nyanlända, där man får lära sig mer om allemansrätten. (31)Det är ett bra sätt att upptäcka naturen och samtidigt träffa nya människor. (32)Kanske blir skogen också din favoritplats.",
+     "image": {
+      "src": "natur.svg",
+      "alt": "Skog, en sjö och ett tält på marken",
+      "size": "small"
+     },
+     "options": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32"
+     ],
+     "items": [
+      {
+       "id": "l23",
+       "type": "select",
+       "input": "number",
+       "tags": [
+        "läs.synonym",
+        "läs.del4"
+       ],
+       "q": "För länge sedan var människor tvungna att passera andras mark när de skulle någonstans.",
+       "answer": 4,
+       "explain": "Mening 4: förr i tiden behövde man gå genom skogar och över ängar för att komma till kyrkan, marknaden eller grannbyn. Mening 3 säger bara att allemansrätten är gammal.",
+       "explainEn": "Sentence 4: in the old days people had to cross forests and meadows to get places. Sentence 3 only says the right is old."
+      },
+      {
+       "id": "l24",
+       "type": "select",
+       "input": "number",
+       "tags": [
+        "läs.synonym",
+        "läs.del4"
+       ],
+       "q": "Sedan mitten av nittiotalet är rätten att vara i naturen skriven i Sveriges viktigaste lag.",
+       "answer": 5,
+       "explain": "Mening 5: sedan 1994 (= mitten av nittiotalet) står det i grundlagen (= Sveriges viktigaste lag). Mening 3 säger att allemansrätten inte är en vanlig lag.",
+       "explainEn": "Sentence 5: since 1994 (= the mid-nineties) it is in the constitution."
+      },
+      {
+       "id": "l25",
+       "type": "select",
+       "input": "number",
+       "tags": [
+        "läs.synonym",
+        "läs.del4"
+       ],
+       "q": "Vissa ovanliga blommor måste man låta stå kvar.",
+       "answer": 10,
+       "explain": "Mening 10: vissa sällsynta (= ovanliga) växter är skyddade, och dem får man inte ta.",
+       "explainEn": "Sentence 10: some rare plants are protected and may not be picked."
+      },
+      {
+       "id": "l26",
+       "type": "select",
+       "input": "number",
+       "tags": [
+        "läs.synonym",
+        "läs.del4"
+       ],
+       "q": "En skolklass som vill tälta måste få tillstånd av den som äger marken.",
+       "answer": 15,
+       "explain": "Mening 15: om man är en stor grupp (= en skolklass) måste man först be om lov (= få tillstånd). Mening 14 gäller den som tältar utan att fråga.",
+       "explainEn": "Sentence 15: a large group must ask permission first."
+      },
+      {
+       "id": "l27",
+       "type": "select",
+       "input": "number",
+       "tags": [
+        "läs.synonym",
+        "läs.del4",
+        "läs.mening-0"
+       ],
+       "q": "Det är förbjudet att tälta i naturreservat.",
+       "answer": 0,
+       "explain": "0. Mening 17 handlar om naturreservat, men den säger bara att reglerna kan vara strängare och att man ska ta reda på dem. Inte att det är förbjudet.",
+       "explainEn": "0. Sentence 17 says rules in nature reserves can be stricter, not that camping is banned."
+      },
+      {
+       "id": "l28",
+       "type": "select",
+       "input": "number",
+       "tags": [
+        "läs.synonym",
+        "läs.del4"
+       ],
+       "q": "Under torra perioder kan man ibland inte grilla ens på platser som är byggda för det.",
+       "answer": 20,
+       "explain": "Mening 20: vid stor risk för brand kan kommunen förbjuda eldning, och ibland gäller förbudet även på grillplatser. Mening 19 nämner torr skog, men inte grillplatser.",
+       "explainEn": "Sentence 20: a fire ban can include barbecue places. Sentence 19 only mentions dry forest."
+      },
+      {
+       "id": "l29",
+       "type": "select",
+       "input": "number",
+       "tags": [
+        "läs.synonym",
+        "läs.del4",
+        "läs.mening-0"
+       ],
+       "q": "Den som kör bil i skogen kan få betala böter.",
+       "answer": 0,
+       "explain": "0. Mening 24 säger att man inte får köra bil i terrängen, men texten säger ingenting om böter eller straff.",
+       "explainEn": "0. Sentence 24 says driving off-road is not allowed, but nothing about fines."
+      },
+      {
+       "id": "l30",
+       "type": "select",
+       "input": "number",
+       "tags": [
+        "läs.synonym",
+        "läs.del4"
+       ],
+       "q": "Under våren och sommaren ska hundar gå i koppel i naturen.",
+       "answer": 27,
+       "explain": "Mening 27: från den 1 mars till den 20 augusti (= våren och sommaren) måste hundar vara kopplade.",
+       "explainEn": "Sentence 27: dogs must be on a lead from 1 March to 20 August (= spring and summer)."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

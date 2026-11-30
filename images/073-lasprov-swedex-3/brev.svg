@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300"><rect width="600" height="300" fill="#ffffff"/>
+<rect x="60" y="50" width="260" height="190" rx="6" fill="#fdf6e3" stroke="#b59f6b" stroke-width="3"/>
+<g stroke="#9c8a5c" stroke-width="3"><line x1="85" y1="95" x2="295" y2="95"/><line x1="85" y1="125" x2="295" y2="125"/><line x1="85" y1="155" x2="295" y2="155"/><line x1="85" y1="185" x2="240" y2="185"/></g>
+<path d="M380 210 q10 -40 60 -45 l60 0 q25 0 25 25 l0 20 z" fill="#e2572b"/>
+<rect x="380" y="208" width="146" height="14" rx="5" fill="#333"/>
+<g stroke="#ffffff" stroke-width="3"><line x1="425" y1="172" x2="440" y2="190"/><line x1="445" y1="168" x2="460" y2="186"/></g>
+<text x="300" y="285" font-family="system-ui, sans-serif" font-size="20" text-anchor="middle" fill="#222">Ett brev och ett par löparskor</text>
+</svg>

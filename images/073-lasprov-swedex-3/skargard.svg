@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300"><rect width="600" height="300" fill="#ffffff"/>
+<rect y="0" width="600" height="160" fill="#e6f2fb"/>
+<rect y="160" width="600" height="140" fill="#5b9bd5"/>
+<ellipse cx="470" cy="165" rx="120" ry="30" fill="#8a8a7a"/>
+<rect x="440" y="120" width="40" height="30" fill="#b3261e"/><polygon points="435,122 460,100 485,122" fill="#5b3a29"/>
+<path d="M90 200 h200 l-25 35 h-150 z" fill="#ffffff" stroke="#333" stroke-width="3"/>
+<rect x="140" y="170" width="90" height="30" fill="#f2c94c" stroke="#333" stroke-width="3"/>
+<g fill="#5b9bd5"><rect x="150" y="177" width="16" height="14"/><rect x="175" y="177" width="16" height="14"/><rect x="200" y="177" width="16" height="14"/></g>
+<text x="300" y="285" font-family="system-ui, sans-serif" font-size="20" text-anchor="middle" fill="#ffffff">En färja på väg ut till öarna</text>
+</svg>
