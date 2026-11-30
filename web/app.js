@@ -1365,6 +1365,7 @@ async function openPaper(id) {
       <h1>${esc(lesson.title)}</h1>
       <ol class="paper-steps">
         <li><b>Skriv ut</b> ${pdfs.map(f => `<a class="btn secondary sm" target="_blank" href="/materials/paper/${id}/${f}">📄 ${esc(names[f] ?? f)}</a>`).join(" ")}</li>
+        <li><b>Ta rätt häfte:</b> sidfoten börjar med <b>${esc(id.slice(0, 3))}</b> och säger <i>${listening ? "Frågehäfte" : "Textbok / Svarshäfte"}</i>.</li>
         <li><b>${listening ? "Starta hörprovet" : "Starta klockan"}</b> ${listening
           ? "– inspelningen styr allt: instruktioner, lästid, varje inspelning två gånger. Ingen paus. Använd hörlurar."
           : `– ${lesson.timeLimit ?? 60} minuter.`}
@@ -1400,7 +1401,8 @@ async function openPaper(id) {
   }
   function run() {
     box.innerHTML = `<div class="paper-run"><div class="paper-clock" id="paper-clock"></div><div class="paper-label" id="paper-label"></div>
-      <div class="paper-bar"><div id="paper-fill"></div></div><div id="paper-msg" class="muted small"></div></div>`;
+      <div class="paper-bar"><div id="paper-fill"></div></div><div id="paper-msg" class="muted small"></div>
+      <button class="btn secondary sm" id="paper-abort" style="margin-top:.8em">↺ Avbryt och börja om</button></div>`;
     const clock = document.getElementById("paper-clock"), lab = document.getElementById("paper-label"),
       fill = document.getElementById("paper-fill"), msg = document.getElementById("paper-msg");
     const resumeBtn = () => {
@@ -1420,6 +1422,10 @@ async function openPaper(id) {
         audio.currentTime = e;
         audio.play().catch(resumeBtn);
       } else if (!audio.paused && Math.abs(audio.currentTime - e) > 1.5) audio.currentTime = e;
+    };
+    document.getElementById("paper-abort").onclick = () => {
+      if (!confirm("Avbryta provet och börja om från början?")) return;
+      stop(); store.del(key); timerEl.textContent = ""; view();
     };
     if (audio) { audio.currentTime = Math.min(elapsed(), total); audio.play().catch(resumeBtn); }
     tickFn();
