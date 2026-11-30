@@ -245,7 +245,7 @@ class Track:
         import hashlib
         import time
         import edge_tts
-        text = re.sub(r"\s+", " ", re.sub(r"(\d)\s*–\s*(\d)", r"\1 till \2", text).replace("–", ",")).strip()
+        text = re.sub(r"\s+", " ", re.sub(r"(\d)\s*–\s*(\d)", r"\1 till \2", text).replace("–", ",").replace(":", ",")).strip()
         cache = ROOT / "materials" / "paper" / ".cache"
         cache.mkdir(parents=True, exist_ok=True)
         mp3 = cache / (hashlib.sha1(f"{EXAMINER}|{text}".encode()).hexdigest()[:16] + ".mp3")
