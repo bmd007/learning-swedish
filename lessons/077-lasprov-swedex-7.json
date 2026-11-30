@@ -376,12 +376,7 @@
     {
      "heading": "Text 1",
      "headingEn": "Text 1",
-     "passage": "Varje nyårsafton sitter jag på badrumsgolvet med min hund Bamse i famnen. Han skakar i hela kroppen, flämtar och försöker gömma sig bakom toaletten. Bamse är en stor schäfer som annars inte är rädd för någonting. Så har det varit i sju år. Det börjar redan några dagar före nyår, när de första raketerna smäller i vårt bostadsområde, och det håller på till långt efter tolvslaget.\n\nJag förstår att många tycker att fyrverkerier är en vacker tradition. När jag var barn tyckte jag också att det var roligt att skjuta raketer med min pappa. Men i dag vet vi mer om vad smällarna gör med djur. Hundar, katter och hästar blir livrädda. Varje år springer hundar bort från sina ägare när det smäller, och en del blir påkörda. Vilda djur och fåglar drabbas också, även om vi inte ser det.\n\nDet är inte bara djuren som far illa. Varje nyår skadas människor av fyrverkerier, och en del förlorar fingrar eller synen. Dessutom ligger det kvar massor av skräp på gator och i parker långt in i januari, och ingen verkar vilja ta ansvar för det.\n\nJag tycker inte att vi ska förbjuda fyrverkerier helt. Men jag tycker att kommunen ska ordna ett gemensamt fyrverkeri vid midnatt på ett bestämt ställe, till exempel nere vid sjön, och att privatpersoner inte längre ska få skjuta raketer i bostadsområdena. Då kan alla som vill titta njuta av ett stort och vackert fyrverkeri, och vi som har djur vet var och när det kommer att smälla. Flera kommuner i Sverige har redan gjort så, och där verkar det fungera bra.\n\nEtt nytt år borde börja med glädje för alla – även för dem som har fyra ben.\n\nBamses matte",
-     "image": {
-      "src": "fyrverkeri.svg",
-      "alt": "En tidningssida med rubriken Insändare och raketer på en mörk himmel",
-      "size": "small"
-     },
+     "passage": "Varje morgon klockan åtta står det en lång kö av bilar utanför min dotters skola. Föräldrar som ska lämna sina barn stannar mitt på gatan, öppnar dörrarna och släpper ut barnen mellan bilarna. Själv går jag dit med min dotter, som är nio år, och varje morgon är jag rädd att någon ska bli påkörd. Det är ganska konstigt: föräldrarna kör sina barn för att de är oroliga för trafiken, men det är just deras bilar som gör skolvägen farlig.\n\nJag förstår att många har bråttom. De ska vidare till jobbet, och det känns snabbare att släppa av barnen på vägen. Några familjer bor också långt från skolan, och för dem kan bilen vara nödvändig. Men de flesta av oss bor mindre än två kilometer bort. Den sträckan klarar ett barn att gå eller cykla på en kvart.\n\nBarn som går till skolan får dessutom något som barn i bil missar. De rör på sig innan lektionerna börjar, och lärarna säger att de är piggare och lugnare i klassrummet. De lär sig hitta i sitt område, och de pratar med kompisar på vägen. Min dotter går numera tillsammans med två klasskamrater från vårt hus. Det är dagens bästa stund, säger hon.\n\nDärför föreslår jag att gatan utanför skolan stängs för biltrafik en halvtimme varje morgon, som flera skolor i Stockholm redan har gjort. Föräldrar som verkligen måste köra kan släppa av sina barn vid parkeringen vid idrottshallen, tre minuter bort. Det är inte mycket begärt.\n\nVåra barn behöver inte fler bilar runt skolan. De behöver en säker väg att gå själva.\n\nMamma som går",
      "items": [
       {
        "id": "l17",
@@ -389,15 +384,15 @@
        "tags": [
         "läs.detalj"
        ],
-       "q": "Hur reagerar Bamse på nyårsafton?",
+       "q": "Vad är problemet utanför skolan på morgonen enligt skribenten?",
        "options": [
-        "Han springer hemifrån och gömmer sig ute.",
-        "Han är så rädd att han darrar.",
-        "Han skäller på raketerna hela natten."
+        "Det finns ingen busshållplats nära skolan.",
+        "Bilarna som lämnar barn gör det farligt för barnen.",
+        "Barnen kommer för sent till lektionerna."
        ],
        "answer": 1,
-       "explain": "\"Han skakar i hela kroppen\" (= darrar) och försöker gömma sig bakom toaletten. A är fel: det är andra hundar som springer bort, och Bamse gömmer sig inne. C står inte i texten.",
-       "explainEn": "He shakes all over. Other dogs run away (A), not Bamse."
+       "explain": "\"det är just deras bilar som gör skolvägen farlig\" – barnen släpps ut mellan bilarna.",
+       "explainEn": "The parents' cars make the way to school dangerous."
       },
       {
        "id": "l18",
@@ -405,15 +400,15 @@
        "tags": [
         "läs.detalj"
        ],
-       "q": "Vilket problem nämner skribenten utöver att djuren blir rädda?",
+       "q": "Vad säger skribenten om familjer som bor långt från skolan?",
        "options": [
-        "Att människor kan bli allvarligt skadade.",
-        "Att fyrverkerierna kostar kommunen mycket pengar.",
-        "Att barn inte får sova på nyårsnatten."
+        "De kan behöva använda bilen.",
+        "De borde flytta närmare skolan.",
+        "De ska låta barnen cykla ändå."
        ],
        "answer": 0,
-       "explain": "\"Varje nyår skadas människor av fyrverkerier, och en del förlorar fingrar eller synen.\" Hon nämner också skräpet. B och C står inte i texten.",
-       "explainEn": "People get injured – some lose fingers or their sight. B and C are not in the text."
+       "explain": "\"för dem kan bilen vara nödvändig\" = de kan behöva bilen.",
+       "explainEn": "'For them the car can be necessary.'"
       },
       {
        "id": "l19",
@@ -421,15 +416,15 @@
        "tags": [
         "läs.slutsats"
        ],
-       "q": "Vad vill skribenten att kommunen ska göra?",
+       "q": "Vad föreslår skribenten?",
        "options": [
-        "Förbjuda alla fyrverkerier i hela kommunen.",
-        "Låta alla skjuta raketer var de vill, men bara vid midnatt.",
-        "Samla fyrverkerierna till en plats och en tid."
+        "Att alla barn ska cykla till skolan.",
+        "Att skolan ska börja en halvtimme senare.",
+        "Att bilar inte ska få köra vid skolan på morgonen."
        ],
        "answer": 2,
-       "explain": "Kommunen ska ordna \"ett gemensamt fyrverkeri vid midnatt på ett bestämt ställe\", och privatpersoner ska inte få skjuta i bostadsområdena. A: \"Jag tycker inte att vi ska förbjuda fyrverkerier helt.\"",
-       "explainEn": "One shared display at a fixed place and time. She does not want a total ban (A)."
+       "explain": "\"gatan utanför skolan stängs för biltrafik en halvtimme varje morgon\". \"Halvtimme\" i B är en fälla.",
+       "explainEn": "Close the street to cars for half an hour each morning. 'halvtimme' in B is a trap."
       },
       {
        "id": "l20",
@@ -437,15 +432,15 @@
        "tags": [
         "läs.huvudtanke"
        ],
-       "q": "Vilket alternativ passar som rubrik för texten från Bamses matte?",
+       "q": "Vilket alternativ passar som rubrik för texten från Mamma som går?",
        "options": [
-        "Ett nyår för alla",
-        "Förbjud allt som smäller!",
-        "Min barndoms nyårsafton"
+        "Låt barnen gå själva",
+        "Fler parkeringar vid skolan",
+        "Min dotters bästa stund"
        ],
        "answer": 0,
-       "explain": "Huvudtanken: nyår ska kunna firas så att både människor och djur mår bra (\"glädje för alla – även för dem som har fyra ben\"). B är för hårt – hon vill inte förbjuda allt. C är bara en detalj.",
-       "explainEn": "Main idea: New Year should be good for everyone, animals too. She does not want to ban everything (B)."
+       "explain": "Hela texten handlar om att barnen ska gå till skolan i stället för att bli skjutsade. C gäller bara en mening.",
+       "explainEn": "The whole text: kids should walk instead of being driven. C fits only one line."
       }
      ]
     },
