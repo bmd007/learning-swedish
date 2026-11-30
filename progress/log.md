@@ -494,3 +494,9 @@
 ## 2026-11-30 – Graded 035 (speak pass A2, listening 4/4) and 054 (20/20)
 - 035 Del 3 resor: all parts there but long pauses, one unclear stretch; word order after att/om (3rd time), vill att.
 - Paper exams in progress: 4 agents writing 074–077 (reading) and 078–081 (listening); audio queued after.
+
+## 2026-11-30 – 8 new paper mocks: reading 074–077, listening 078–081
+- Written by 4 agents; all 240 keys checked by Claude. Overlaps fixed: 077 fireworks insändare → school run; 080 choir interview, 081 airport message.
+- Print bundle: materials/paper/utskrift-2026-11-30/ (ALLA-prov-dubbelsidigt.pdf, 104 pages, each booklet padded for duplex).
+- Audio queue (Chatterbox + check_tts + paper track) running: 078, 079, then 080, 081. Logs /tmp/pe/queue-*.log.
+- **Next step:** learner prints and takes them on paper; check audio queue result; grade paper results (mode "paper").
