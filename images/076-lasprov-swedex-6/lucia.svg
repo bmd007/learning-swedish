@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300"><rect width="600" height="300" fill="#ffffff"/>
+<rect x="0" y="0" width="600" height="255" fill="#1b1f3a"/><path d="M200 250 L200 120 L300 50 L400 120 L400 250 Z" fill="#2c3157"/><path d="M285 250 L285 190 Q300 170 315 190 L315 250 Z" fill="#11142a"/><rect x="90" y="200" width="10" height="40" fill="#fafafa"/><ellipse cx="95" cy="192" rx="5" ry="9" fill="#ffca28"/><rect x="130" y="200" width="10" height="40" fill="#fafafa"/><ellipse cx="135" cy="192" rx="5" ry="9" fill="#ffca28"/><rect x="450" y="200" width="10" height="40" fill="#fafafa"/><ellipse cx="455" cy="192" rx="5" ry="9" fill="#ffca28"/><rect x="490" y="200" width="10" height="40" fill="#fafafa"/><ellipse cx="495" cy="192" rx="5" ry="9" fill="#ffca28"/>
+<text x="300" y="285" font-family="system-ui, sans-serif" font-size="20" text-anchor="middle" fill="#222">En kyrka i mörker och tända ljus</text>
+</svg>

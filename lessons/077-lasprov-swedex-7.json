@@ -1,0 +1,661 @@
+{
+ "id": "077-lasprov-swedex-7",
+ "title": "Läsprov: Swedex A2B1 – provtest 7",
+ "titleEn": "Reading test: Swedex A2B1 – mock test 7",
+ "mode": "exam",
+ "timeLimit": 60,
+ "hardStop": true,
+ "minutes": 60,
+ "scoring": {
+  "max": 30,
+  "A2": 17,
+  "B1": 22
+ },
+ "intro": "Ett helt läsprov som på riktiga Swedex A2B1, minst lika svårt som det officiella modellprovet. 60 minuter, 30 poäng, fyra delar, inga hjälpmedel. A2 = 17 poäng, B1 = 22 poäng. Tips: i del 2 måste alla villkor stämma, inte bara ett ord. I del 4 kan svaret vara 0. Använd tiden som blir över till att kontrollera del 2 och del 4.",
+ "introEn": "A full reading test like the real Swedex A2B1, at least as hard as the official model test. 60 minutes, 30 points, four parts, no aids. A2 = 17, B1 = 22. Tips: in part 2 every condition must fit, not just one word. In part 4 the answer can be 0. Use spare time to recheck parts 2 and 4.",
+ "sections": [
+  {
+   "id": "del1",
+   "title": "Läsförståelse Del 1",
+   "titleEn": "Reading Part 1",
+   "instructions": "Läs texterna och svara Ja eller Nej på fråga 1-10. Vilket alternativ är rätt? Kryssa för rätt alternativ!",
+   "instructionsEn": "Read the texts and answer Yes or No to questions 1–10.",
+   "parts": [
+    {
+     "heading": "Text 1",
+     "headingEn": "Text 1",
+     "passageTitle": "Mejl från Tobias",
+     "passage": "Från: Tobias Berg\nTill: Reza Karimi\nÄmne: Ny familjemedlem!\n\nHej Reza!\nHur har du det? Det var länge sedan vi sågs. Jag har stora nyheter: vi har skaffat hund! Hon heter Molly, är tre år och kommer från ett hundhem i Örebro. Hennes förra ägare blev sjuk och kunde inte ta hand om henne längre.\nVi hade egentligen tänkt köpa en valp, men på hundhemmet sa de att en vuxen hund passar bättre för familjer där båda föräldrarna jobbar. En valp kan inte vara ensam alls de första månaderna. Molly klarar sig själv i fyra timmar, och resten av dagen går min mamma ut med henne. Mamma bor ju bara två gator bort och är jätteglad för sällskapet.\nDet har inte bara varit lätt. De första nätterna ylade Molly, och hon har redan tuggat sönder ett par av Elsas gympaskor. Men barnen älskar henne, och själv har jag aldrig rört på mig så mycket som nu. Vi går minst en timme i skogen varje dag, vilket väder det än är.\nDu har ju sagt att du har varit rädd för hundar ända sedan du var liten. Molly är väldigt lugn och snäll, så kanske kan hon få dig att ändra dig? Kom och fika på söndag, om du vågar!\nHälsningar\nTobias",
+     "image": {
+      "src": "mejl.svg",
+      "alt": "Ett mejl på en skärm och ett hundkoppel",
+      "size": "small"
+     },
+     "items": [
+      {
+       "id": "l1",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.detalj"
+       ],
+       "q": "Molly har haft en annan ägare innan hon kom till Tobias familj.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 0,
+       "explain": "Ja. \"Hennes förra ägare blev sjuk och kunde inte ta hand om henne längre.\"",
+       "explainEn": "Yes. Her previous owner fell ill."
+      },
+      {
+       "id": "l2",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.slutsats"
+       ],
+       "q": "Det var personalen på hundhemmet som fick familjen att ändra sina planer.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 0,
+       "explain": "Ja. De hade tänkt köpa en valp, \"men på hundhemmet sa de att en vuxen hund passar bättre\" för familjer där båda föräldrarna jobbar.",
+       "explainEn": "Yes. They planned a puppy, but the shelter said an adult dog suits working parents better."
+      },
+      {
+       "id": "l3",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.detalj"
+       ],
+       "q": "Molly är ensam hemma hela arbetsdagen.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 1,
+       "explain": "Nej. Molly klarar sig själv i fyra timmar, \"och resten av dagen går min mamma ut med henne\".",
+       "explainEn": "No. She is alone four hours; Tobias's mother walks her the rest of the day."
+      },
+      {
+       "id": "l4",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.synonym"
+       ],
+       "q": "Reza har alltid tyckt om hundar.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 1,
+       "explain": "Nej. \"Du har ju sagt att du har varit rädd för hundar ända sedan du var liten.\"",
+       "explainEn": "No. Reza has been afraid of dogs since he was little."
+      }
+     ]
+    },
+    {
+     "heading": "Text 2",
+     "headingEn": "Text 2",
+     "passageTitle": "Halt ute? Så tar du dig fram säkert i vinter",
+     "passage": "När det är minusgrader och snö är det lätt att halka. Varje vinter skadar sig tusentals personer när de faller på hala gator och trottoarer. Här är några råd från kommunen.\n\nAnvänd skor med bra mönster under sulan, eller sätt på broddar. Gå lugnt och ta små steg, särskilt nära övergångsställen och busshållplatser.\n\nKommunen plogar och sandar först de stora gatorna, gång- och cykelvägarna och busshållplatserna. Små gator i bostadsområden kan få vänta upp till två dagar efter ett snöfall.\n\nBor du i villa är det du själv som ska skotta och sanda trottoaren utanför din tomt.\n\nSer du en gata som är farligt hal? Ring kommunens kundtjänst på 019-21 10 00. Vi svarar alla dagar kl. 7–22.",
+     "image": {
+      "src": "halka.svg",
+      "alt": "En snöig gata med en snöplog",
+      "size": "small"
+     },
+     "items": [
+      {
+       "id": "l5",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.synonym"
+       ],
+       "q": "Det kan dröja ett tag innan snön tas bort från mindre gator.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 0,
+       "explain": "Ja. \"Små gator i bostadsområden kan få vänta upp till två dagar efter ett snöfall.\" Dröja = ta tid.",
+       "explainEn": "Yes. Small streets can wait up to two days."
+      },
+      {
+       "id": "l6",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.synonym"
+       ],
+       "q": "Villaägare måste själva ta bort snön från trottoaren vid sitt hus.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 0,
+       "explain": "Ja. \"Bor du i villa är det du själv som ska skotta och sanda trottoaren utanför din tomt.\" Skotta = ta bort snö.",
+       "explainEn": "Yes. House owners must clear the pavement outside their plot."
+      },
+      {
+       "id": "l7",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.detalj"
+       ],
+       "q": "Man kan ringa och anmäla en hal gata mitt i natten.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 1,
+       "explain": "Nej. Kundtjänsten svarar alla dagar \"kl. 7–22\" – inte på natten.",
+       "explainEn": "No. The phone line is open 7–22 only."
+      }
+     ]
+    },
+    {
+     "heading": "Text 3",
+     "headingEn": "Text 3",
+     "passageTitle": "Sparbanken Mitt: Bedragare ringer – så skyddar du dig",
+     "passage": "Varje dag försöker bedragare lura svenskar på pengar. Ofta ringer de och säger att de kommer från banken eller polisen. De berättar att någon har försökt ta pengar från ditt konto och att du måste göra något snabbt för att stoppa det. De kan låta mycket trovärdiga och vet ibland redan vad du heter och var du bor.\n\nKom ihåg: Banken ringer aldrig och ber dig logga in med BankID eller lämna dina koder. Om någon gör det – lägg på! Ring sedan själv till banken på numret som står på ditt bankkort eller på vår webbplats.\n\nHar du redan blivit lurad? Kontakta oss direkt, vi har öppet dygnet runt. Gör också en polisanmälan. Ju snabbare du agerar, desto större är chansen att pengarna kan stoppas.",
+     "image": {
+      "src": "bedrageri.svg",
+      "alt": "En mobiltelefon med ett varningstecken",
+      "size": "small"
+     },
+     "items": [
+      {
+       "id": "l8",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.detalj"
+       ],
+       "q": "Bedragarna vet aldrig något om personen som de ringer till.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 1,
+       "explain": "Nej. De \"vet ibland redan vad du heter och var du bor\".",
+       "explainEn": "No. They sometimes already know your name and address."
+      },
+      {
+       "id": "l9",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.synonym"
+       ],
+       "q": "Om någon som säger att den kommer från banken ber om dina koder, ska du avsluta samtalet.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 0,
+       "explain": "Ja. \"Om någon gör det – lägg på!\" Lägga på = avsluta samtalet.",
+       "explainEn": "Yes. Hang up if someone asks for your codes."
+      },
+      {
+       "id": "l10",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.slutsats"
+       ],
+       "q": "Det är meningslöst att kontakta banken om man redan har blivit lurad.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 1,
+       "explain": "Nej. \"Kontakta oss direkt … Ju snabbare du agerar, desto större är chansen att pengarna kan stoppas.\"",
+       "explainEn": "No. Contact the bank at once – the money may still be stopped."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "del2",
+   "title": "Läsförståelse Del 2",
+   "titleEn": "Reading Part 2",
+   "instructions": "Välj vilken annons som passar bäst och svara på frågorna 11-16. Alla personerna (11-16) vill gå ut och äta. Vilken annons (A-H) passar bäst för de olika personerna (11–16)? Du kan inte välja samma annons flera gånger. Skriv till exempel: Annons: L",
+   "instructionsEn": "All the people (11–16) want to eat out. Which ad (A–H) fits each person best? You cannot choose the same ad twice.",
+   "parts": [
+    {
+     "heading": "Annons A",
+     "headingEn": "Ad A",
+     "passageTitle": "Annons A:",
+     "passage": "Trattoria Nonna\nItaliensk familjerestaurang med pizza och pasta. Barnmeny och lekhörna med leksaker.\nÖppet alla dagar kl. 11–21.\nVi tar inte emot bordsbokningar – kom när det passar er!\n\nStorgatan 8",
+     "image": {
+      "src": "restauranger.svg",
+      "alt": "En gata med flera restauranger och skyltar",
+      "size": "small"
+     }
+    },
+    {
+     "heading": "Annons B",
+     "headingEn": "Ad B",
+     "passageTitle": "Annons B:",
+     "passage": "Sjöstugan\nFisk och skaldjur på en terrass med utsikt över sjön.\nÖppet maj–september, onsdag–söndag kl. 17–23.\nHuvudrätter från 285 kr. Boka bord på www.sjostugan.se"
+    },
+    {
+     "heading": "Annons C",
+     "headingEn": "Ad C",
+     "passageTitle": "Annons C:",
+     "passage": "Gröna Skafferiet\nHelt vegetarisk och vegansk mat, lagad på svenska råvaror.\nMiddag tisdag–lördag kl. 17–22.\nAllt bröd bakar vi själva – tyvärr kan vi inte erbjuda något glutenfritt.\n\nRing 019-15 22 70"
+    },
+    {
+     "heading": "Annons D",
+     "headingEn": "Ad D",
+     "passageTitle": "Annons D:",
+     "passage": "Ankara Kebab & Grill\nKebab, falafel och grillad kyckling. Allt under 120 kr.\nTa med eller beställ hem – tyvärr har vi inga sittplatser.\nÖppet söndag–torsdag kl. 11–23, fredag och lördag kl. 11–03.\n\nDrottninggatan 31"
+    },
+    {
+     "heading": "Annons E",
+     "headingEn": "Ad E",
+     "passageTitle": "Annons E:",
+     "passage": "Slottskällaren\nKlassisk svensk mat i ett vackert valv från 1500-talet.\nVi har en festvåning för upp till 40 personer – perfekt för födelsedagar och bröllop.\nFestmeny från 495 kr per person.\n\nRing för bokning: 019-10 44 80"
+    },
+    {
+     "heading": "Annons F",
+     "headingEn": "Ad F",
+     "passageTitle": "Annons F:",
+     "passage": "Sushi Yama\nSushi och japanska varmrätter. Alla rätter kan beställas glutenfria.\nLiten lokal med bara 12 platser, så boka gärna bord.\nÖppet tisdag–lördag kl. 16–22.\n\nRing 019-18 63 05"
+    },
+    {
+     "heading": "Annons G",
+     "headingEn": "Ad G",
+     "passageTitle": "Annons G:",
+     "passage": "Café Lönnen\nFrukost och brunch lördag och söndag kl. 9–15. Hembakat bröd, kaffe och te.\nHundar är välkomna i caféet – vi har vattenskålar och hundgodis.\nInga bokningar.\n\nLönngatan 2"
+    },
+    {
+     "heading": "Annons H",
+     "headingEn": "Ad H",
+     "passageTitle": "Annons H:",
+     "passage": "Restaurang Pilen\nDagens lunch 115 kr med sallad, bröd och kaffe.\nVardagar kl. 11–14. Tre rätter att välja mellan varje dag, alltid en vegetarisk.\nDu hittar oss 50 meter från järnvägsstationen."
+    },
+    {
+     "heading": "Frågor 11–16",
+     "headingEn": "Questions 11–16",
+     "options": [
+      "A.",
+      "B.",
+      "C.",
+      "D.",
+      "E.",
+      "F.",
+      "G.",
+      "H."
+     ],
+     "items": [
+      {
+       "id": "l11",
+       "type": "select",
+       "tags": [
+        "läs.matcha"
+       ],
+       "q": "Mona fyller 60 i mars och vill fira med hela släkten, ungefär 30 personer. Hon vill att det ska kännas lite extra fint och är beredd att betala en del för det.",
+       "answer": 4,
+       "explain": "Annons E: festvåning för upp till 40 personer (= 30 gäster), födelsedagar, en vacker miljö och festmeny från 495 kr (= dyrt men fint). Fälla: B är dyrt och fint, men har ingen festvåning och är stängt i mars (öppet maj–september).",
+       "explainEn": "Ad E: party room for up to 40, birthdays, smart and pricey. Trap: B is closed in March and has no party room."
+      },
+      {
+       "id": "l12",
+       "type": "select",
+       "tags": [
+        "läs.matcha"
+       ],
+       "q": "Olle och hans kompisar ska på konsert på fredag kväll. Konserten slutar vid midnatt, och de vet att de kommer att vara hungriga efteråt. Ingen av dem har mycket pengar.",
+       "answer": 3,
+       "explain": "Annons D: öppet till kl. 03 på fredagar (= efter midnatt), allt under 120 kr (= billigt). Alla andra stänger senast kl. 23.",
+       "explainEn": "Ad D: open until 3 am on Fridays and cheap. All the others close by 11 pm."
+      },
+      {
+       "id": "l13",
+       "type": "select",
+       "tags": [
+        "läs.matcha"
+       ],
+       "q": "Linnea tål inte gluten. Hon vill bjuda sin pappa på middag på hans födelsedag, som i år är en lördag i november. Pappan tycker mest om fisk.",
+       "answer": 5,
+       "explain": "Annons F: alla rätter kan beställas glutenfria, sushi (= fisk), öppet lördag kväll. Fällor: B har fisk men är stängt i november. C serverar middag på lördagar, men har inget glutenfritt och ingen fisk.",
+       "explainEn": "Ad F: everything gluten-free, fish, open Saturday evening. Traps: B is closed in November; C has nothing gluten-free."
+      },
+      {
+       "id": "l14",
+       "type": "select",
+       "tags": [
+        "läs.matcha"
+       ],
+       "q": "Ali jobbar på ett kontor nära tåget och har bara en halvtimmes lunchrast. Han vill sitta ner och äta något varmt som inte är dyrt. För ett år sedan slutade han äta kött.",
+       "answer": 7,
+       "explain": "Annons H: lunch på vardagar, 115 kr, alltid en vegetarisk rätt, 50 meter från järnvägsstationen (= nära, han hinner på en halvtimme). Fällor: C är vegetariskt, men öppnar först kl. 17. D är billigt och har falafel, men där finns inga sittplatser.",
+       "explainEn": "Ad H: cheap weekday lunch, always a vegetarian dish, next to the station. Traps: C only opens at 5 pm; D has no seats."
+      },
+      {
+       "id": "l15",
+       "type": "select",
+       "tags": [
+        "läs.matcha"
+       ],
+       "q": "Familjen Johansson har en son på fyra år som har svårt att sitta still länge. Familjen bestämmer sig ofta i sista minuten för att äta ute.",
+       "answer": 0,
+       "explain": "Annons A: familjerestaurang med barnmeny och lekhörna (= sonen kan leka), inga bokningar och öppet alla dagar (= de kan komma i sista minuten). Fälla: F – där bör man boka, och lokalen är liten.",
+       "explainEn": "Ad A: family restaurant with a play corner, no booking needed. Trap: F is small and you should book."
+      },
+      {
+       "id": "l16",
+       "type": "select",
+       "tags": [
+        "läs.matcha"
+       ],
+       "q": "Petra och Kim vill träffa några vänner en lördagsförmiddag och äta något gott tillsammans. De tar alltid med sig sin hund överallt.",
+       "answer": 6,
+       "explain": "Annons G: brunch på lördagar från kl. 9 (= förmiddag), hundar välkomna. A är öppet först kl. 11 och nämner inte hundar.",
+       "explainEn": "Ad G: weekend brunch from 9 am and dogs are welcome."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "del3",
+   "title": "Läsförståelse Del 3",
+   "titleEn": "Reading Part 3",
+   "instructions": "Läs texterna och svara på frågorna 17-22. Vilket alternativ är rätt? Kryssa för rätt alternativ!",
+   "instructionsEn": "Read the texts and answer questions 17–22. Choose the right option.",
+   "parts": [
+    {
+     "heading": "Text 1",
+     "headingEn": "Text 1",
+     "passage": "Varje nyårsafton sitter jag på badrumsgolvet med min hund Bamse i famnen. Han skakar i hela kroppen, flämtar och försöker gömma sig bakom toaletten. Bamse är en stor schäfer som annars inte är rädd för någonting. Så har det varit i sju år. Det börjar redan några dagar före nyår, när de första raketerna smäller i vårt bostadsområde, och det håller på till långt efter tolvslaget.\n\nJag förstår att många tycker att fyrverkerier är en vacker tradition. När jag var barn tyckte jag också att det var roligt att skjuta raketer med min pappa. Men i dag vet vi mer om vad smällarna gör med djur. Hundar, katter och hästar blir livrädda. Varje år springer hundar bort från sina ägare när det smäller, och en del blir påkörda. Vilda djur och fåglar drabbas också, även om vi inte ser det.\n\nDet är inte bara djuren som far illa. Varje nyår skadas människor av fyrverkerier, och en del förlorar fingrar eller synen. Dessutom ligger det kvar massor av skräp på gator och i parker långt in i januari, och ingen verkar vilja ta ansvar för det.\n\nJag tycker inte att vi ska förbjuda fyrverkerier helt. Men jag tycker att kommunen ska ordna ett gemensamt fyrverkeri vid midnatt på ett bestämt ställe, till exempel nere vid sjön, och att privatpersoner inte längre ska få skjuta raketer i bostadsområdena. Då kan alla som vill titta njuta av ett stort och vackert fyrverkeri, och vi som har djur vet var och när det kommer att smälla. Flera kommuner i Sverige har redan gjort så, och där verkar det fungera bra.\n\nEtt nytt år borde börja med glädje för alla – även för dem som har fyra ben.\n\nBamses matte",
+     "image": {
+      "src": "fyrverkeri.svg",
+      "alt": "En tidningssida med rubriken Insändare och raketer på en mörk himmel",
+      "size": "small"
+     },
+     "items": [
+      {
+       "id": "l17",
+       "type": "mcq",
+       "tags": [
+        "läs.detalj"
+       ],
+       "q": "Hur reagerar Bamse på nyårsafton?",
+       "options": [
+        "Han springer hemifrån och gömmer sig ute.",
+        "Han är så rädd att han darrar.",
+        "Han skäller på raketerna hela natten."
+       ],
+       "answer": 1,
+       "explain": "\"Han skakar i hela kroppen\" (= darrar) och försöker gömma sig bakom toaletten. A är fel: det är andra hundar som springer bort, och Bamse gömmer sig inne. C står inte i texten.",
+       "explainEn": "He shakes all over. Other dogs run away (A), not Bamse."
+      },
+      {
+       "id": "l18",
+       "type": "mcq",
+       "tags": [
+        "läs.detalj"
+       ],
+       "q": "Vilket problem nämner skribenten utöver att djuren blir rädda?",
+       "options": [
+        "Att människor kan bli allvarligt skadade.",
+        "Att fyrverkerierna kostar kommunen mycket pengar.",
+        "Att barn inte får sova på nyårsnatten."
+       ],
+       "answer": 0,
+       "explain": "\"Varje nyår skadas människor av fyrverkerier, och en del förlorar fingrar eller synen.\" Hon nämner också skräpet. B och C står inte i texten.",
+       "explainEn": "People get injured – some lose fingers or their sight. B and C are not in the text."
+      },
+      {
+       "id": "l19",
+       "type": "mcq",
+       "tags": [
+        "läs.slutsats"
+       ],
+       "q": "Vad vill skribenten att kommunen ska göra?",
+       "options": [
+        "Förbjuda alla fyrverkerier i hela kommunen.",
+        "Låta alla skjuta raketer var de vill, men bara vid midnatt.",
+        "Samla fyrverkerierna till en plats och en tid."
+       ],
+       "answer": 2,
+       "explain": "Kommunen ska ordna \"ett gemensamt fyrverkeri vid midnatt på ett bestämt ställe\", och privatpersoner ska inte få skjuta i bostadsområdena. A: \"Jag tycker inte att vi ska förbjuda fyrverkerier helt.\"",
+       "explainEn": "One shared display at a fixed place and time. She does not want a total ban (A)."
+      },
+      {
+       "id": "l20",
+       "type": "mcq",
+       "tags": [
+        "läs.huvudtanke"
+       ],
+       "q": "Vilket alternativ passar som rubrik för texten från Bamses matte?",
+       "options": [
+        "Ett nyår för alla",
+        "Förbjud allt som smäller!",
+        "Min barndoms nyårsafton"
+       ],
+       "answer": 0,
+       "explain": "Huvudtanken: nyår ska kunna firas så att både människor och djur mår bra (\"glädje för alla – även för dem som har fyra ben\"). B är för hårt – hon vill inte förbjuda allt. C är bara en detalj.",
+       "explainEn": "Main idea: New Year should be good for everyone, animals too. She does not want to ban everything (B)."
+      }
+     ]
+    },
+    {
+     "heading": "Text 2",
+     "headingEn": "Text 2",
+     "passage": "Jag cyklar till jobbet året runt, även när det är tio grader kallt. Det går alldeles utmärkt med varma kläder och dubbdäck. Det som gör det svårt är inte kylan utan snön. När det har snöat plogas bilvägarna tidigt på morgonen, men cykelbanan som jag använder blir ofta inte plogad förrän vid lunch. Då har jag redan kämpat mig fram genom tjugo centimeter snö eller tagit bilen i stället. Förra vintern tog jag bilen nästan varannan dag i januari.\n\nI en del andra kommuner plogar man cykelbanorna och trottoarerna först, och där cyklar och går många hela vintern. Om vår kommun gjorde likadant skulle fler lämna bilen hemma. Det skulle ge mindre köer och renare luft för alla, även för bilisterna.\n\nVintercyklisten",
+     "image": {
+      "src": "cykel.svg",
+      "alt": "En cykel i snön",
+      "size": "small"
+     },
+     "items": [
+      {
+       "id": "l21",
+       "type": "mcq",
+       "tags": [
+        "läs.slutsats"
+       ],
+       "q": "Vintercyklisten menar att…",
+       "options": [
+        "…det är för kallt för att cykla på vintern.",
+        "…fler skulle cykla om cykelbanorna plogades tidigare.",
+        "…bilvägarna inte borde plogas alls."
+       ],
+       "answer": 1,
+       "explain": "Om kommunen plogade cykelbanorna först \"skulle fler lämna bilen hemma\". A är fel: kylan är inget problem för skribenten. C: skribenten säger att det är bra även för bilisterna.",
+       "explainEn": "If bike lanes were cleared first, more people would leave the car at home. The cold is not the problem (A)."
+      },
+      {
+       "id": "l22",
+       "type": "mcq",
+       "tags": [
+        "läs.huvudtanke"
+       ],
+       "q": "Vilket alternativ passar som rubrik för texten från Vintercyklisten?",
+       "options": [
+        "Kylan är inget problem",
+        "Snöröjning i rätt ordning",
+        "Mer snö i vår kommun"
+       ],
+       "answer": 1,
+       "explain": "Skribenten vill att kommunen ändrar ordningen och plogar cykelbanorna först. A stämmer med en detalj i början, men är inte huvudtanken. C står inte i texten.",
+       "explainEn": "The writer wants snow cleared in a different order. A is only a detail."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "del4",
+   "title": "Läsförståelse Del 4",
+   "titleEn": "Reading Part 4",
+   "instructions": "Läs texten och svara på frågorna 23-30. Läs texten om Astrid Lindgren. Var exakt i texten står det? I vilken mening? Numret står före meningen. Exempel: Många svenskar har läst Astrid Lindgrens böcker som barn. Mening: 3. Observera att du kanske inte hittar svaret till någon eller några uppgifter i texten. Exempel: Astrid Lindgren hade många barnbarn. Mening: 0. Frågorna är i kronologisk ordning.",
+   "instructionsEn": "Read the text and answer 23–30. In which sentence does it say this? Write the number, or 0 if it is not in the text. The questions are in chronological order.",
+   "parts": [
+    {
+     "heading": "Text",
+     "headingEn": "Text",
+     "passage": "Astrid Lindgren – flickan från Småland som skrev för hela världen\n\n(1)Astrid Lindgren är en av världens mest lästa barnboksförfattare. (2)Hennes böcker har översatts till mer än 100 språk och har sålts i över 165 miljoner exemplar. (3)Många vuxna i Sverige har vuxit upp med Pippi Långstrump, Emil i Lönneberga och Ronja Rövardotter.\n\n(4)Astrid föddes 1907 på gården Näs utanför Vimmerby i Småland. (5)Hon var det andra av fyra syskon, och barnen fick hjälpa till med arbetet på gården. (6)Men de hade också mycket tid att leka, och Astrid beskrev senare sin barndom som lycklig och full av frihet. (7)Många av lekarna och platserna från Näs finns med i hennes böcker.\n\n(8)Efter skolan fick Astrid jobb på den lokala tidningen i Vimmerby. (9)När hon var 18 år blev hon gravid, och eftersom hon inte var gift flyttade hon till Stockholm. (10)Där utbildade hon sig till sekreterare. (11)Hennes son Lars föddes 1926 och fick först bo hos en fosterfamilj i Danmark, eftersom Astrid inte hade råd att ta hand om honom. (12)Efter några år kunde hon äntligen ta hem honom. (13)År 1931 gifte hon sig med Sture Lindgren, och tre år senare fick de dottern Karin.\n\n(14)Pippi Långstrump föddes en vinterdag 1941, när Karin var sjuk och låg i sängen. (15)Karin bad sin mamma att berätta om Pippi Långstrump, ett namn som hon själv hade hittat på. (16)Astrid berättade om en stark och fri flicka som inte lydde några vuxna. (17)Några år senare skadade Astrid foten och fick ligga stilla, och då skrev hon ner berättelserna. (18)Det första förlaget som fick läsa boken sa nej. (19)Men 1945 vann Pippi en tävling hos förlaget Rabén & Sjögren, och boken blev snabbt en succé. (20)En del vuxna tyckte ändå att Pippi var ett dåligt exempel för barn.\n\n(21)Under de följande åren skrev Astrid många böcker och arbetade samtidigt på Rabén & Sjögren, där hon hjälpte andra författare med deras barnböcker. (22)Hon skrev om vanliga barn som leker i Bullerbyn, men också om två bröder som kämpar mot det onda i Bröderna Lejonhjärta. (23)Hon tyckte att barn klarar av att läsa om svåra saker som döden och rädsla.\n\n(24)Astrid var också en person som sa vad hon tyckte. (25)År 1976 skrev hon en saga i en tidning om en författare som skulle betala mer än 100 procent i skatt på en del av sina inkomster. (26)Texten skapade en stor debatt om skatterna i Sverige. (27)Senare kämpade hon för att djuren på bondgårdarna skulle få ett bättre liv, och 1988 fick Sverige en ny djurskyddslag.\n\n(28)Astrid Lindgren dog 2002, 94 år gammal. (29)Samma år startade regeringen ett stort pris till hennes minne, som varje år ges till någon som har gjort viktiga saker för barns läsning. (30)Hennes ansikte finns i dag på den svenska tjugolappen, som kom 2015. (31)I Vimmerby ligger Astrid Lindgrens Värld, där barn kan träffa figurerna från böckerna. (32)Varje sommar kommer hundratusentals besökare dit.",
+     "image": {
+      "src": "astrid.svg",
+      "alt": "En hög med böcker och en röd stuga",
+      "size": "small"
+     },
+     "options": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32"
+     ],
+     "items": [
+      {
+       "id": "l23",
+       "type": "select",
+       "input": "number",
+       "tags": [
+        "läs.synonym",
+        "läs.del4"
+       ],
+       "q": "Barn i många länder kan läsa Astrid Lindgrens böcker på sitt eget språk.",
+       "answer": 2,
+       "explain": "Mening 2: böckerna har översatts till mer än 100 språk. Mening 1 säger bara att hon är mycket läst.",
+       "explainEn": "Sentence 2: translated into more than 100 languages."
+      },
+      {
+       "id": "l24",
+       "type": "select",
+       "input": "number",
+       "tags": [
+        "läs.synonym",
+        "läs.del4"
+       ],
+       "q": "Astrid hade fina minnen från tiden när hon var liten.",
+       "answer": 6,
+       "explain": "Mening 6: hon beskrev sin barndom som lycklig och full av frihet. Mening 5 handlar om arbetet på gården.",
+       "explainEn": "Sentence 6: she described her childhood as happy and free."
+      },
+      {
+       "id": "l25",
+       "type": "select",
+       "input": "number",
+       "tags": [
+        "läs.synonym",
+        "läs.del4"
+       ],
+       "q": "Astrid lämnade sin hemstad för att hon väntade barn utan att vara gift.",
+       "answer": 9,
+       "explain": "Mening 9: hon blev gravid (= väntade barn), och eftersom hon inte var gift flyttade hon till Stockholm.",
+       "explainEn": "Sentence 9: pregnant and unmarried, she moved to Stockholm."
+      },
+      {
+       "id": "l26",
+       "type": "select",
+       "input": "number",
+       "tags": [
+        "läs.synonym",
+        "läs.del4",
+        "läs.mening-0"
+       ],
+       "q": "Astrid träffade sin blivande man på tidningen i Vimmerby.",
+       "answer": 0,
+       "explain": "0. Mening 8 nämner tidningen och mening 13 nämner Sture Lindgren, men texten säger inte var de träffades.",
+       "explainEn": "0. The text never says where she met Sture."
+      },
+      {
+       "id": "l27",
+       "type": "select",
+       "input": "number",
+       "tags": [
+        "läs.synonym",
+        "läs.del4"
+       ],
+       "q": "Det var inte Astrid som kom på namnet Pippi Långstrump.",
+       "answer": 15,
+       "explain": "Mening 15: Karin bad om en berättelse om Pippi Långstrump, \"ett namn som hon själv hade hittat på\". Hon = Karin, inte Astrid.",
+       "explainEn": "Sentence 15: Karin made up the name herself."
+      },
+      {
+       "id": "l28",
+       "type": "select",
+       "input": "number",
+       "tags": [
+        "läs.synonym",
+        "läs.del4"
+       ],
+       "q": "Alla var inte positiva till Pippi när boken kom ut.",
+       "answer": 20,
+       "explain": "Mening 20: en del vuxna tyckte att Pippi var ett dåligt exempel för barn. Mening 19 säger att boken blev en succé.",
+       "explainEn": "Sentence 20: some adults thought Pippi was a bad example."
+      },
+      {
+       "id": "l29",
+       "type": "select",
+       "input": "number",
+       "tags": [
+        "läs.synonym",
+        "läs.del4"
+       ],
+       "q": "Astrid var med och förändrade reglerna för hur djur på landet ska behandlas.",
+       "answer": 27,
+       "explain": "Mening 27: hon kämpade för att bondgårdarnas djur skulle få ett bättre liv, och 1988 kom en ny djurskyddslag (= nya regler).",
+       "explainEn": "Sentence 27: she fought for farm animals, and a new animal welfare law came in 1988."
+      },
+      {
+       "id": "l30",
+       "type": "select",
+       "input": "number",
+       "tags": [
+        "läs.synonym",
+        "läs.del4",
+        "läs.mening-0"
+       ],
+       "q": "Astrid Lindgren fick Nobelpriset i litteratur.",
+       "answer": 0,
+       "explain": "0. Mening 29 handlar om ett pris, men det startade efter hennes död och ges till andra. Texten säger inget om Nobelpriset.",
+       "explainEn": "0. Sentence 29 is about a prize in her memory, not a Nobel Prize."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

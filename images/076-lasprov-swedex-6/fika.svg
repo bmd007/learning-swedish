@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300"><rect width="600" height="300" fill="#ffffff"/>
+<rect x="80" y="200" width="440" height="20" rx="6" fill="#8d6e63"/><path d="M170 110 L190 200 L270 200 L290 110 Z" fill="#fff" stroke="#555" stroke-width="4"/><path d="M290 130 Q330 140 285 175" fill="none" stroke="#555" stroke-width="6"/><ellipse cx="230" cy="114" rx="58" ry="8" fill="#6d4c41"/><path d="M215 95 q-10 -20 0 -40 M245 95 q-10 -20 0 -40" stroke="#bbb" stroke-width="4" fill="none"/><ellipse cx="410" cy="180" rx="60" ry="22" fill="#d4a056"/><path d="M370 178 Q410 150 450 178 M385 186 Q410 166 435 186" stroke="#8d5a2b" stroke-width="5" fill="none"/>
+<text x="300" y="285" font-family="system-ui, sans-serif" font-size="20" text-anchor="middle" fill="#222">En kaffekopp och en kanelbulle på ett bord</text>
+</svg>

@@ -1,0 +1,661 @@
+{
+ "id": "076-lasprov-swedex-6",
+ "title": "Läsprov: Swedex A2B1 – provtest 6",
+ "titleEn": "Reading test: Swedex A2B1 – mock test 6",
+ "mode": "exam",
+ "timeLimit": 60,
+ "hardStop": true,
+ "minutes": 60,
+ "scoring": {
+  "max": 30,
+  "A2": 17,
+  "B1": 22
+ },
+ "intro": "Ett helt läsprov som på riktiga Swedex A2B1, minst lika svårt som det officiella modellprovet. 60 minuter, 30 poäng, fyra delar, inga hjälpmedel. A2 = 17 poäng, B1 = 22 poäng. Tips: i del 2 måste alla villkor stämma, inte bara ett ord. I del 4 kan svaret vara 0. Använd tiden som blir över till att kontrollera del 2 och del 4.",
+ "introEn": "A full reading test like the real Swedex A2B1, at least as hard as the official model test. 60 minutes, 30 points, four parts, no aids. A2 = 17, B1 = 22. Tips: in part 2 every condition must fit, not just one word. In part 4 the answer can be 0. Use spare time to recheck parts 2 and 4.",
+ "sections": [
+  {
+   "id": "del1",
+   "title": "Läsförståelse Del 1",
+   "titleEn": "Reading Part 1",
+   "instructions": "Läs texterna och svara Ja eller Nej på fråga 1-10. Vilket alternativ är rätt? Kryssa för rätt alternativ!",
+   "instructionsEn": "Read the texts and answer Yes or No to questions 1–10.",
+   "parts": [
+    {
+     "heading": "Text 1",
+     "headingEn": "Text 1",
+     "passageTitle": "Brev från Maja",
+     "passage": "Falun den 20 maj\n\nHej Samira!\nTack för ditt långa brev! Vad roligt att du har fått fast jobb på apoteket. Det har du verkligen förtjänat efter alla år av studier.\nNu har jag en fråga till dig. Varje år firar min familj midsommar hos min moster, som har en gård vid Siljan, ungefär en timme från Falun. I år skulle jag gärna vilja att du och Daniel kommer med. Du har ju berättat att du aldrig har varit med på en riktig svensk midsommar, och det tycker jag att vi ska ändra på!\nMidsommarafton är fredagen den 20 juni. På förmiddagen plockar vi blommor och klär midsommarstången tillsammans. Sedan dansar vi runt stången – ja, även de vuxna, och ingen bryr sig om man dansar fel. Till lunch blir det sill, färskpotatis och jordgubbstårta. Min moster vill laga all mat själv, så ni behöver inte ta med något. Men packa regnkläder, för det brukar regna på midsommar!\nNi kan sova i det lilla gästhuset. Där finns två sängar men ingen dusch, så man får tvätta sig i sjön eller låna duschen i det stora huset.\nHör av dig och säg om ni kan komma, så att min moster vet hur många vi blir.\nMånga kramar,\nMaja",
+     "image": {
+      "src": "brev.svg",
+      "alt": "Ett brev och en midsommarstång med blommor",
+      "size": "small"
+     },
+     "items": [
+      {
+       "id": "l1",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.synonym"
+       ],
+       "q": "Samira har fått en anställning som inte är tillfällig.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 0,
+       "explain": "Ja. \"Vad roligt att du har fått fast jobb på apoteket.\" Fast jobb = en anställning som inte är tillfällig.",
+       "explainEn": "Yes. She got a permanent job at the pharmacy."
+      },
+      {
+       "id": "l2",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.detalj"
+       ],
+       "q": "Majas moster bor i Falun.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 1,
+       "explain": "Nej. Mostern har en gård vid Siljan, \"ungefär en timme från Falun\". Det är Maja som skriver från Falun.",
+       "explainEn": "No. The aunt has a farm by Lake Siljan, about an hour from Falun. Maja writes from Falun."
+      },
+      {
+       "id": "l3",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.synonym"
+       ],
+       "q": "Samira har varit med på ett traditionellt svenskt midsommarfirande förut.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 1,
+       "explain": "Nej. \"Du har ju berättat att du aldrig har varit med på en riktig svensk midsommar.\"",
+       "explainEn": "No. She has never been to a real Swedish midsummer."
+      },
+      {
+       "id": "l4",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.slutsats"
+       ],
+       "q": "Samira och Daniel kan inte duscha i huset där de ska sova.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 0,
+       "explain": "Ja. De ska sova i gästhuset, och där finns \"ingen dusch\". De får bada i sjön eller låna duschen i det stora huset.",
+       "explainEn": "Yes. The guest house where they sleep has no shower."
+      }
+     ]
+    },
+    {
+     "heading": "Text 2",
+     "headingEn": "Text 2",
+     "passageTitle": "Luciakonsert i Kristine kyrka",
+     "passage": "Välkommen till årets luciakonsert! Fredagen den 13 december sjunger Faluns gosskör och flickkör kända luciasånger och julsånger i Kristine kyrka. Konserten börjar klockan 18.00 och är ungefär en timme lång. När lucian och hennes tärnor kommer in med ljus i håret är kyrkan helt mörk.\n\nBiljetter kostar 150 kronor för vuxna. Barn under 12 år går in gratis, men de behöver också en biljett. Biljetterna säljs på turistbyrån och på vår webbplats. Förra året tog biljetterna slut på två dagar, så vänta inte för länge!\n\nEfter konserten säljer körens föräldrar glögg och lussekatter i församlingshemmet bredvid kyrkan. Pengarna går till körens resa till Norge i vår. Välkomna!",
+     "image": {
+      "src": "lucia.svg",
+      "alt": "En kyrka i mörker och tända ljus",
+      "size": "small"
+     },
+     "items": [
+      {
+       "id": "l5",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.detalj"
+       ],
+       "q": "En tioåring kan gå på konserten utan att betala.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 0,
+       "explain": "Ja. \"Barn under 12 år går in gratis.\" En tioåring är under 12 år. Hen behöver en biljett, men den kostar ingenting.",
+       "explainEn": "Yes. Children under 12 get in free (they still need a ticket)."
+      },
+      {
+       "id": "l6",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.detalj"
+       ],
+       "q": "Man kan bara köpa biljetter på internet.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 1,
+       "explain": "Nej. Biljetterna säljs \"på turistbyrån och på vår webbplats\".",
+       "explainEn": "No. Tickets are sold at the tourist office and on the website."
+      },
+      {
+       "id": "l7",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.slutsats"
+       ],
+       "q": "Den som köper något att äta efter konserten hjälper kören att resa.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 0,
+       "explain": "Ja. Föräldrarna säljer glögg och lussekatter, och \"pengarna går till körens resa till Norge\".",
+       "explainEn": "Yes. The money from the glögg and saffron buns goes to the choir's trip to Norway."
+      }
+     ]
+    },
+    {
+     "heading": "Text 3",
+     "headingEn": "Text 3",
+     "passageTitle": "Dalaenergi: Spara el i vinter",
+     "passage": "På vintern använder hushållen mest el. Med några enkla vanor kan du sänka din elräkning utan att frysa.\n\nSänk temperaturen inomhus med en grad. Det kan minska kostnaden för uppvärmningen med ungefär fem procent. I sovrummet räcker det ofta med 18 grader.\n\nStäll inte möbler framför elementen, och låt inte tjocka gardiner hänga över dem. Då kommer värmen inte ut i rummet.\n\nVädra kort men ordentligt. Öppna fönstret helt i fem minuter i stället för att ha det på glänt hela dagen.\n\nDuscha kortare. Varmvattnet står för en stor del av elräkningen i många hem.\n\nDiska inte under rinnande vatten, och kör diskmaskinen bara när den är full.\n\nVill du veta mer? Boka ett kostnadsfritt hembesök av en av våra energirådgivare på dalaenergi.se.",
+     "image": {
+      "src": "energi.svg",
+      "alt": "Ett hus i snö och en termometer",
+      "size": "small"
+     },
+     "items": [
+      {
+       "id": "l8",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.synonym"
+       ],
+       "q": "Det är bättre att ha fönstret lite öppet länge än att vädra snabbt.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 1,
+       "explain": "Nej. Texten säger tvärtom: öppna fönstret helt i fem minuter \"i stället för att ha det på glänt hela dagen\". På glänt = lite öppet.",
+       "explainEn": "No. The opposite: open the window fully for five minutes instead of slightly open all day."
+      },
+      {
+       "id": "l9",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.synonym"
+       ],
+       "q": "Det kostar ingenting att få besök av en energirådgivare.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 0,
+       "explain": "Ja. Man kan boka \"ett kostnadsfritt hembesök\". Kostnadsfritt = gratis.",
+       "explainEn": "Yes. The home visit is free of charge."
+      },
+      {
+       "id": "l10",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.detalj"
+       ],
+       "q": "Tjocka gardiner framför elementen hjälper till att hålla kvar värmen i rummet.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 1,
+       "explain": "Nej. Man ska inte låta tjocka gardiner hänga över elementen: \"Då kommer värmen inte ut i rummet.\"",
+       "explainEn": "No. Thick curtains over radiators stop the heat getting into the room."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "del2",
+   "title": "Läsförståelse Del 2",
+   "titleEn": "Reading Part 2",
+   "instructions": "Välj vilken annons som passar bäst och svara på frågorna 11-16. Alla personerna (11-16) vill arbeta som volontärer. Vilken annons (A-H) passar bäst för de olika personerna (11–16)? Du kan inte välja samma annons flera gånger. Skriv till exempel: Annons: L",
+   "instructionsEn": "All the people (11–16) want to do volunteer work. Which ad (A–H) fits each person best? You cannot choose the same ad twice.",
+   "parts": [
+    {
+     "heading": "Annons A",
+     "headingEn": "Ad A",
+     "passageTitle": "Annons A:",
+     "passage": "Läxhjälp i Gränby\nVi hjälper elever i årskurs 7–9 med matte och NO efter skolan.\nMåndagar och onsdagar kl. 15–17 på Gränby bibliotek.\nDu behöver inte vara lärare, men du ska ha gått ut gymnasiet och vara bra på matematik.\n\nMejla Hanna: laxhjalp.granby@exempel.se",
+     "image": {
+      "src": "volontar.svg",
+      "alt": "En anslagstavla med åtta lappar",
+      "size": "small"
+     }
+    },
+    {
+     "heading": "Annons B",
+     "headingEn": "Ad B",
+     "passageTitle": "Annons B:",
+     "passage": "Bli besöksvän!\nMånga äldre i Uppsala sitter ensamma hemma och träffar nästan ingen. Som besöksvän träffar du samma person en gång i veckan, på en tid som passar er båda. Ni fikar, tar en promenad eller pratar.\nDu ska vara minst 18 år och tala bra svenska. Vi ger dig en kort introduktion.\n\nRing Röda Korset: 018-12 34 50"
+    },
+    {
+     "heading": "Annons C",
+     "headingEn": "Ad C",
+     "passageTitle": "Annons C:",
+     "passage": "Gå ut med våra hundar!\nHundhemmet i Bärby behöver hjälp med promenader lördagar och söndagar kl. 10–13.\nMånga av hundarna är stora och starka, så du måste ha erfarenhet av hundar. Minst 16 år.\n\nAnmäl dig på www.barbyhundhem.se"
+    },
+    {
+     "heading": "Annons D",
+     "headingEn": "Ad D",
+     "passageTitle": "Annons D:",
+     "passage": "Matbanken söker packare\nVi tar emot mat som butikerna inte kan sälja och delar ut den till familjer som har det svårt. Vi behöver hjälp att sortera mat och packa kassar varje fredag kl. 9–12. Arbetet är ibland tungt.\nDu behöver inte kunna mycket svenska – hos oss talas många språk.\n\nKom förbi: Kungsgatan 14"
+    },
+    {
+     "heading": "Annons E",
+     "headingEn": "Ad E",
+     "passageTitle": "Annons E:",
+     "passage": "Språkcafé på Stadsbiblioteket\nHjälp nyanlända att öva svenska! Vi träffas varje tisdag kl. 18–20 och pratar i små grupper om vardagliga saker.\nDu som är volontär ska ha svenska som modersmål eller tala mycket bra svenska.\n\nRing Ulla: 018-72 90 11"
+    },
+    {
+     "heading": "Annons F",
+     "headingEn": "Ad F",
+     "passageTitle": "Annons F:",
+     "passage": "Skräpplockardag vid Fyrisån\nVar med och städa längs ån en lördag i månaden, april–oktober, kl. 10–12. Hela familjen är välkommen, och alla barn får en liten present. Vi bjuder på fika.\nIngen anmälan – kom när du kan!\n\nNaturskyddsföreningen Uppsala"
+    },
+    {
+     "heading": "Annons G",
+     "headingEn": "Ad G",
+     "passageTitle": "Annons G:",
+     "passage": "Nattvandrare sökes\nVi går runt i centrum fredag och lördag kväll kl. 22–02, alltid i grupper om tre. Vi pratar med ungdomarna och finns där om något händer.\nDu ska vara minst 25 år. Många av oss är själva föräldrar till tonåringar.\n\nwww.nattvandring-uppsala.se"
+    },
+    {
+     "heading": "Annons H",
+     "headingEn": "Ad H",
+     "passageTitle": "Annons H:",
+     "passage": "Volontärer till Kulturnatten\nLördagen den 13 september fylls hela stan av musik, teater och dans. Vi söker 200 volontärer som kan visa vägen, dela ut program och svara på frågor. Ett pass är fyra timmar.\nDu får en t-shirt, mat och en biljett till efterfesten.\n\nAnmäl dig på www.kulturnatten-uppsala.se"
+    },
+    {
+     "heading": "Frågor 11–16",
+     "headingEn": "Questions 11–16",
+     "options": [
+      "A.",
+      "B.",
+      "C.",
+      "D.",
+      "E.",
+      "F.",
+      "G.",
+      "H."
+     ],
+     "items": [
+      {
+       "id": "l11",
+       "type": "select",
+       "tags": [
+        "läs.matcha"
+       ],
+       "q": "Ahmad kom till Sverige för ett halvår sedan och har precis börjat läsa svenska. Han går på SFI måndag till torsdag och arbetar i en restaurang på helgerna. Han är van vid tungt arbete och vill hjälpa människor som inte har så mycket pengar.",
+       "answer": 3,
+       "explain": "Annons D: fredag förmiddag (= han är ledig från SFI), tungt arbete, \"du behöver inte kunna mycket svenska\", mat till familjer som har det svårt. Fällor: E (svenska – men volontären ska redan tala mycket bra svenska) och C (tungt och starkt, men på helgerna, då han jobbar).",
+       "explainEn": "Ad D: Friday morning, heavy work, no Swedish needed, food for families in need. Traps: E needs fluent Swedish; C is at weekends, when he works."
+      },
+      {
+       "id": "l12",
+       "type": "select",
+       "tags": [
+        "läs.matcha"
+       ],
+       "q": "Karin är sjuksköterska och har oregelbundna arbetstider, så hon kan aldrig lova att vara ledig en viss veckodag. Hennes mormor var mycket ensam de sista åren. Karin vill lära känna en människa på riktigt och träffa henne eller honom regelbundet.",
+       "answer": 1,
+       "explain": "Annons B: samma person en gång i veckan (= regelbundet, lära känna någon), \"på en tid som passar er båda\" (= ingen fast veckodag), äldre som är ensamma (= som mormor). A, E, G och H har fasta tider.",
+       "explainEn": "Ad B: the same lonely older person every week, at a time that suits both. The others have fixed days."
+      },
+      {
+       "id": "l13",
+       "type": "select",
+       "tags": [
+        "läs.matcha"
+       ],
+       "q": "Familjen Nilsson har tre barn mellan fyra och tio år. Föräldrarna vill att barnen ska lära sig att ta hand om naturen. De har inte tid att vara volontärer varje vecka och vill inte heller bestämma sig långt i förväg.",
+       "answer": 5,
+       "explain": "Annons F: hela familjen välkommen, städa i naturen, en lördag i månaden (= inte varje vecka), \"ingen anmälan – kom när du kan\" (= inte bestämma sig i förväg). Fälla: C (djur, helger) – men man måste vara minst 16 år.",
+       "explainEn": "Ad F: whole family, nature, once a month, no sign-up. Trap: C has an age limit of 16."
+      },
+      {
+       "id": "l14",
+       "type": "select",
+       "tags": [
+        "läs.matcha"
+       ],
+       "q": "Sofia läser till ingenjör och har alltid haft lätt för siffror. Hon har föreläsningar på förmiddagarna men är oftast ledig efter lunch. När hon själv gick på högstadiet fick hon ingen hjälp med läxorna hemma.",
+       "answer": 0,
+       "explain": "Annons A: läxhjälp i matte för årskurs 7–9 (= högstadiet), kl. 15–17 (= efter lunch), man ska ha gått ut gymnasiet och vara bra på matematik (= lätt för siffror). E är på kvällen och handlar om språk.",
+       "explainEn": "Ad A: maths homework help for years 7–9 in the afternoon; she is good with numbers."
+      },
+      {
+       "id": "l15",
+       "type": "select",
+       "tags": [
+        "läs.matcha"
+       ],
+       "q": "Jonas har ett stressigt jobb och kan inte lova att ställa upp regelbundet. Han vill prova på att vara volontär någon enstaka gång. Han tycker om att träffa nya människor och går gärna på konserter och teater.",
+       "answer": 7,
+       "explain": "Annons H: en enda dag (= någon enstaka gång), musik och teater, svara på frågor från många människor. Fälla: F (\"kom när du kan\") – men det handlar om naturen, inte kultur.",
+       "explainEn": "Ad H: one day only, music and theatre, meeting people. Trap: F is flexible but about nature."
+      },
+      {
+       "id": "l16",
+       "type": "select",
+       "tags": [
+        "läs.matcha"
+       ],
+       "q": "Peter och Lena är 47 och 45 år och har två söner på 15 och 17. De oroar sig för vad ungdomarna i stan gör sent på helgkvällarna. På lördagsmorgnarna vill de sova länge. De vill gärna göra något tillsammans.",
+       "answer": 6,
+       "explain": "Annons G: fredag och lördag kväll kl. 22–02 (= sent på helgkvällarna), prata med ungdomarna, minst 25 år, många är själva föräldrar till tonåringar. Fällor: F och H är på lördagar – F på förmiddagen, då de sover.",
+       "explainEn": "Ad G: night walks on weekend evenings, talking to young people, parents of teenagers. Traps: F is on Saturday morning, when they sleep."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "del3",
+   "title": "Läsförståelse Del 3",
+   "titleEn": "Reading Part 3",
+   "instructions": "Läs texterna och svara på frågorna 17-22. Vilket alternativ är rätt? Kryssa för rätt alternativ!",
+   "instructionsEn": "Read the texts and answer questions 17–22. Choose the right option.",
+   "parts": [
+    {
+     "heading": "Text 1",
+     "headingEn": "Text 1",
+     "passage": "Jag är pappa till en dotter på ett år och har just kommit tillbaka till jobbet efter sex månaders föräldraledighet. Det var det bästa halvåret i mitt liv. Jag lärde mig att byta blöjor, laga barnmat och trösta ett barn som inte vill sova klockan tre på natten. Men framför allt lärde jag känna min dotter. I dag är det lika ofta mig som hon vill ha när hon är ledsen.\n\nÄndå var det inte självklart att jag skulle stanna hemma så länge. När jag berättade för min chef att jag ville vara ledig i ett halvår blev det tyst i rummet. Sedan frågade han om inte min fru kunde ta hela ledigheten, eftersom \"det är ju hon som ammar\". Några kollegor skämtade om att jag skulle \"ta semester\". Ingen av dem hade sagt så till en kvinna. Till slut fick jag min ledighet, men det kändes som om jag hade bett om en stor tjänst.\n\nI dag tar pappor i Sverige ut ungefär 30 procent av föräldrapenningdagarna. Det är mer än i nästan alla andra länder, men det betyder att mammorna fortfarande tar resten. Många pappor säger att de inte har råd att vara hemma, eftersom de tjänar mer än sin partner. Det kan stämma ibland. Men jag tror att det oftast handlar om något annat: rädslan för vad chefen och kollegorna ska tycka.\n\nJag vill därför säga till alla arbetsgivare: se föräldraledigheten som något positivt. En pappa som har varit hemma med sitt barn har lärt sig att planera, att vara tålmodig och att göra flera saker samtidigt. Det är egenskaper som alla arbetsplatser behöver.\n\nOch till andra pappor: vänta inte på att någon annan ska säga att det är okej. Tiden med ett litet barn kommer aldrig tillbaka.\n\nPappa som var hemma",
+     "image": {
+      "src": "pappa.svg",
+      "alt": "En tidningssida med rubriken Insändare och en barnvagn",
+      "size": "small"
+     },
+     "items": [
+      {
+       "id": "l17",
+       "type": "mcq",
+       "tags": [
+        "läs.detalj"
+       ],
+       "q": "Hur reagerade chefen när skribenten berättade om sina planer?",
+       "options": [
+        "Han sa att det inte var möjligt att vara ledig ett halvår.",
+        "Han tyckte att det var bättre om mamman var hemma.",
+        "Han blev glad och önskade honom lycka till."
+       ],
+       "answer": 1,
+       "explain": "Chefen frågade \"om inte min fru kunde ta hela ledigheten\" – han tyckte alltså att mamman skulle vara hemma. A: det blev tyst, men han sa inte nej. C står inte i texten.",
+       "explainEn": "The boss asked whether his wife could take all the leave. He did not say it was impossible (A)."
+      },
+      {
+       "id": "l18",
+       "type": "mcq",
+       "tags": [
+        "läs.slutsats"
+       ],
+       "q": "Vad tror skribenten är den vanligaste orsaken till att pappor inte är hemma längre?",
+       "options": [
+        "De har inte råd att vara lediga.",
+        "De vill hellre arbeta än vara hemma.",
+        "De är rädda för vad andra på jobbet ska tycka."
+       ],
+       "answer": 2,
+       "explain": "\"Jag tror att det oftast handlar om något annat: rädslan för vad chefen och kollegorna ska tycka.\" A är vad många pappor säger – skribenten tycker att det bara stämmer ibland.",
+       "explainEn": "He thinks it is usually fear of what the boss and colleagues will think. A is what many fathers say; he says it is only sometimes true."
+      },
+      {
+       "id": "l19",
+       "type": "mcq",
+       "tags": [
+        "läs.slutsats"
+       ],
+       "q": "Vad menar skribenten om pappor som har varit föräldralediga?",
+       "options": [
+        "De har blivit bättre på saker som är viktiga i arbetslivet.",
+        "De borde få högre lön när de kommer tillbaka.",
+        "De behöver tid för att lära sig jobbet igen."
+       ],
+       "answer": 0,
+       "explain": "De har lärt sig att planera, vara tålmodiga och göra flera saker samtidigt – \"egenskaper som alla arbetsplatser behöver\". B och C står inte i texten.",
+       "explainEn": "They learn to plan, be patient and multitask – qualities every workplace needs."
+      },
+      {
+       "id": "l20",
+       "type": "mcq",
+       "tags": [
+        "läs.huvudtanke"
+       ],
+       "q": "Vilket alternativ passar som rubrik för texten från Pappa som var hemma?",
+       "options": [
+        "Sverige bäst i världen",
+        "Våga stanna hemma, pappa!",
+        "Mitt liv som chef"
+       ],
+       "answer": 1,
+       "explain": "Huvudtanken: pappor ska inte vara rädda, utan ta ut föräldraledighet. A är bara en detalj (mer än i nästan alla andra länder), och skribenten tycker att 30 procent inte räcker. C: han är inte chef.",
+       "explainEn": "Main idea: fathers should dare to stay home. A is a detail he is not happy with; he is not a boss (C)."
+      }
+     ]
+    },
+    {
+     "heading": "Text 2",
+     "headingEn": "Text 2",
+     "passage": "På mitt jobb har vi alltid haft fika klockan tre. Vi har samlats i köket en kvart, druckit kaffe och pratat om allt möjligt. Men från och med nästa månad tar företaget bort den gemensamma fikapausen. Var och en ska i stället ta en paus när det passar. Ledningen säger att vi blir mer effektiva så.\n\nJag tror att de har fel. Det är på fikat som vi lär känna varandra och löser problem. Där får jag veta vad de andra avdelningarna håller på med, och där vågar de nya kollegorna fråga om sådant som de inte frågar om på möten. Dessutom är det skönt att lämna datorn en stund. En kvart om dagen är ett billigt sätt att få en arbetsplats där folk trivs.\n\nKaffesugen på kontoret",
+     "image": {
+      "src": "fika.svg",
+      "alt": "En kaffekopp och en kanelbulle på ett bord",
+      "size": "small"
+     },
+     "items": [
+      {
+       "id": "l21",
+       "type": "mcq",
+       "tags": [
+        "läs.slutsats"
+       ],
+       "q": "Kaffesugen på kontoret tycker att den gemensamma fikapausen…",
+       "options": [
+        "…gör att personalen arbetar mindre effektivt.",
+        "…är viktig för samarbetet och stämningen.",
+        "…borde vara längre än en kvart."
+       ],
+       "answer": 1,
+       "explain": "På fikat lär man känna varandra, löser problem och de nya vågar fråga – \"en arbetsplats där folk trivs\". A är ledningens åsikt, inte skribentens. C: skribenten säger att en kvart räcker och är billigt.",
+       "explainEn": "The coffee break helps people work together and enjoy work. A is management's view."
+      },
+      {
+       "id": "l22",
+       "type": "mcq",
+       "tags": [
+        "läs.huvudtanke"
+       ],
+       "q": "Vilket alternativ passar som rubrik för texten från Kaffesugen på kontoret?",
+       "options": [
+        "Mer kaffe åt alla",
+        "Nya regler för möten",
+        "Låt oss fika tillsammans"
+       ],
+       "answer": 2,
+       "explain": "Skribenten vill behålla den gemensamma fikapausen. A handlar om kaffet, inte om att vara tillsammans. B: möten nämns bara som en detalj.",
+       "explainEn": "The writer wants to keep the shared coffee break. Meetings are only a detail."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "del4",
+   "title": "Läsförståelse Del 4",
+   "titleEn": "Reading Part 4",
+   "instructions": "Läs texten och svara på frågorna 23-30. Läs texten om regalskeppet Vasa. Var exakt i texten står det? I vilken mening? Numret står före meningen. Exempel: Många människor besöker Vasamuseet. Mening: 1. Observera att du kanske inte hittar svaret till någon eller några uppgifter i texten. Exempel: Det går att åka båt till Vasamuseet. Mening: 0. Frågorna är i kronologisk ordning.",
+   "instructionsEn": "Read the text and answer 23–30. In which sentence does it say this? Write the number, or 0 if it is not in the text. The questions are in chronological order.",
+   "parts": [
+    {
+     "heading": "Text",
+     "headingEn": "Text",
+     "passage": "Vasa – skeppet som sjönk och kom tillbaka\n\n(1)Vasamuseet i Stockholm är ett av de mest besökta museerna i Skandinavien. (2)Där kan man se ett stort krigsskepp från 1600-talet, som är nästan helt bevarat. (3)Ungefär 98 procent av det man ser är original, alltså samma trä som när skeppet byggdes. (4)Men hur kan ett nästan 400 år gammalt skepp av trä vara i så gott skick?\n\n(5)Historien börjar 1625, när kung Gustav II Adolf beställde flera nya krigsskepp. (6)Sverige var i krig, och kungen ville ha en stark flotta på Östersjön. (7)Vasa byggdes på ett varv mitt i Stockholm, och omkring 400 personer arbetade med skeppet. (8)Det blev 69 meter långt och fick 64 kanoner, fler än nästan något annat skepp på den tiden. (9)Skeppet dekorerades också med hundratals skulpturer av lejon, kungar och gudar, som skulle visa hur mäktig den svenska kungen var.\n\n(10)Den 10 augusti 1628 var det dags för den första resan. (11)Många stockholmare stod vid vattnet för att se det vackra skeppet lämna hamnen. (12)Men efter bara ungefär 1 300 meter kom en stark vindby, och skeppet började luta. (13)Vatten strömmade in genom de öppna kanonportarna, och några minuter senare låg Vasa på botten. (14)Minst 30 människor dog i olyckan, men de flesta ombord klarade sig.\n\n(15)Efteråt försökte man ta reda på vems felet var. (16)Problemet var att skeppet var för högt och för smalt, och att det inte hade tillräckligt med tyngd längst ner. (17)Redan innan skeppet seglade hade man gjort ett test: 30 man sprang fram och tillbaka över däcket, och skeppet gungade så mycket att man avbröt testet. (18)Ändå fick Vasa segla. (19)Men ingen blev dömd för olyckan. (20)På 1660-talet lyckades man ta upp de flesta kanonerna med hjälp av en enkel dykarklocka. (21)Sedan glömdes skeppet bort i nästan 300 år, och snart visste ingen exakt var det låg.\n\n(22)På 1950-talet började Anders Franzén, som var intresserad av gamla skepp, att leta efter Vasa. (23)Han visste att skeppsmasken, ett litet djur som äter trä, inte kan leva i Östersjön, eftersom vattnet där inte är tillräckligt salt. (24)År 1956 hittade han skeppet på 32 meters djup. (25)Det tog fem år att förbereda bärgningen, och den 24 april 1961 kom Vasa upp till ytan igen.\n\n(26)Nu började ett långt och noggrant arbete för att rädda skeppet. (27)Om träet hade fått torka för snabbt hade det spruckit, och därför sprutade man skeppet med ett särskilt medel i 17 år. (28)Forskarna hittade också tusentals föremål ombord, till exempel kläder, skor, verktyg och skelett från människor som dog i olyckan.\n\n(29)År 1990 öppnade Vasamuseet, som är byggt runt skeppet. (30)I dag kommer över en miljon besökare dit varje år, och många av dem är turister från andra länder. (31)Inne i museet är det ganska mörkt och svalt, eftersom starkt ljus och värme kan skada träet. (32)Skeppet som var en katastrof för kungen har i dag blivit en av Sveriges mest populära turistattraktioner.",
+     "image": {
+      "src": "vasa.svg",
+      "alt": "Ett gammalt segelskepp med tre master",
+      "size": "small"
+     },
+     "options": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32"
+     ],
+     "items": [
+      {
+       "id": "l23",
+       "type": "select",
+       "input": "number",
+       "tags": [
+        "läs.synonym",
+        "läs.del4"
+       ],
+       "q": "Nästan allt trä i skeppet är detsamma som användes från början.",
+       "answer": 3,
+       "explain": "Mening 3: ungefär 98 procent är original, \"samma trä som när skeppet byggdes\". Mening 2 säger bara att skeppet är bevarat.",
+       "explainEn": "Sentence 3: about 98% is original wood."
+      },
+      {
+       "id": "l24",
+       "type": "select",
+       "input": "number",
+       "tags": [
+        "läs.synonym",
+        "läs.del4"
+       ],
+       "q": "Kungen ville att skeppet skulle göra intryck på andra.",
+       "answer": 9,
+       "explain": "Mening 9: skulpturerna \"skulle visa hur mäktig den svenska kungen var\" (= göra intryck). Mening 6 handlar om en stark flotta för kriget.",
+       "explainEn": "Sentence 9: the sculptures were to show how powerful the king was."
+      },
+      {
+       "id": "l25",
+       "type": "select",
+       "input": "number",
+       "tags": [
+        "läs.synonym",
+        "läs.del4",
+        "läs.mening-0"
+       ],
+       "q": "Kungen var själv ombord när skeppet lämnade Stockholm.",
+       "answer": 0,
+       "explain": "0. Texten säger att många stockholmare stod vid vattnet (mening 11), men ingenting om att kungen var ombord.",
+       "explainEn": "0. The text never says the king was on board."
+      },
+      {
+       "id": "l26",
+       "type": "select",
+       "input": "number",
+       "tags": [
+        "läs.synonym",
+        "läs.del4"
+       ],
+       "q": "Havet rann in genom öppningarna i skeppets sidor.",
+       "answer": 13,
+       "explain": "Mening 13: vatten strömmade in genom de öppna kanonportarna (= öppningarna för kanonerna i sidorna).",
+       "explainEn": "Sentence 13: water poured in through the open gun ports."
+      },
+      {
+       "id": "l27",
+       "type": "select",
+       "input": "number",
+       "tags": [
+        "läs.synonym",
+        "läs.del4"
+       ],
+       "q": "Det fanns tecken på problem redan innan skeppet lämnade hamnen.",
+       "answer": 17,
+       "explain": "Mening 17: vid testet före resan gungade skeppet så mycket att man avbröt testet. Mening 16 förklarar felet, men säger inte att man visste det före resan.",
+       "explainEn": "Sentence 17: a test before sailing showed it rocked too much. Sentence 16 only explains the fault."
+      },
+      {
+       "id": "l28",
+       "type": "select",
+       "input": "number",
+       "tags": [
+        "läs.synonym",
+        "läs.del4"
+       ],
+       "q": "Ett djur som förstör trä finns inte i vattnet där Vasa låg.",
+       "answer": 23,
+       "explain": "Mening 23: skeppsmasken, som äter trä, kan inte leva i Östersjön.",
+       "explainEn": "Sentence 23: the shipworm cannot live in the Baltic Sea."
+      },
+      {
+       "id": "l29",
+       "type": "select",
+       "input": "number",
+       "tags": [
+        "läs.synonym",
+        "läs.del4",
+        "läs.mening-0"
+       ],
+       "q": "Det kostade mycket pengar att ta upp skeppet.",
+       "answer": 0,
+       "explain": "0. Mening 25 säger att det tog fem år att förbereda bärgningen, men ingenting om vad den kostade.",
+       "explainEn": "0. Sentence 25 gives the time, not the cost."
+      },
+      {
+       "id": "l30",
+       "type": "select",
+       "input": "number",
+       "tags": [
+        "läs.synonym",
+        "läs.del4"
+       ],
+       "q": "I museet har man inte starka lampor, eftersom det är dåligt för skeppet.",
+       "answer": 31,
+       "explain": "Mening 31: det är mörkt i museet, eftersom starkt ljus kan skada träet.",
+       "explainEn": "Sentence 31: it is dark because strong light can damage the wood."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

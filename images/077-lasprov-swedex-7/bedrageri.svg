@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300"><rect width="600" height="300" fill="#ffffff"/>
+<rect x="230" y="30" width="140" height="230" rx="18" fill="#263238"/><rect x="242" y="55" width="116" height="180" fill="#eceff1"/><path d="M300 90 L345 175 L255 175 Z" fill="#ffca28" stroke="#e65100" stroke-width="5" stroke-linejoin="round"/><rect x="296" y="115" width="8" height="35" fill="#333"/><circle cx="300" cy="162" r="5" fill="#333"/>
+<text x="300" y="285" font-family="system-ui, sans-serif" font-size="20" text-anchor="middle" fill="#222">En mobiltelefon med ett varningstecken</text>
+</svg>
