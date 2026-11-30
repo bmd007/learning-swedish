@@ -500,3 +500,4 @@
 - Print bundle: materials/paper/utskrift-2026-11-30/ (ALLA-prov-dubbelsidigt.pdf, 104 pages, each booklet padded for duplex).
 - Audio queue (Chatterbox + check_tts + paper track) running: 078, 079, then 080, 081. Logs /tmp/pe/queue-*.log.
 - **Next step:** learner prints and takes them on paper; check audio queue result; grade paper results (mode "paper").
+- 2026-11-30 18:44: audio queue done. Paper tracks: 059 (29.3 min), 078 (29.1), 079 (29.1), 080 (30.0), 081 (28.6); check_tts no failures. Edge fallback build failed (not needed: app and tracks use materials/tts).
