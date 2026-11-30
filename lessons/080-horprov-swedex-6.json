@@ -1056,7 +1056,7 @@
    "instructionsEn": "Four interviews, the same question to everyone. Are the statements right or wrong?",
    "parts": [
     {
-     "heading": "Intervju 1: Agneta",
+     "heading": "Intervju 1: Birgitta",
      "headingEn": "Interview 1",
      "image": {
       "src": "hor-del-5.svg",
@@ -1065,14 +1065,14 @@
      },
      "audio": {
       "id": "i1",
-      "title": "Intervju 1: Agneta",
+      "title": "Intervju 1: Birgitta",
       "maxPlays": 2,
       "speakers": {
        "Reporter": {
         "voice": "m",
         "cast": "nst-m43-stockholm-236"
        },
-       "Agneta": {
+       "Birgitta": {
         "voice": "f",
         "cast": "nst-f76-stockholm-014"
        }
@@ -1083,8 +1083,8 @@
         "text": "Hej! Vi gör ett program om helger. Vad gör du en vanlig söndag?"
        },
        {
-        "speaker": "Agneta",
-        "text": "Söndag är min favoritdag. Jag vaknar tidigt, redan vid sex, fast jag inte behöver. Sen äter jag en lång frukost med tidningen, och klockan elva går jag till kyrkan. Inte för att jag är så religiös, men jag sjunger i kören, och vi är nästan som en familj. På eftermiddagen kommer min son och hans barn på middag, nästan varje vecka. Jag lagar alltid samma sak, köttbullar och potatismos, för det är barnbarnens favorit. Efter maten tar vi ofta en promenad i parken, om det inte regnar. På kvällen är jag trött, men glad."
+        "speaker": "Birgitta",
+        "text": "Söndag är min favoritdag. Jag vaknar tidigt, redan vid sex, fast jag inte behöver. Sen äter jag en lång frukost med tidningen, och klockan elva går jag till kyrkan. Inte för att jag är så religiös, men jag hjälper till med kyrkkaffet efteråt, och där är vi nästan som en familj. På eftermiddagen kommer min son och hans barn på middag, nästan varje vecka. Jag lagar alltid samma sak, köttbullar och potatismos, för det är barnbarnens favorit. Efter maten tar vi ofta en promenad i parken, om det inte regnar. På kvällen är jag trött, men glad."
        }
       ],
       "context": "Intervju"
@@ -1096,15 +1096,15 @@
        "tags": [
         "hör.detalj"
        ],
-       "q": "Agneta sjunger i en kör.",
+       "q": "Birgitta hjälper till i kyrkan på söndagar.",
        "qEn": "Rätt eller fel?",
        "options": [
         "Rätt",
         "Fel"
        ],
        "answer": 0,
-       "explain": "”Jag sjunger i kören.”",
-       "explainEn": "She sings in the choir."
+       "explain": "”Jag hjälper till med kyrkkaffet efteråt.”",
+       "explainEn": "She helps with the church coffee afterwards."
       },
       {
        "id": "q24",
@@ -1112,7 +1112,7 @@
        "tags": [
         "hör.detalj"
        ],
-       "q": "Agneta lagar något nytt till middagen varje söndag.",
+       "q": "Birgitta lagar något nytt till middagen varje söndag.",
        "qEn": "Rätt eller fel?",
        "options": [
         "Rätt",
