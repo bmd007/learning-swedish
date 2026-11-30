@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" font-family="system-ui, sans-serif">
+<rect width="640" height="300" fill="#ffffff"/>
+<rect x="20" y="20" width="600" height="260" rx="8" fill="#c8a46e" stroke="#8a6a3a" stroke-width="6"/>
+<text x="320" y="55" font-size="22" font-weight="700" text-anchor="middle" fill="#3b2a12">Kurser i höst</text>
+<g>
+<rect x="45" y="75" width="120" height="85" fill="#fff" transform="rotate(-3 105 117)"/>
+<rect x="185" y="72" width="120" height="85" fill="#fffbe0" transform="rotate(2 245 115)"/>
+<rect x="325" y="75" width="120" height="85" fill="#e8f4ff" transform="rotate(-2 385 117)"/>
+<rect x="465" y="72" width="120" height="85" fill="#fff" transform="rotate(3 525 115)"/>
+<rect x="45" y="178" width="120" height="85" fill="#eaffea" transform="rotate(2 105 220)"/>
+<rect x="185" y="180" width="120" height="85" fill="#fff" transform="rotate(-2 245 222)"/>
+<rect x="325" y="178" width="120" height="85" fill="#fff0f0" transform="rotate(3 385 220)"/>
+<rect x="465" y="180" width="120" height="85" fill="#fffbe0" transform="rotate(-3 525 222)"/>
+</g>
+<g font-size="28" font-weight="700" fill="#3a5a8a" text-anchor="middle">
+<text x="105" y="127">A</text><text x="245" y="125">B</text><text x="385" y="127">C</text><text x="525" y="125">D</text>
+<text x="105" y="230">E</text><text x="245" y="232">F</text><text x="385" y="230">G</text><text x="525" y="232">H</text>
+</g>
+<g fill="#c0392b"><circle cx="105" cy="80" r="5"/><circle cx="245" cy="77" r="5"/><circle cx="385" cy="80" r="5"/><circle cx="525" cy="77" r="5"/><circle cx="105" cy="183" r="5"/><circle cx="245" cy="185" r="5"/><circle cx="385" cy="183" r="5"/><circle cx="525" cy="185" r="5"/></g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" font-family="system-ui, sans-serif">
+<rect width="640" height="300" fill="#ffffff"/>
+<rect x="20" y="30" width="250" height="240" rx="10" fill="#f4f7fb" stroke="#3a5a8a" stroke-width="3"/>
+<circle cx="60" cy="72" r="22" fill="#c9d8ee"/><circle cx="60" cy="64" r="8" fill="#3a5a8a"/><path d="M45 86 Q60 70 75 86Z" fill="#3a5a8a"/>
+<text x="95" y="78" font-size="20" font-weight="700" fill="#234">Personen</text>
+<g font-size="17" fill="#234">
+<text x="40" y="125"><tspan font-weight="700">När?</tspan> dag, tid</text>
+<text x="40" y="153"><tspan font-weight="700">Hur länge?</tspan></text>
+<text x="40" y="181"><tspan font-weight="700">Ålder? Vem?</tspan></text>
+<text x="40" y="209"><tspan font-weight="700">Språk? Pengar?</tspan></text>
+<text x="40" y="237"><tspan font-weight="700">Plats?</tspan></text>
+</g>
+<g stroke="#e0a100" stroke-width="3"><line x1="40" y1="130" x2="85" y2="130"/><line x1="40" y1="158" x2="135" y2="158"/><line x1="40" y1="186" x2="140" y2="186"/><line x1="40" y1="214" x2="165" y2="214"/><line x1="40" y1="242" x2="95" y2="242"/></g>
+<path d="M285 150 L345 150" stroke="#3a5a8a" stroke-width="4"/><path d="M345 136 L368 150 L345 164Z" fill="#3a5a8a"/>
+<rect x="380" y="30" width="240" height="240" rx="10" fill="#fffbe8" stroke="#3a5a8a" stroke-width="3"/>
+<text x="500" y="70" font-size="20" font-weight="700" text-anchor="middle" fill="#234">Annonsen</text>
+<g font-size="18" fill="#234">
+<text x="400" y="115">När?</text><text x="400" y="150">Hur länge?</text><text x="400" y="185">Vem?</text><text x="400" y="220">Pris?</text>
+</g>
+<g font-size="22" font-weight="700">
+<text x="585" y="115" fill="#2e8b57">✓</text><text x="585" y="150" fill="#2e8b57">✓</text><text x="585" y="185" fill="#c0392b">✗</text><text x="585" y="220" fill="#2e8b57">✓</text>
+</g>
+<text x="500" y="255" font-size="16" text-anchor="middle" fill="#c0392b">Ett ✗ = fel annons</text>
+<text x="320" y="20" font-size="15" text-anchor="middle" fill="#567">Kolla VARJE villkor</text>
+</svg>

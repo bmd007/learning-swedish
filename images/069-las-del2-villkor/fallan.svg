@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" font-family="system-ui, sans-serif">
+<rect width="640" height="260" fill="#ffffff"/>
+<rect x="30" y="40" width="250" height="180" rx="10" fill="#f4f7fb" stroke="#3a5a8a" stroke-width="3"/>
+<text x="155" y="80" font-size="20" font-weight="700" text-anchor="middle" fill="#234">Personen</text>
+<rect x="85" y="110" width="140" height="40" rx="6" fill="#ffe08a"/>
+<text x="155" y="137" font-size="20" text-anchor="middle" fill="#234">nyckelord</text>
+<text x="155" y="190" font-size="16" text-anchor="middle" fill="#567">+ villkor</text>
+<rect x="360" y="40" width="250" height="180" rx="10" fill="#fffbe8" stroke="#c0392b" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="485" y="80" font-size="20" font-weight="700" text-anchor="middle" fill="#234">Annons</text>
+<rect x="415" y="110" width="140" height="40" rx="6" fill="#ffe08a"/>
+<text x="485" y="137" font-size="20" text-anchor="middle" fill="#234">nyckelord</text>
+<text x="485" y="190" font-size="16" text-anchor="middle" fill="#c0392b">villkor?</text>
+<path d="M228 130 L410 130" stroke="#e0a100" stroke-width="3" stroke-dasharray="6 5"/>
+<text x="320" y="30" font-size="18" font-weight="700" text-anchor="middle" fill="#c0392b">Samma ord? Var försiktig!</text>
+<text x="320" y="250" font-size="16" text-anchor="middle" fill="#567">Samma ord betyder inte rätt annons.</text>
+</svg>

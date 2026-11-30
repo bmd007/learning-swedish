@@ -1,0 +1,355 @@
+{
+  "id": "069-las-del2-villkor",
+  "title": "Läsa Del 2: samma ord är inte samma annons",
+  "titleEn": "Reading part 2: the same word is not the same ad",
+  "mode": "practice",
+  "minutes": 12,
+  "intro": "I Del 2 har du valt fel annons fem gånger på samma sätt: annonsen hade personens viktiga ord, men ett villkor stämde inte. Här tränar du att kolla varje villkor. Ta god tid på dig. Ca 12 minuter.",
+  "introEn": "In Part 2 you chose the wrong ad five times in the same way: the ad had the person's key word, but one condition did not fit. Here you practise checking every condition. Take your time. About 12 minutes.",
+  "sections": [
+    {
+      "id": "kort",
+      "title": "Metoden",
+      "titleEn": "The method",
+      "instructions": "Läs kortet.",
+      "instructionsEn": "Read the card.",
+      "items": [
+        {
+          "id": "i1",
+          "type": "info",
+          "md": "**Del 2 i tre steg**\n\n1. **Stryk under varje villkor** hos personen: *när* (dag, tid), *hur länge*, *ålder*, *vem* (barn, vuxna, familj), *språk*, *pengar*, *plats*.\n2. **Kolla varje villkor** mot annonsen. Ett enda nej = fel annons. Stryk den.\n3. **Var mest misstänksam** när annonsen har personens nyckelord (*kafé, matematik, måla*). Det är oftast fällan. Rätt annons säger samma sak **med andra ord**.\n\n| Personen säger | Annonsen säger | Passar? |\n|---|---|---|\n| jobbar på helgerna | lördagar kl. 9 | nej |\n| ska bo där i tre år | 1 juni – 31 augusti | nej |\n| har ont om pengar | fri entré | ja |\n\n**Tid:** Du hade 19 minuter kvar på förra provet. Använd dem här.",
+          "mdEn": "**Part 2 in three steps**\n\n1. **Underline every condition** for the person: when (day, time), how long, age, who (children, adults, family), language, money, place.\n2. **Check each condition** against the ad. One single no = wrong ad. Cross it out.\n3. **Be most suspicious** when the ad has the person's key word (café, maths, paint). That is usually the trap. The right ad says the same thing **in other words**.\n\nTime: you had 19 minutes left in the last test. Use them here.",
+          "image": {
+            "src": "metod.svg",
+            "alt": "Personens villkor till vänster, en annons med bockar och ett kryss till höger",
+            "caption": "Ett kryss räcker: fel annons."
+          }
+        }
+      ]
+    },
+    {
+      "id": "steg",
+      "title": "Steg för steg: en person, två annonser",
+      "titleEn": "Step by step: one person, two ads",
+      "instructions": "Läs personen och de två annonserna. Den ena annonsen har personens nyckelord men bryter ett villkor. Svara först vilket villkor den bryter, sedan vilken annons som passar.",
+      "instructionsEn": "Read the person and the two ads. One ad has the person's key word but breaks a condition. First say which condition it breaks, then which ad fits.",
+      "parts": [
+        {
+          "heading": "Reza",
+          "headingEn": "Reza",
+          "passageTitle": "Reza och två annonser",
+          "passage": "PERSONEN\nReza jobbar i en butik varje lördag och söndag. Han har aldrig lärt sig simma och vill äntligen göra det.\n\nANNONS 1\nSimskola för vuxna!\nLär dig simma på tio lektioner.\nLördagar kl. 9–10 i Badhuset.\nPris: 900 kr.\n\nANNONS 2\nVåga vattnet!\nFör vuxna som är rädda för vatten eller aldrig har tagit ett simtag.\nOnsdagar kl. 18–19, Simhallen Delfinen.",
+          "image": {
+            "src": "fallan.svg",
+            "alt": "Samma nyckelord hos personen och i annonsen, men ett villkor är okänt",
+            "caption": "Samma ord betyder inte rätt annons.",
+            "size": "small"
+          },
+          "items": [
+            {
+              "id": "s1a",
+              "type": "mcq",
+              "tags": ["läs.matcha", "läs.villkor"],
+              "q": "Annons 1 har Rezas nyckelord (simma). Vilket villkor bryter den?",
+              "qEn": "Ad 1 has Reza's key word (swim). Which condition does it break?",
+              "options": ["Ålder", "Dag/tid", "Pris", "Språk"],
+              "answer": 1,
+              "explain": "Dag/tid: Reza jobbar på lördagar och söndagar. Annons 1 är på lördagar.",
+              "explainEn": "Day/time: Reza works on Saturdays and Sundays. Ad 1 is on Saturdays."
+            },
+            {
+              "id": "s1b",
+              "type": "mcq",
+              "tags": ["läs.matcha", "läs.villkor"],
+              "q": "Vilken annons passar Reza?",
+              "qEn": "Which ad fits Reza?",
+              "options": ["Annons 1", "Annons 2"],
+              "answer": 1,
+              "explain": "Annons 2: för vuxna som aldrig har tagit ett simtag (= aldrig lärt sig simma), på onsdagar. Samma sak med andra ord.",
+              "explainEn": "Ad 2: for adults who have never swum a stroke (= never learnt to swim), on Wednesdays. Same idea, other words."
+            }
+          ]
+        },
+        {
+          "heading": "Linnea",
+          "headingEn": "Linnea",
+          "passageTitle": "Linnea och två annonser",
+          "passage": "PERSONEN\nLinnea har kommit in på en utbildning i Göteborg. Hon börjar i september och ska bo där i tre år. Hon behöver ett rum eller en liten lägenhet.\n\nANNONS 1\nLiten etta i Majorna, Göteborg.\nTio minuter med spårvagn till centrum.\nLedig från 1 september. Kontrakt på tre år.\n6 200 kr i månaden.\n\nANNONS 2\nMöblerat rum i Göteborg – nära universitetet!\nUthyres under sommaren: 1 juni – 31 augusti.\n4 500 kr i månaden.",
+          "items": [
+            {
+              "id": "s2a",
+              "type": "mcq",
+              "tags": ["läs.matcha", "läs.villkor"],
+              "q": "Annons 2 har Linneas nyckelord (rum, Göteborg). Vilket villkor bryter den?",
+              "qEn": "Ad 2 has Linnea's key words (room, Gothenburg). Which condition does it break?",
+              "options": ["Plats", "Pris", "Säsong / hur länge", "Ålder"],
+              "answer": 2,
+              "explain": "Säsong / hur länge: rummet är bara ledigt på sommaren och slutar 31 augusti. Linnea börjar i september och ska bo där i tre år.",
+              "explainEn": "Season / how long: the room is only free in summer and ends on 31 August. Linnea starts in September and stays three years."
+            },
+            {
+              "id": "s2b",
+              "type": "mcq",
+              "tags": ["läs.matcha", "läs.villkor"],
+              "q": "Vilken annons passar Linnea?",
+              "qEn": "Which ad fits Linnea?",
+              "options": ["Annons 1", "Annons 2"],
+              "answer": 0,
+              "explain": "Annons 1: en etta (= en liten lägenhet) från 1 september, kontrakt på tre år.",
+              "explainEn": "Ad 1: a one-room flat from 1 September, three-year contract."
+            }
+          ]
+        },
+        {
+          "heading": "Kerstin",
+          "headingEn": "Kerstin",
+          "passageTitle": "Kerstin och två annonser",
+          "passage": "PERSONEN\nKerstin är 68 år och har precis gått i pension. Nu har hon äntligen tid att dansa, något hon alltid har velat göra.\n\nANNONS 1\nDansa streetdance!\nLär dig de nya stegen från tv och sociala medier.\nFör dig mellan 13 och 19 år.\nTorsdagar kl. 17–18.30.\n\nANNONS 2\nVals och tango för nybörjare\nKom ensam eller med en vän.\nPassar dig som är ledig på dagarna.\nMåndagar kl. 13–14.30 i Folkets hus.",
+          "items": [
+            {
+              "id": "s3a",
+              "type": "mcq",
+              "tags": ["läs.matcha", "läs.villkor"],
+              "q": "Annons 1 har Kerstins nyckelord (dansa). Vilket villkor bryter den?",
+              "qEn": "Ad 1 has Kerstin's key word (dance). Which condition does it break?",
+              "options": ["Ålder", "Dag/tid", "Plats", "Språk"],
+              "answer": 0,
+              "explain": "Ålder: annons 1 är för 13–19 år. Kerstin är 68.",
+              "explainEn": "Age: ad 1 is for ages 13–19. Kerstin is 68."
+            },
+            {
+              "id": "s3b",
+              "type": "mcq",
+              "tags": ["läs.matcha", "läs.villkor"],
+              "q": "Vilken annons passar Kerstin?",
+              "qEn": "Which ad fits Kerstin?",
+              "options": ["Annons 1", "Annons 2"],
+              "answer": 1,
+              "explain": "Annons 2: vals och tango (= dans) för nybörjare, på dagtid. En pensionär är ledig på dagarna.",
+              "explainEn": "Ad 2: waltz and tango (= dancing) for beginners, daytime. A pensioner is free during the day."
+            }
+          ]
+        },
+        {
+          "heading": "Hamid",
+          "headingEn": "Hamid",
+          "passageTitle": "Hamid och två annonser",
+          "passage": "PERSONEN\nHamid vill lära sig laga svensk mat. Han vill gå på kursen tillsammans med sin dotter, som är nio år.\n\nANNONS 1\nLaga mat med ditt barn!\nVuxna och barn (6–12 år) lagar köttbullar, ärtsoppa och andra klassiker från det svenska köket.\nSöndagar kl. 11–14.\n\nANNONS 2\nSvensk husmanskost\nLaga svensk mat som mormor gjorde!\nKursen är bara för vuxna.\nFem torsdagskvällar, 1 200 kr.",
+          "items": [
+            {
+              "id": "s4a",
+              "type": "mcq",
+              "tags": ["läs.matcha", "läs.villkor"],
+              "q": "Annons 2 har Hamids nyckelord (laga svensk mat). Vilket villkor bryter den?",
+              "qEn": "Ad 2 has Hamid's key words (cook Swedish food). Which condition does it break?",
+              "options": ["Pris", "Språk", "Dag/tid", "Vem kursen är för"],
+              "answer": 3,
+              "explain": "Vem kursen är för: annons 2 är bara för vuxna. Hamid vill gå med sin dotter, som är nio år.",
+              "explainEn": "Who the course is for: ad 2 is for adults only. Hamid wants to go with his nine-year-old daughter."
+            },
+            {
+              "id": "s4b",
+              "type": "mcq",
+              "tags": ["läs.matcha", "läs.villkor"],
+              "q": "Vilken annons passar Hamid?",
+              "qEn": "Which ad fits Hamid?",
+              "options": ["Annons 1", "Annons 2"],
+              "answer": 0,
+              "explain": "Annons 1: vuxna och barn 6–12 år lagar klassiker från det svenska köket (= svensk mat).",
+              "explainEn": "Ad 1: adults and children aged 6–12 cook classics from Swedish cuisine (= Swedish food)."
+            }
+          ]
+        },
+        {
+          "heading": "Maja",
+          "headingEn": "Maja",
+          "passageTitle": "Maja och två annonser",
+          "passage": "PERSONEN\nMaja är student och har ont om pengar. Hon vill lära sig ta bättre bilder med mobilen. Hon kan inte betala mer än 300 kronor.\n\nANNONS 1\nBiblioteket bjuder in:\nSå tar du fina foton med telefonen.\nFotografen Lina Berg visar enkla tips.\nTorsdag 14 mars kl. 18.\nFri entré. Anmälan i lånedisken.\n\nANNONS 2\nMobilfoto – ta bättre bilder med din mobil!\nHelgkurs med en proffsfotograf.\nPris: 1 950 kr inklusive lunch.",
+          "items": [
+            {
+              "id": "s5a",
+              "type": "mcq",
+              "tags": ["läs.matcha", "läs.villkor"],
+              "q": "Annons 2 har Majas nyckelord (bättre bilder, mobil). Vilket villkor bryter den?",
+              "qEn": "Ad 2 has Maja's key words (better pictures, mobile). Which condition does it break?",
+              "options": ["Dag/tid", "Plats", "Pris", "Säsong"],
+              "answer": 2,
+              "explain": "Pris: annons 2 kostar 1 950 kr. Maja kan betala högst 300 kr.",
+              "explainEn": "Price: ad 2 costs 1,950 kr. Maja can pay at most 300 kr."
+            },
+            {
+              "id": "s5b",
+              "type": "mcq",
+              "tags": ["läs.matcha", "läs.villkor"],
+              "q": "Vilken annons passar Maja?",
+              "qEn": "Which ad fits Maja?",
+              "options": ["Annons 1", "Annons 2"],
+              "answer": 0,
+              "explain": "Annons 1: fina foton med telefonen (= bättre bilder med mobilen), fri entré (= gratis).",
+              "explainEn": "Ad 1: nice photos with the phone (= better pictures with the mobile), free entry."
+            }
+          ]
+        },
+        {
+          "heading": "Tran",
+          "headingEn": "Tran",
+          "passageTitle": "Tran och två annonser",
+          "passage": "PERSONEN\nTran har bott i Sverige i ett år och kan bara lite svenska. Hon talar bra engelska. Hon vill lära sig sticka.\n\nANNONS 1\nLär dig sticka!\nNybörjarkurs, fyra träffar i Folkets hus.\nUndervisningen är på svenska, så du behöver kunna svenska ganska bra.\n\nANNONS 2\nGör din egen mössa!\nNybörjarkurs i handarbete: vi stickar mössor och vantar.\nNy i Sverige? Ledaren förklarar på engelska.\nLördagar kl. 10–12, Stadsbiblioteket.",
+          "items": [
+            {
+              "id": "s6a",
+              "type": "mcq",
+              "tags": ["läs.matcha", "läs.villkor"],
+              "q": "Annons 1 har Trans nyckelord (lära sig sticka). Vilket villkor bryter den?",
+              "qEn": "Ad 1 has Tran's key words (learn to knit). Which condition does it break?",
+              "options": ["Språk", "Pris", "Ålder", "Antal platser"],
+              "answer": 0,
+              "explain": "Språk: annons 1 är på svenska och man behöver kunna svenska ganska bra. Tran kan bara lite svenska.",
+              "explainEn": "Language: ad 1 is in Swedish and you need fairly good Swedish. Tran knows only a little."
+            },
+            {
+              "id": "s6b",
+              "type": "mcq",
+              "tags": ["läs.matcha", "läs.villkor"],
+              "q": "Vilken annons passar Tran?",
+              "qEn": "Which ad fits Tran?",
+              "options": ["Annons 1", "Annons 2"],
+              "answer": 1,
+              "explain": "Annons 2: nybörjare stickar mössor och vantar, och ledaren förklarar på engelska.",
+              "explainEn": "Ad 2: beginners knit hats and mittens, and the leader explains in English."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "del2",
+      "title": "Del 2 som på provet: kurser på fritiden",
+      "titleEn": "Part 2 as in the test: leisure courses",
+      "instructions": "Alla personerna (1–6) vill gå en kurs eller få hjälp på fritiden. Vilken annons (A–H) passar bäst för de olika personerna? Du kan inte välja samma annons flera gånger. Kolla varje villkor innan du väljer.",
+      "instructionsEn": "All the people (1–6) want to take a course or get help in their free time. Which ad (A–H) fits each person best? You cannot choose the same ad twice. Check every condition before you choose.",
+      "parts": [
+        {
+          "heading": "Annons A",
+          "headingEn": "Ad A",
+          "passageTitle": "Annons A:",
+          "passage": "Spela i band – för vuxna nybörjare!\n\nRock och pop tillsammans med andra som också är nya.\nVi lånar ut instrument: gitarr, bas, trummor och keyboard.\nFredagar kl. 19–21 i Musikhuset.\n\nAnmälan: www.musikhuset.se",
+          "image": {
+            "src": "kurser.svg",
+            "alt": "En anslagstavla med åtta lappar, A till H",
+            "size": "small"
+          }
+        },
+        {
+          "heading": "Annons B",
+          "headingEn": "Ad B",
+          "passageTitle": "Annons B:",
+          "passage": "Färg och form – dagtid\n\nProva olja och akryl i en liten grupp.\nOnsdagar kl. 10–12.30, september–december.\nPenslar och färg finns på plats.\n\nAteljén, Kvarngatan 7\nRing Eva: 070-245 18 90"
+        },
+        {
+          "heading": "Annons C",
+          "headingEn": "Ad C",
+          "passageTitle": "Annons C:",
+          "passage": "Italienska steg 1\n\nLär dig grunderna i lugn takt: grammatik, uttal och samtal.\n30 måndagskvällar kl. 18–20, september–maj.\nKursen fortsätter med steg 2 nästa år.\n\nStudieförbundet Bildning, Storgatan 4"
+        },
+        {
+          "heading": "Annons D",
+          "headingEn": "Ad D",
+          "passageTitle": "Annons D:",
+          "passage": "Surfplattan för nybörjare\n\nLär dig skicka mejl, ta bilder och ringa videosamtal.\nFör dig som är 65 år eller äldre.\nFyra onsdagar kl. 14–16 på Stadsbiblioteket, plan 3.\nKaffe ingår.\n\nAnmälan i lånedisken"
+        },
+        {
+          "heading": "Annons E",
+          "headingEn": "Ad E",
+          "passageTitle": "Annons E:",
+          "passage": "Gitarrskola\n\nLär dig dina första ackord och spela låtar du gillar!\nFör barn 8–12 år.\nLördagar kl. 10–11 i Kulturskolan.\nTa med egen gitarr.\n\nwww.kulturskolan.se"
+        },
+        {
+          "heading": "Annons F",
+          "headingEn": "Ad F",
+          "passageTitle": "Annons F:",
+          "passage": "Akvarellmålning för nybörjare\n\nVi målar blommor, hav och landskap.\nÅtta tisdagskvällar kl. 18.30–21, start 3 september.\nPris: 1 400 kr inklusive material.\n\nStudieförbundet Bildning, Storgatan 4"
+        },
+        {
+          "heading": "Annons G",
+          "headingEn": "Ad G",
+          "passageTitle": "Annons G:",
+          "passage": "Digitalhjälpen – vi kommer till dig!\n\nKrånglar mobilen, datorn eller paddan?\nEn volontär besöker dig i ditt hem och hjälper dig steg för steg.\nGratis för pensionärer.\n\nRing 040-12 34 56, vardagar kl. 9–12"
+        },
+        {
+          "heading": "Annons H",
+          "headingEn": "Ad H",
+          "passageTitle": "Annons H:",
+          "passage": "Italienska inför resan\n\nIntensivkurs på en helg: lördag och söndag kl. 9–16.\nDe viktigaste fraserna för semestern.\nNya kurser varje månad.\nPris: 950 kr.\n\nSpråkcenter, Järnvägsgatan 2"
+        },
+        {
+          "heading": "Personer 1–6",
+          "headingEn": "People 1–6",
+          "options": ["A.", "B.", "C.", "D.", "E.", "F.", "G.", "H."],
+          "items": [
+            {
+              "id": "m1",
+              "type": "select",
+              "tags": ["läs.matcha", "läs.villkor"],
+              "q": "1. Karls dotter har gift sig med en italienare och bor nu i Milano. Karl vill lära sig språket ordentligt så att han kan prata med sin nya familj. Han är ledig på vardagskvällarna, men på helgerna jobbar han i en väns affär.",
+              "qEn": "Karl wants to learn Italian properly. He is free on weekday evenings but works at weekends.",
+              "answer": 2,
+              "explain": "Annons C: en lång kurs (30 kvällar, september–maj, sedan steg 2) på måndagskvällar. Fällan är H (\"Italienska\"): den är på en helg, och då jobbar Karl. Och en helg räcker inte för att lära sig ordentligt.",
+              "explainEn": "Ad C: a long course on Monday evenings. Trap: H ('Italian') is one weekend, when Karl works, and too short to learn properly."
+            },
+            {
+              "id": "m2",
+              "type": "select",
+              "tags": ["läs.matcha", "läs.villkor"],
+              "q": "2. Nadia arbetar som kock på en restaurang från fyra på eftermiddagen till midnatt. Hon har alltid velat måla tavlor, och i höst vill hon äntligen börja.",
+              "qEn": "Nadia works as a chef from 4 pm to midnight. She wants to start painting this autumn.",
+              "answer": 1,
+              "explain": "Annons B: olja och akryl (= måla tavlor) på onsdagar kl. 10–12.30, september–december. Fällan är F (\"målar\"): den är på tisdagskvällar, och då jobbar Nadia.",
+              "explainEn": "Ad B: oil and acrylic painting on Wednesday mornings in autumn. Trap: F ('paint') is on Tuesday evenings, when Nadia works."
+            },
+            {
+              "id": "m3",
+              "type": "select",
+              "tags": ["läs.matcha", "läs.villkor"],
+              "q": "3. Mia letar efter en aktivitet för sin son Leo, som fyller tio år nästa vecka. Leo har fått en gitarr i present och drömmer om att spela i ett band.",
+              "qEn": "Mia is looking for an activity for her son Leo (almost 10). He got a guitar and dreams of playing in a band.",
+              "answer": 4,
+              "explain": "Annons E: gitarr för barn 8–12 år, och man tar med egen gitarr (Leo har en). Fällan är A (\"band\"): den är för vuxna och på fredagskvällar kl. 19–21.",
+              "explainEn": "Ad E: guitar for children 8–12, bring your own guitar (Leo has one). Trap: A ('band') is for adults."
+            },
+            {
+              "id": "m4",
+              "type": "select",
+              "tags": ["läs.matcha", "läs.villkor"],
+              "q": "4. Göran är 81 år och har svårt att gå, så han lämnar nästan aldrig lägenheten. Han har fått en surfplatta av sina barn och vill kunna se barnbarnen när han pratar med dem.",
+              "qEn": "Göran, 81, can hardly walk and almost never leaves his flat. He got a tablet and wants to see his grandchildren when they talk.",
+              "answer": 6,
+              "explain": "Annons G: en volontär kommer hem till dig och hjälper med paddan (= surfplattan), gratis för pensionärer. Fällan är D (\"surfplattan\", \"videosamtal\"): kursen är på Stadsbiblioteket, och Göran kan inte ta sig dit.",
+              "explainEn": "Ad G: a volunteer comes to your home and helps with the tablet ('paddan'). Trap: D ('tablet', 'video calls') is at the library, and Göran cannot get there."
+            },
+            {
+              "id": "m5",
+              "type": "select",
+              "tags": ["läs.matcha", "läs.villkor"],
+              "q": "5. Ali är 35 år och har alltid drömt om att spela gitarr. Han har ingen egen gitarr och vill inte köpa en innan han vet om han tycker om att spela.",
+              "qEn": "Ali, 35, dreams of playing guitar. He has no guitar and doesn't want to buy one yet.",
+              "answer": 0,
+              "explain": "Annons A: för vuxna nybörjare, och de lånar ut instrument (gitarr). Fällan är E (\"Gitarrskola\"): den är för barn 8–12 år, och man måste ta med egen gitarr.",
+              "explainEn": "Ad A: for adult beginners, instruments lent. Trap: E ('Guitar school') is for children 8–12, and you must bring your own guitar."
+            },
+            {
+              "id": "m6",
+              "type": "select",
+              "tags": ["läs.matcha", "läs.villkor"],
+              "q": "6. Fatima ska åka till Rom med sin man om tre veckor. Hon vill kunna klara sig på restauranger och i affärer. Hon jobbar måndag till fredag.",
+              "qEn": "Fatima goes to Rome in three weeks. She wants to manage in restaurants and shops. She works Monday to Friday.",
+              "answer": 7,
+              "explain": "Annons H: en helg (Fatima är ledig), de viktigaste fraserna för semestern, nya kurser varje månad. Fällan är C (\"Italienska\"): den pågår från september till maj, på måndagskvällar. Den är alldeles för lång, och resan är om tre veckor.",
+              "explainEn": "Ad H: one weekend, holiday phrases, new courses every month. Trap: C ('Italian') runs from September to May; far too long, and the trip is in three weeks."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
