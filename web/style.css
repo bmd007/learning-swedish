@@ -313,3 +313,11 @@ mark.hl { background: #ffe066; color: #1f2328; border-radius: 2px; padding: 0 1p
 .num-in { width: 5em; text-align: center; }
 .num-in.bad-in { border-color: var(--bad); background: var(--bad-soft); }
 .locked #blocks { pointer-events: none; opacity: .8; }
+
+.paper-steps { line-height: 1.7; padding-left: 1.2em; }
+.paper-steps > li { margin: 0 0 1em; }
+.paper-run { margin-top: .6em; padding: 1em; border: 1px solid var(--line, #ccc); border-radius: 10px; }
+.paper-clock { font-size: 2em; font-variant-numeric: tabular-nums; font-weight: 700; }
+.paper-label { font-size: 1.1em; margin: .2em 0 .6em; min-height: 1.4em; }
+.paper-bar { height: 8px; background: var(--line, #ddd); border-radius: 4px; overflow: hidden; }
+.paper-bar > div { height: 100%; width: 0; background: var(--accent, #2b6cb0); }

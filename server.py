@@ -136,6 +136,14 @@ def saved_expanded():
     return out
 
 
+PAPER = ROOT / "materials" / "paper"
+
+
+def paper_files(lesson_id):
+    d = PAPER / lesson_id
+    return sorted(f.name for f in d.iterdir() if f.suffix in (".pdf", ".mp3")) if d.is_dir() else []
+
+
 def lesson_summaries():
     results = final_results()
     out = []
@@ -165,6 +173,7 @@ def lesson_summaries():
             "mode": data.get("mode"),
             "generated": bool(data.get("generated")),
             "reviewed": bool((data.get("generated") or {}).get("reviewed")),
+            "paper": paper_files(data["id"]),
         })
     return out
 
@@ -255,6 +264,11 @@ class Handler(SimpleHTTPRequestHandler):
             if not f.exists():
                 return self.send_json({"error": "not found"}, 404)
             return self.send_text(f.read_text(encoding="utf-8"), "application/json; charset=utf-8")
+        m = re.fullmatch(r"/api/paper/([A-Za-z0-9_.-]+)", p)
+        if m:
+            tl = PAPER / m.group(1) / "timeline.json"
+            return self.send_json({"files": paper_files(m.group(1)),
+                                   "timeline": json.loads(tl.read_text(encoding="utf-8")) if tl.exists() else None})
         m = re.fullmatch(r"/api/generate/([a-f0-9]+)", p)
         if m:
             job = JOBS.get(m.group(1))
@@ -279,7 +293,8 @@ class Handler(SimpleHTTPRequestHandler):
             return self.send_text(files[-1].read_text(encoding="utf-8"))
         if p.startswith(("/web/", "/audio/", "/uploads/", "/images/", "/reading/", "/recordings/")):
             return super().do_GET()
-        if p.startswith("/materials/") and p.endswith((".m4a", ".mp3", ".wav", ".png", ".jpg", ".webp", ".mp4", ".webm")) and ".." not in p:
+        if p.startswith("/materials/") and (p.endswith((".m4a", ".mp3", ".wav", ".png", ".jpg", ".webp", ".mp4", ".webm"))
+                                            or (p.startswith("/materials/paper/") and p.endswith(".pdf"))) and ".." not in p:
             return super().do_GET()
         self.send_json({"error": "not found"}, 404)
 

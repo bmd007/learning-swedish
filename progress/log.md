@@ -481,3 +481,12 @@
 - Misses: Del 2 salient-word trap ×2 (café, matematik), headline q20 (opposite of text).
 - Learner: "a little easier than 070; paid more attention; missed some from impatience". → Next reading mock: Del 2 harder (more key-word ads), use full time.
 - **Next step:** short Del 2 matching drill (condition checklist), 059, 065, 036.
+
+## 2026-11-30 – Paper exams: tool + app pages; 073 reading mock; 069 Del 2 drill
+
+- tools/paper_exam.py: PDFs (Chrome headless) + listening track (ffmpeg, edge-tts examiner, Alva fallback when edge drops lines).
+- App: "📄 Papper" button on cards with paper files; #/papper/<id> (clock-driven track, no pause); #/svar/<id> answer entry (mode "paper").
+- 073 läsprov Swedex 3 (housing ads Del 2 with 4 key-word traps, allemansrätten Del 4 with 2 zeros): keys checked by Claude, all correct.
+- 069 las-del2-villkor (practice, Del 2 condition checks): keys checked, correct.
+- Paper sets ready: 073 (reading, untaken), 059 (listening, untaken, 29.7 min track). 068 also printable.
+- **Next step:** learner reviews 073 + 059 on paper → then 2 more of each.

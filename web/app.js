@@ -54,6 +54,8 @@ function route() {
   window.speechSynthesis?.cancel();
   const [, view, id] = location.hash.split("/");
   if (view === "lesson" && id) return openLesson(id);
+  if (view === "papper" && id) return openPaper(id);
+  if (view === "svar" && id) return openLesson(id, { entry: true });
   if (view === "feedback" && id) return openFeedback(id);
   if (view === "swedex") return openGuide();
   if (view === "kort") return openCards();
@@ -103,6 +105,7 @@ async function home() {
         ${sc != null ? `<div class="score-pill ${scCls}">${l.lastScore.correct}/${l.lastScore.total}</div>` : ""}
         <div class="lcard-btns">
           ${l.hasFeedback ? `<a class="btn secondary sm" href="#/feedback/${l.id}">Feedback</a>` : ""}
+          ${l.paper?.length ? `<a class="btn secondary sm" href="#/papper/${l.id}" title="Skriv ut och gör provet på papper">📄 Papper</a>` : ""}
           <a class="btn sm" href="#/lesson/${l.id}">${l.inProgress ? "Fortsätt" : l.attempts ? "Gör igen" : isExam(l) ? "Starta provet" : "Starta"}</a>
         </div>
       </div>
@@ -346,13 +349,13 @@ async function openGuide() {
   window.scrollTo(0, 0);
 }
 
-async function openLesson(id) {
+async function openLesson(id, { entry = false } = {}) {
   const lesson = await fetch(`/api/lessons/${id}`).then(r => r.json());
   const exam = lesson.mode !== "practice";
   if (!exam) await loadSaved();
-  const draftKey = `draft:${id}`;
+  const draftKey = entry ? `paperdraft:${id}` : `draft:${id}`;
   const local = store.get(draftKey, null);
-  const remote = await fetch(`/api/draft/${id}`).then(r => r.ok ? r.json() : null).catch(() => null);
+  const remote = entry ? null : await fetch(`/api/draft/${id}`).then(r => r.ok ? r.json() : null).catch(() => null);
   const remoteState = remote?.state;
   const useRemote = remoteState && (!local || (remoteState.updatedAt ?? 0) > (local.updatedAt ?? 0));
   const state = (useRemote ? remoteState : local) ?? {
@@ -370,12 +373,12 @@ async function openLesson(id) {
   };
   const steps = lesson.sections;
   let stepEnter = Date.now();
-  const timeLimit = exam && lesson.timeLimit ? lesson.timeLimit * 60 : null;
+  const timeLimit = exam && lesson.timeLimit && !entry ? lesson.timeLimit * 60 : null;
 
   const pendingRecordings = new Set();
   let submitted = false;
 
-  const paced = exam && !!lesson.paced;
+  const paced = exam && !!lesson.paced && !entry;
   const hardStop = exam && !!lesson.hardStop && !!timeLimit;
   const myHash = location.hash;
   const pause = sec => new Promise(r => setTimeout(r, sec * 1000 * (window.__paceScale ?? 1)));
@@ -394,7 +397,7 @@ async function openLesson(id) {
   const reps = a => a.includesRepeat ? 1 : (a.maxPlays ?? 2);
   const clipDone = c => (state.plays[c.audio.id] ?? 0) >= reps(c.audio);
   const secDone = sec => clipsOf(sec).every(clipDone);
-  const autoSec = sec => !!sec && (paced || sec.repeat === "afterAll") && clipsOf(sec).length > 0;
+  const autoSec = sec => !entry && !!sec && (paced || sec.repeat === "afterAll") && clipsOf(sec).length > 0;
   const allDone = () => !paced || steps.every(secDone);
 
   function setPace(html) {
@@ -502,7 +505,7 @@ async function openLesson(id) {
   }
 
   function pushDraft() {
-    if (!state.startedAt || submitted) return;
+    if (!state.startedAt || submitted || entry) return;
     leaveStep();
     store.set(draftKey, state);
     fetch("/api/draft", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...buildPayload(false), state }) })
@@ -525,7 +528,8 @@ async function openLesson(id) {
       lessonId: lesson.id,
       attemptId: state.attemptId,
       final,
-      mode: exam ? "exam" : "practice",
+      mode: entry ? "paper" : exam ? "exam" : "practice",
+      ...(entry ? { paperTest: store.get(`paper:${lesson.id}`, null) } : {}),
       startedAt: new Date(state.startedAt).toISOString(),
       finishedAt: final ? new Date().toISOString() : null,
       durationMin: Math.round(elapsed / 60),
@@ -619,7 +623,8 @@ async function openLesson(id) {
       <div class="intro ${exam ? "exam-intro" : ""}">
         <div class="muted small">${exam ? "PROV" : "LEKTION"}</div>
         <h1>${esc(lesson.title)}</h1>${exam ? "" : en(lesson.titleEn)}
-        <p>${esc(lesson.intro)}</p>${exam ? "" : en(lesson.introEn)}
+        ${entry ? `<p><b>📄 Pappersprov – skriv in svaren.</b> Skriv in svaren från ditt häfte, precis som du skrev dem. Ingen klocka, inget ljud. Appen rättar när du lämnar in.</p>${en("Paper test: type in the answers from your booklet exactly as written. No timer, no audio.")}`
+          : `<p>${esc(lesson.intro)}</p>${exam ? "" : en(lesson.introEn)}`}
         ${lesson.generated && !lesson.generated.reviewed ? `<p class="badge gen-badge">Gjord av den lokala modellen ${esc(lesson.generated.model)} · inte granskad av Claude – det kan finnas fel.</p>` : ""}
         <div class="facts">
           <div><b>${items.length}</b><span>uppgifter</span></div>
@@ -628,7 +633,7 @@ async function openLesson(id) {
           ${lesson.scoring ? `<div><b>${lesson.scoring.G ?? lesson.scoring.B1}/${lesson.scoring.max}</b><span>${lesson.scoring.G != null ? "för G (godkänt)" : "för B1"}</span></div>` : ""}
         </div>
         <ol class="toc">${steps.map(s => `<li>${esc(s.title)}${exam ? "" : ` <span class="en">— ${esc(s.titleEn ?? "")}</span>`}</li>`).join("")}</ol>
-        ${exam ? `<div class="rules">
+        ${exam && !entry ? `<div class="rules">
           <b>Provregler</b>
           <ul>
             <li>Inga ledtrådar och inga rätta svar förrän du lämnar in.</li>
@@ -642,7 +647,7 @@ async function openLesson(id) {
       </div>
       <div class="nav">
         <span></span>
-        <button class="btn big" id="start">${state.startedAt ? "Fortsätt" : exam ? "Starta provet" : "Börja"} →</button>
+        <button class="btn big" id="start">${state.startedAt ? "Fortsätt" : entry ? "Skriv in svaren" : exam ? "Starta provet" : "Börja"} →</button>
       </div>`;
     document.getElementById("start").onclick = () => {
       state.startedAt ??= Date.now();
@@ -843,6 +848,7 @@ async function openLesson(id) {
   }
 
   function renderPlayer(audio, auto = autoSec(curSec)) {
+    if (entry) return h(`<span class="muted small">🔇 Pappersprov: ljudet spelades på sidan Papper.</span>`);
     if (auto) {
       const el = h(`<div class="player auto" data-audio="${esc(audio.id)}"><div class="plays"></div>${audio.context ? `<span>${esc(audio.context)}</span>` : ""}</div>`);
       const used = state.plays[audio.id] ?? 0;
@@ -1338,6 +1344,88 @@ async function toJpeg(file, maxSide = 2400) {
   } catch {
     return null;
   }
+}
+
+async function openPaper(id) {
+  const [lesson, paper] = await Promise.all([
+    fetch(`/api/lessons/${id}`).then(r => r.json()),
+    fetch(`/api/paper/${id}`).then(r => r.json()),
+  ]);
+  const key = `paper:${id}`;
+  const myHash = location.hash;
+  const tl = paper.timeline;
+  const listening = !!tl && paper.files.includes("horprov.mp3");
+  const total = listening ? tl.duration : (lesson.timeLimit ?? 60) * 60;
+  const pdfs = paper.files.filter(f => f.endsWith(".pdf"));
+  const names = { "textbok.pdf": "Textbok (texterna)", "svarshafte.pdf": "Svarshäfte (frågorna)", "fragehafte.pdf": "Frågehäfte" };
+  app.innerHTML = `
+    <a class="back" href="#/">← Startsidan</a>
+    <div class="intro exam-intro paper">
+      <div class="muted small">PAPPERSPROV</div>
+      <h1>${esc(lesson.title)}</h1>
+      <ol class="paper-steps">
+        <li><b>Skriv ut</b> ${pdfs.map(f => `<a class="btn secondary sm" target="_blank" href="/materials/paper/${id}/${f}">📄 ${esc(names[f] ?? f)}</a>`).join(" ")}</li>
+        <li><b>${listening ? "Starta hörprovet" : "Starta klockan"}</b> ${listening
+          ? "– inspelningen styr allt: instruktioner, lästid, varje inspelning två gånger. Ingen paus. Använd hörlurar."
+          : `– ${lesson.timeLimit ?? 60} minuter.`}
+          <div id="paper-box"></div></li>
+        <li><b>Skriv in svaren</b> när provet är slut: <a class="btn sm" href="#/svar/${id}">✍️ Skriv in svaren</a></li>
+      </ol>
+      ${en(listening ? "Print the booklet. Press start once: the recording runs by the clock, like the real exam (no pause). Afterwards, type your answers into the app."
+        : "Print both booklets. Start the clock. Afterwards, type your answers into the app.")}
+    </div>`;
+  const box = document.getElementById("paper-box");
+  const audio = listening ? new Audio(`/materials/paper/${id}/horprov.mp3`) : null;
+  if (audio) audio.preload = "auto";
+  let loop = null;
+  const elapsed = () => (Date.now() - store.get(key, {}).startedAt) / 1000;
+  const label = e => (tl?.marks ?? []).filter(m => m.t <= e).at(-1)?.label ?? "";
+  function stop() { clearInterval(loop); audio?.pause(); }
+  function view() {
+    const st = store.get(key, null);
+    if (!st?.startedAt) {
+      box.innerHTML = `<button class="btn big" id="paper-start">▶ ${listening ? "Starta hörprovet" : "Starta klockan"}</button>
+        <span class="muted small">${listening ? `Ca ${Math.round(total / 60)} minuter.` : ""} När du trycker startar provet. Det går inte att pausa.</span>`;
+      document.getElementById("paper-start").onclick = () => { store.set(key, { startedAt: Date.now() }); run(); };
+      return;
+    }
+    const e = elapsed();
+    if (e >= total) {
+      box.innerHTML = `<p>✓ ${listening ? "Hörprovet" : "Tiden"} är slut. <a class="btn sm" href="#/svar/${id}">✍️ Skriv in svaren</a></p>
+        <button class="btn secondary sm" id="paper-reset">Börja om från början</button>`;
+      document.getElementById("paper-reset").onclick = () => { if (confirm("Börja om provet från början?")) { store.del(key); view(); } };
+      return;
+    }
+    run();
+  }
+  function run() {
+    box.innerHTML = `<div class="paper-run"><div class="paper-clock" id="paper-clock"></div><div class="paper-label" id="paper-label"></div>
+      <div class="paper-bar"><div id="paper-fill"></div></div><div id="paper-msg" class="muted small"></div></div>`;
+    const clock = document.getElementById("paper-clock"), lab = document.getElementById("paper-label"),
+      fill = document.getElementById("paper-fill"), msg = document.getElementById("paper-msg");
+    const resumeBtn = () => {
+      msg.innerHTML = `<button class="btn" id="paper-resume">▶ Fortsätt lyssna</button> Provet har fortsatt utan dig – ljudet hoppar till rätt ställe.`;
+      document.getElementById("paper-resume").onclick = () => { msg.textContent = ""; audio.currentTime = Math.min(elapsed(), total); audio.play().catch(() => {}); };
+    };
+    const tickFn = () => {
+      if (location.hash !== myHash) return stop();
+      const e = elapsed();
+      if (e >= total) { stop(); timerEl.textContent = ""; return view(); }
+      clock.textContent = listening ? `${fmt(e)} / ${fmt(total)}` : `⏱ ${fmt(total - e)} kvar`;
+      timerEl.textContent = clock.textContent;
+      fill.style.width = `${(100 * e / total).toFixed(1)}%`;
+      if (!listening) return;
+      lab.textContent = label(e);
+      if (audio.paused && !document.getElementById("paper-resume")) {
+        audio.currentTime = e;
+        audio.play().catch(resumeBtn);
+      } else if (!audio.paused && Math.abs(audio.currentTime - e) > 1.5) audio.currentTime = e;
+    };
+    if (audio) { audio.currentTime = Math.min(elapsed(), total); audio.play().catch(resumeBtn); }
+    tickFn();
+    loop = setInterval(tickFn, 400);
+  }
+  view();
 }
 
 function playAudio(lessonId, audio) {

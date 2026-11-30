@@ -242,3 +242,9 @@ Newest first. Write down anything that changes the plan, a preference, or a fact
 - 070 is now used up as a calibration test (no unseen official reading test left).
 - → Reading practice before 4 Dec: Del 2 (all conditions must fit; one trap word per person) and Del 4 with ~2 zeros in 8 (065).
   New reading mocks must match 070 in text length, paraphrase strength and trap types, not be easier.
+
+## 2026-11-30 – Mock exams on paper
+- Learner wants reading and listening mocks on real paper, like the exam. Listening: press start once, the clock decides
+  everything (one fixed track, no pause). Answers typed into the app afterwards (#/svar/<id>) so auto-grading and the
+  learner model keep working. Tool: tools/paper_exam.py. Start with 1 reading (073) + 1 listening (059), review, then more
+  (goal 3 + 3).

@@ -65,6 +65,11 @@ Repo: https://github.com/bmd007/learning-swedish (branch `main`).
   `--chatterbox` already Whisper-checks every chunk (retries bad takes). `tools/check_tts.py` with NO args re-checks
   every lesson (slow, ~1 h) → always pass the new lesson files. Speakers can be `{voice, pitch, rate}`;
   lines can have `pause`. Real audio: `audio.source: "materials/...m4a"` + `transcript` (see AUTHORING → Audio).
+- `tools/paper_exam.py <lesson.json>` – paper version of an exam lesson → `materials/paper/<id>/` (private): reading =
+  `textbok.pdf` + `svarshafte.pdf`; listening = `fragehafte.pdf` + `horprov.mp3` (one fixed track: examiner voice edge-tts,
+  reading pauses, each clip twice / afterAll, cache in materials/paper/.cache) + `timeline.json`. App: card button "📄 Papper"
+  → `#/papper/<id>` (print links; listening track plays by the clock, no pause, re-syncs after reload; reading = 60-min clock)
+  → `#/svar/<id>` = answer entry (exam view, no timer/audio, result `mode: "paper"`). Learner's preferred way for mocks (2026-11-30).
 - `tools/fetch_klartext.py` – downloads SR Klartext radio clips (real native speech) to `materials/sr/klartext/`.
 - `tools/transcribe.py [--save] <audio>` – local Whisper (openai-whisper "turbo", needs ffmpeg) for real-audio
   transcripts and learner recordings.
