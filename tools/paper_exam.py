@@ -80,8 +80,10 @@ img.deco { max-width: 45mm; max-height: 30mm; float: right; margin: 0 0 2mm 4mm;
 """
 
 
-def doc(title, body):
-    return f"<!doctype html><html lang=sv><meta charset=utf-8><title>{esc(title)}</title><style>{CSS}</style><body>{body}</body></html>"
+def doc(title, body, label=""):
+    foot = (f"@page {{ @bottom-left {{ content: {json.dumps(label, ensure_ascii=False)}; font: 8pt Georgia, serif; color: #555; }} "
+            f"@bottom-right {{ content: \"Sida \" counter(page) \" av \" counter(pages); font: 8pt Georgia, serif; color: #555; }} }}")
+    return f"<!doctype html><html lang=sv><meta charset=utf-8><title>{esc(title)}</title><style>{CSS}{foot}</style><body>{body}</body></html>"
 
 
 def cover(lesson, booklet, extra=""):
@@ -168,19 +170,19 @@ def text_booklet(lesson):
             title = p.get("passageTitle") or p.get("heading") or ""
             out.append(f"{f'<img class=deco src={img!r}>' if img else ''}<h3>{esc(title)}</h3><div class=passage>{esc(p['passage'])}</div>")
         out.append("</div>")
-    return doc(lesson["title"] + " – textbok", "".join(out))
+    return doc(lesson["title"] + " – textbok", "".join(out), f"{lesson['id'][:3]} · {lesson['title']} · Textbok")
 
 
 def answer_booklet(lesson, name):
     body = cover(lesson, name) + questions_html(lesson, with_heads=False)
     body += "<div class=foot>Skriv sedan in svaren i appen (Pappersprov → Skriv in svaren).</div>"
-    return doc(f"{lesson['title']} – {name.lower()}", body)
+    return doc(f"{lesson['title']} – {name.lower()}", body, f"{lesson['id'][:3]} · {lesson['title']} · {name}")
 
 
 def listening_booklet(lesson):
     body = cover(lesson, "Frågehäfte", "<br><br>Du hör allt från inspelningen. Ingen paus.") + questions_html(lesson)
     body += "<div class=foot>Skriv sedan in svaren i appen (Pappersprov → Skriv in svaren).</div>"
-    return doc(lesson["title"] + " – frågehäfte", body)
+    return doc(lesson["title"] + " – frågehäfte", body, f"{lesson['id'][:3]} · {lesson['title']} · Frågehäfte")
 
 
 def to_pdf(html_text, out_pdf, tmp):
