@@ -466,3 +466,11 @@
 - 046 Del 3 speak: all 5 bullets incl. other side + question back (new). Weak: bisats word order (*att det är inte*, *undrar vad är*), *väg*=sätt, *olika böckerna*.
 - 050: object pronouns first try 8/11, final 11/11.
 - **Next step:** 059 listening mock, 065 reading Del 4, 036 oral mock.
+
+## 2026-11-30 – Lesson 068 läsprov Swedex 2 (full reading mock, 070 shape and difficulty)
+
+- 30 items, 60 min. Del 1 = letter + 2 brochures (like 070), Del 2 = 8 job ads, Del 3 = 2 insändare, Del 4 = "Sitt mindre" (32 sentences, 2 zeros).
+- Targets 070 misses: Del 4 zeros with same-topic neighbours (q27 price, q29 office/home), *redan på 1950-talet* = tidigt with "Den tidens" trap (q24);
+  Del 2 salient-word traps (q11 café, q12 age, q14 matematik); Del 1 three vs five days (q5); Del 3 reversal (q18).
+- All 30 keys re-checked by Claude against the texts: correct.
+- **Next step:** 059, 068, 065, 036.
