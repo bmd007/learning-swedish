@@ -1,0 +1,661 @@
+{
+ "id": "074-lasprov-swedex-4",
+ "title": "Läsprov: Swedex A2B1 – provtest 4",
+ "titleEn": "Reading test: Swedex A2B1 – mock test 4",
+ "mode": "exam",
+ "timeLimit": 60,
+ "hardStop": true,
+ "minutes": 60,
+ "scoring": {
+  "max": 30,
+  "A2": 17,
+  "B1": 22
+ },
+ "intro": "Ett helt läsprov som på riktiga Swedex A2B1, lika svårt som det officiella modellprovet. 60 minuter, 30 poäng, fyra delar, inga hjälpmedel. A2 = 17 poäng, B1 = 22 poäng. Tips: i del 2 måste alla villkor stämma, inte bara ett ord. I del 4 kan svaret vara 0. Använd tiden som blir över till att kontrollera del 2 och del 4.",
+ "introEn": "A full reading test like the real Swedex A2B1, as hard as the official model test. 60 minutes, 30 points, four parts, no aids. A2 = 17, B1 = 22. Tips: in part 2 every condition must fit, not just one word. In part 4 the answer can be 0. Use spare time to recheck parts 2 and 4.",
+ "sections": [
+  {
+   "id": "del1",
+   "title": "Läsförståelse Del 1",
+   "titleEn": "Reading Part 1",
+   "instructions": "Läs texterna och svara Ja eller Nej på fråga 1-10. Vilket alternativ är rätt? Kryssa för rätt alternativ!",
+   "instructionsEn": "Read the texts and answer Yes or No to questions 1–10.",
+   "parts": [
+    {
+     "heading": "Text 1",
+     "headingEn": "Text 1",
+     "passageTitle": "Mejl från Maja",
+     "passage": "Från: Maja Lindqvist\nTill: Dariush Ahmadi\nÄmne: Loppis i maj?\n\nHej Dariush!\nTack för senast! Det var så roligt att ses på din födelsedag, och tårtan var fantastisk. Nu har jag en fråga till dig. Du vet att mamma och pappa har sålt huset i Mölndal och ska flytta till en lägenhet inne i stan. Huset är fullt av saker som de har samlat på sig i fyrtio år, och i lägenheten finns det inte plats för ens hälften. Pappa vill helst spara allt, men mamma säger att det får räcka nu.\nVi har bestämt att ha loppis på gården hos mig lördagen den 17 maj. Min bostadsrättsförening har loppis varje vår, och alla som bor i huset får ha ett eget bord. Det jag inte lyckas sälja ska jag lämna till återbruket, så ingenting hamnar på soptippen.\nSkulle du kunna hjälpa mig? Jag behöver någon som kan sälja tillsammans med mig, för jag orkar inte stå vid bordet hela dagen. Mamma kommer på eftermiddagen, men hon har inget tålamod när folk vill pruta. Du som är så bra på att prata med människor skulle passa perfekt! Om du vill får du gärna ta med dina egna saker också.\nSom tack bjuder jag på middag på kvällen.\nHälsningar\nMaja",
+     "image": {
+      "src": "mejl.svg",
+      "alt": "En dator med ett mejl på skärmen",
+      "size": "small"
+     },
+     "items": [
+      {
+       "id": "l1",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.slutsats"
+       ],
+       "q": "Majas föräldrar ska flytta till en mindre bostad.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 0,
+       "explain": "Ja. De har sålt huset och ska flytta till en lägenhet där det \"inte finns plats för ens hälften\" av sakerna. Alltså är lägenheten mindre.",
+       "explainEn": "Yes. They sold the house and are moving to a flat where not even half of their things fit."
+      },
+      {
+       "id": "l2",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.detalj"
+       ],
+       "q": "Majas pappa vill gärna bli av med sina gamla saker.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 1,
+       "explain": "Nej. \"Pappa vill helst spara allt.\" Det är mamma som tycker att det får räcka.",
+       "explainEn": "No. Her father would rather keep everything; it is her mother who wants to get rid of things."
+      },
+      {
+       "id": "l3",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.synonym"
+       ],
+       "q": "Maja tänker slänga det som blir kvar efter loppisen.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 1,
+       "explain": "Nej. Det hon inte säljer ska hon \"lämna till återbruket, så ingenting hamnar på soptippen\".",
+       "explainEn": "No. What she doesn't sell goes to the reuse centre, nothing goes to the dump."
+      },
+      {
+       "id": "l4",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.synonym"
+       ],
+       "q": "Dariush får sälja sina egna saker på loppisen.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 0,
+       "explain": "Ja. \"Om du vill får du gärna ta med dina egna saker också.\"",
+       "explainEn": "Yes. He is welcome to bring his own things too."
+      }
+     ]
+    },
+    {
+     "heading": "Text 2",
+     "headingEn": "Text 2",
+     "passageTitle": "Brf Lönnen informerar: Vårloppis på gården",
+     "passage": "Välkommen till vår årliga vårloppis lördagen den 17 maj kl. 10–15! Loppisen är öppen för alla, även för dem som inte bor i föreningen, så berätta gärna för vänner och bekanta.\n\nAlla medlemmar får ett bord gratis. Vill du ha ett bord till kostar det 50 kronor. Anmäl dig till styrelsen senast den 5 maj. Bord och stolar hämtar du själv i föreningslokalen på morgonen.\n\nTa med växelpengar, eftersom en del kunder fortfarande betalar kontant. Det går förstås också bra att ta betalt med Swish.\n\nStyrelsen säljer kaffe och kaka. Pengarna går till nya lekredskap på gården.\n\nOm det regnar flyttar vi in i garaget. Efteråt hjälps alla åt att städa gården.\n\nStyrelsen",
+     "image": {
+      "src": "loppis.svg",
+      "alt": "Ett bord med gamla saker på en gård",
+      "size": "small"
+     },
+     "items": [
+      {
+       "id": "l5",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.detalj"
+       ],
+       "q": "Bara de som bor i huset får komma och handla på loppisen.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 1,
+       "explain": "Nej. \"Loppisen är öppen för alla, även för dem som inte bor i föreningen.\"",
+       "explainEn": "No. The flea market is open to everyone, also people who don't live there."
+      },
+      {
+       "id": "l6",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.slutsats"
+       ],
+       "q": "Den som vill ha två bord måste betala.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 0,
+       "explain": "Ja. Det första bordet är gratis, men \"vill du ha ett bord till kostar det 50 kronor\".",
+       "explainEn": "Yes. The first table is free; an extra one costs 50 kronor."
+      },
+      {
+       "id": "l7",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.synonym"
+       ],
+       "q": "Loppisen ställs in om det blir dåligt väder.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 1,
+       "explain": "Nej. \"Om det regnar flyttar vi in i garaget.\" Loppisen blir av ändå, bara på en annan plats.",
+       "explainEn": "No. If it rains, it moves into the garage; it still takes place."
+      }
+     ]
+    },
+    {
+     "heading": "Text 3",
+     "headingEn": "Text 3",
+     "passageTitle": "Allt fler handlar begagnat",
+     "passage": "Allt fler svenskar köper kläder, möbler och leksaker i andra hand. Enligt en ny undersökning har sju av tio svenskar köpt något begagnat under det senaste året. För tio år sedan var det knappt hälften. Undersökningen visar också att kvinnor handlar begagnat oftare än män.\n\n– Förr handlade man begagnat för att man inte hade råd med nytt. I dag gör de flesta det för miljöns skull, säger Lena Berg, som driver en secondhandbutik i Mölndal.\n\nHon märker också att kunderna har blivit yngre. Studenter och barnfamiljer letar efter billiga möbler, medan tonåringar köper kläder som ingen annan har.\n\nMest säljer hon av barnkläder, eftersom barn växer så snabbt. Svårast att sälja är stora, mörka bokhyllor och gamla tv-apparater.",
+     "image": {
+      "src": "butik.svg",
+      "alt": "En klädställning med kläder på galgar",
+      "size": "small"
+     },
+     "items": [
+      {
+       "id": "l8",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.detalj"
+       ],
+       "q": "Det är vanligare att handla begagnat i dag än för tio år sedan.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 0,
+       "explain": "Ja. I dag har sju av tio köpt något begagnat; för tio år sedan var det knappt hälften.",
+       "explainEn": "Yes. Seven in ten today, under half ten years ago."
+      },
+      {
+       "id": "l9",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.detalj"
+       ],
+       "q": "Enligt Lena Berg handlar de flesta begagnat i dag för att spara pengar.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 1,
+       "explain": "Nej. Pengar var skälet förr. \"I dag gör de flesta det för miljöns skull.\"",
+       "explainEn": "No. Money was the reason in the past; today most do it for the environment."
+      },
+      {
+       "id": "l10",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.synonym"
+       ],
+       "q": "Begagnade barnkläder är lätta att sälja.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 0,
+       "explain": "Ja. \"Mest säljer hon av barnkläder.\" Det som är svårt att sälja är bokhyllor och gamla tv-apparater.",
+       "explainEn": "Yes. Children's clothes sell best; bookcases and old TVs are hard to sell."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "del2",
+   "title": "Läsförståelse Del 2",
+   "titleEn": "Reading Part 2",
+   "instructions": "Välj vilken annons som passar bäst och svara på frågorna 11-16. Alla personerna (11-16) söker en fritidsaktivitet för ett barn. Vilken annons (A-H) passar bäst för de olika personerna (11–16)? Du kan inte välja samma annons flera gånger. Skriv till exempel: Annons: L",
+   "instructionsEn": "Which ad (A–H) fits each person best? You cannot choose the same ad twice.",
+   "parts": [
+    {
+     "heading": "Annons A",
+     "headingEn": "Ad A",
+     "passageTitle": "Annons A:",
+     "passage": "Simskolan Plasket\nLär dig simma! För barn 5–8 år som inte kan simma alls.\nTio lektioner, lördagar kl. 9–10 i Centrumbadet.\nHögst sex barn per lärare.\nEn vuxen måste vara med i simhallen under lektionen.\nPris: 1 200 kr.\n\nAnmälan: www.plasket.se",
+     "image": {
+      "src": "aktiviteter.svg",
+      "alt": "En anslagstavla med åtta lappar: aktiviteter för barn",
+      "size": "small"
+     }
+    },
+    {
+     "heading": "Annons B",
+     "headingEn": "Ad B",
+     "passageTitle": "Annons B:",
+     "passage": "Ridskolan Hagen\nRidning för barn från 7 år, både nybörjare och vana ryttare.\nLektioner tisdagar och torsdagar kl. 16–17.\nBarnen lär sig också att sköta hästarna. Hjälm finns att låna.\nPris: 2 400 kr/termin.\nObs! Stallet ligger 15 km utanför stan, och dit går ingen buss.\n\nRing Karin: 070-215 48 30"
+    },
+    {
+     "heading": "Annons C",
+     "headingEn": "Ad C",
+     "passageTitle": "Annons C:",
+     "passage": "Schackklubben Springaren\nVi träffas onsdagar kl. 18–20 i Folkets hus.\nAlla åldrar från 8 år – barn och vuxna spelar tillsammans.\nVi åker på tävlingar runt om i Sverige flera gånger per år.\nMedlemsavgift: 200 kr/år.\n\nMejla: springaren@exempel.se"
+    },
+    {
+     "heading": "Annons D",
+     "headingEn": "Ad D",
+     "passageTitle": "Annons D:",
+     "passage": "Klätterklubben Greppet\nKlättring i vår hall för barn och ungdomar 10–15 år.\nMåndagar kl. 17–18.30.\nVi tränar styrka, balans och samarbete. Inga tävlingar – här klättrar alla i sin egen takt.\nAll utrustning ingår.\nPris: 900 kr/termin.\n\nwww.greppet.se"
+    },
+    {
+     "heading": "Annons E",
+     "headingEn": "Ad E",
+     "passageTitle": "Annons E:",
+     "passage": "IFK Norrby Fotboll\nFotbollsskola för flickor och pojkar 6–9 år.\nTräning tisdagar och torsdagar kl. 17.30–18.30, matcher på helgerna.\nVi tränar utomhus hela året, i alla väder.\nAlla våra ledare är föräldrar – vi behöver fler!\nPris: 600 kr/år.\n\nRing Peter: 073-904 12 66"
+    },
+    {
+     "heading": "Annons F",
+     "headingEn": "Ad F",
+     "passageTitle": "Annons F:",
+     "passage": "Scouterna Björnen\nFör barn 8–12 år.\nVi är ute i skogen varje vecka, gör upp eld, lagar mat och lär oss hitta med karta. Några helger per år sover vi i tält.\nTorsdagar kl. 18–19.30. Vi samlas vid busshållplatsen Norrby torg.\nPris: 400 kr/termin. Utrustning finns att låna.\n\nwww.bjornen-scout.se"
+    },
+    {
+     "heading": "Annons G",
+     "headingEn": "Ad G",
+     "passageTitle": "Annons G:",
+     "passage": "Dansstudion Takt\nStreetdance för tonåringar 13–17 år.\nFredagar kl. 19–21.\nIngen erfarenhet behövs. Vi tränar inför en stor show på Stadsteatern i maj.\nPris: 1 500 kr/termin.\n\nAnmälan: www.dansstudiontakt.se"
+    },
+    {
+     "heading": "Annons H",
+     "headingEn": "Ad H",
+     "passageTitle": "Annons H:",
+     "passage": "Kulturskolan\nLär dig spela fiol, piano eller gitarr!\nEnskilda lektioner, 20 minuter i veckan. Lektionerna är under skoltid, på ditt barns egen skola.\nFör barn i årskurs 3–9.\nAvgift: 500 kr/termin. Instrument kan hyras.\n\nAnsök på kommunens webbplats."
+    },
+    {
+     "heading": "Frågor 11–16",
+     "headingEn": "Questions 11–16",
+     "options": [
+      "A.",
+      "B.",
+      "C.",
+      "D.",
+      "E.",
+      "F.",
+      "G.",
+      "H."
+     ],
+     "items": [
+      {
+       "id": "l11",
+       "type": "select",
+       "tags": [
+        "läs.matcha"
+       ],
+       "q": "Elias är tolv år och ganska blyg. Han tycker inte om bollsporter och blir stressad om han måste vinna. Han vill bli starkare, och eftersom han har pollenallergi vill han helst träna inomhus.",
+       "answer": 3,
+       "explain": "Annons D: 10–15 år (Elias är 12), inomhus (\"i vår hall\"), styrka, inga tävlingar. E är en bollsport och utomhus. G är för 13–17 år och slutar med en stor show – inget för en blyg pojke. C har tävlingar.",
+       "explainEn": "Ad D: ages 10–15, indoors, strength, no competitions. E is a ball sport outdoors; G is 13–17 with a big show; C has competitions."
+      },
+      {
+       "id": "l12",
+       "type": "select",
+       "tags": [
+        "läs.matcha"
+       ],
+       "q": "Alma är nio år och är aldrig så glad som när hon får vara i skogen. Hon drömmer om att sova ute och laga mat över öppen eld. Familjen har ingen bil, och föräldrarna har inte råd att köpa dyr utrustning.",
+       "answer": 5,
+       "explain": "Annons F: 8–12 år, skogen, eld, mat, tält, utrustning att låna, man samlas vid en busshållplats. B ligger utanför stan dit ingen buss går – och Alma vill vara i skogen, inte rida.",
+       "explainEn": "Ad F: ages 8–12, forest, fire, cooking, tents, equipment to borrow, meets at a bus stop. B can't be reached without a car."
+      },
+      {
+       "id": "l13",
+       "type": "select",
+       "tags": [
+        "läs.matcha"
+       ],
+       "q": "Omar är sex år och ska snart börja skolan, men han har aldrig lärt sig simma. Familjen bor nära Centrumbadet. Hans mamma arbetar alla vardagar, men på helgerna är hon ledig och kan följa med.",
+       "answer": 0,
+       "explain": "Annons A: 5–8 år, för barn som inte kan simma, i Centrumbadet, på lördagar (= mamma är ledig), en vuxen måste vara med. E är också för 6-åringar, men det är fotboll.",
+       "explainEn": "Ad A: ages 5–8, non-swimmers, Saturdays when his mother is free, an adult must come along."
+      },
+      {
+       "id": "l14",
+       "type": "select",
+       "tags": [
+        "läs.matcha"
+       ],
+       "q": "Sofia är sju år och har massor av energi. Hon älskar att springa och leka med andra barn, och hon vill helst vara ute, även när det regnar. Hennes pappa skulle gärna vilja engagera sig och hjälpa till.",
+       "answer": 4,
+       "explain": "Annons E: 6–9 år, utomhus i alla väder, man spelar med andra barn, och klubben behöver fler föräldrar som ledare (= pappa kan hjälpa till). A är också för hennes ålder och en vuxen ska vara med, men det är simning inomhus. F börjar först vid 8 år.",
+       "explainEn": "Ad E: ages 6–9, outdoors in all weather, team play, and the club needs parents as coaches. A has an adult along but is indoor swimming; F starts at 8."
+      },
+      {
+       "id": "l15",
+       "type": "select",
+       "tags": [
+        "läs.matcha"
+       ],
+       "q": "Leo går i fyran. Han har en skada i ryggen och får inte idrotta. Han tycker om att lösa svåra problem och vill gärna mäta sig med andra. Han skulle också tycka det var roligt att resa till andra städer.",
+       "answer": 2,
+       "explain": "Annons C: från 8 år, ingen idrott (schack), tävlingar runt om i Sverige (= mäta sig med andra och resa). D har inga tävlingar och är fysisk träning.",
+       "explainEn": "Ad C: chess from age 8, no physical sport, competitions around Sweden. D has no competitions and is physical."
+      },
+      {
+       "id": "l16",
+       "type": "select",
+       "tags": [
+        "läs.matcha"
+       ],
+       "q": "Nora är tio år och har spelat på sin morfars gamla gitarr i flera år, men bara på egen hand. Nu vill hon ha en lärare. Hon tränar handboll nästan varje kväll, så hon har ingen tid efter skolan.",
+       "answer": 7,
+       "explain": "Annons H: gitarr, enskilda lektioner (= en egen lärare), under skoltid (= hon behöver ingen tid på kvällen), årskurs 3–9 (en tioåring går i årskurs 4). G har musik och dans, men är för tonåringar och på fredagskvällar.",
+       "explainEn": "Ad H: guitar, one-to-one lessons during school hours, grades 3–9. G is for teenagers on Friday evenings."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "del3",
+   "title": "Läsförståelse Del 3",
+   "titleEn": "Reading Part 3",
+   "instructions": "Läs texterna och svara på frågorna 17-22. Vilket alternativ är rätt? Kryssa för rätt alternativ!",
+   "instructionsEn": "Read the texts and answer questions 17–22. Choose the right option.",
+   "parts": [
+    {
+     "heading": "Text 1",
+     "headingEn": "Text 1",
+     "passage": "Jag har arbetat som sjuksköterska på akuten i femton år. Jag älskar mitt jobb, men det har blivit tyngre för varje år. Orsaken är inte att människor har blivit sjukare. Orsaken är att allt fler kommer till oss med problem som inte är akuta.\n\nEn vanlig fredagskväll kan väntrummet vara fullt av människor som har haft ont i halsen i några dagar, som har skurit sig lite i fingret eller som vill ha ett nytt recept på sin medicin. Samtidigt kommer ambulansen in med en äldre man som har ont i bröstet. Han måste naturligtvis få hjälp först. Den som har ont i halsen får då kanske vänta i sex eller sju timmar och blir arg på oss. Det förstår jag, men vi kan inte göra på något annat sätt.\n\nJag förstår att det kan vara svårt att veta vart man ska vända sig. Vårdcentralen är stängd på kvällar och helger, och det känns tryggt att åka till ett stort sjukhus. Men det finns ett bättre sätt. Ring 1177 först. Du kan också läsa på 1177.se, där det finns information om vanliga sjukdomar. På telefon svarar sjuksköterskor dygnet runt. De kan ge råd om vad du kan göra själv hemma, eller tala om vart du ska åka. Ofta räcker det att vänta till måndag och gå till vårdcentralen.\n\nJag vill också säga något till politikerna. Många kommer till akuten för att de inte får någon tid på vårdcentralen. Ett barn med hög feber kan inte vänta i tre veckor. Då är det inte konstigt att oroliga föräldrar åker till sjukhuset. Därför måste vårdcentralerna ha öppet längre och anställa fler läkare.\n\nAkuten är till för den som är allvarligt sjuk eller skadad. Om alla tänker efter innan de åker dit, får de som verkligen behöver hjälp vård snabbare – och vi som jobbar där orkar stanna kvar.\n\nSjuksköterska på akuten",
+     "image": {
+      "src": "akuten.svg",
+      "alt": "En tidningssida med rubriken Insändare och en ambulans",
+      "size": "small"
+     },
+     "items": [
+      {
+       "id": "l17",
+       "type": "mcq",
+       "tags": [
+        "läs.detalj"
+       ],
+       "q": "Varför har arbetet på akuten blivit tyngre enligt skribenten?",
+       "options": [
+        "Patienterna är sjukare nu än förr.",
+        "Många patienter kunde ha fått hjälp någon annanstans.",
+        "Det finns för få sjuksköterskor på kvällarna."
+       ],
+       "answer": 1,
+       "explain": "\"Allt fler kommer till oss med problem som inte är akuta\" – ont i halsen, ett litet sår, ett nytt recept. A säger motsatsen: \"Orsaken är inte att människor har blivit sjukare.\" C står inte i texten.",
+       "explainEn": "More and more people come with problems that are not urgent. A is the opposite of the text; C is not mentioned."
+      },
+      {
+       "id": "l18",
+       "type": "mcq",
+       "tags": [
+        "läs.slutsats"
+       ],
+       "q": "Varför får den som har ont i halsen vänta länge?",
+       "options": [
+        "Andra patienter behöver hjälp mer.",
+        "Det finns inga läkare på akuten på fredagar.",
+        "Han har inte ringt 1177 innan han kom."
+       ],
+       "answer": 0,
+       "explain": "Mannen med ont i bröstet \"måste naturligtvis få hjälp först\". De som är sjukast går före. C: 1177 nämns senare som ett råd, men det är inte orsaken till väntetiden.",
+       "explainEn": "The man with chest pain must be helped first; the sickest go first. 1177 is advice, not the reason for the wait."
+      },
+      {
+       "id": "l19",
+       "type": "mcq",
+       "tags": [
+        "läs.detalj"
+       ],
+       "q": "Vad säger skribenten om vårdcentralerna?",
+       "options": [
+        "De borde vara stängda på helgerna.",
+        "De har för få läkare och för korta öppettider.",
+        "De ger bättre vård än akuten."
+       ],
+       "answer": 1,
+       "explain": "\"Vårdcentralerna [måste] ha öppet längre och anställa fler läkare.\" Att de är stängda på kvällar och helger är ett problem, inte något hon vill ha (A).",
+       "explainEn": "Health centres must open longer and hire more doctors. Being closed at weekends is the problem, not her wish."
+      },
+      {
+       "id": "l20",
+       "type": "mcq",
+       "tags": [
+        "läs.huvudtanke"
+       ],
+       "q": "Vilket alternativ passar som rubrik för texten från Sjuksköterska på akuten?",
+       "options": [
+        "Ett tungt yrke.",
+        "Fler ambulanser behövs.",
+        "Rätt vård på rätt plats."
+       ],
+       "answer": 2,
+       "explain": "Huvudtanken: akuten är för de allvarligt sjuka – andra ska ringa 1177 eller gå till vårdcentralen. A är bara början av texten. B står inte i texten.",
+       "explainEn": "Main idea: the emergency room is for the seriously ill; others should call 1177 or go to the health centre. A is only the start; B is not in the text."
+      }
+     ]
+    },
+    {
+     "heading": "Text 2",
+     "headingEn": "Text 2",
+     "passage": "Varje nyårsafton är samma mardröm för vår hund Sixten. Redan vid sextiden börjar de första raketerna smälla, och sedan håller det på till långt efter midnatt. Sixten skakar, gömmer sig under sängen och vill varken äta eller gå ut. I år fick han lugnande medicin av veterinären, men inte ens den hjälpte. Och det är inte bara hundar som lider. Hästar och vilda djur blir också rädda, och varje år skadas människor av raketer.\n\nJag förstår att många tycker att fyrverkerier är vackra. Det tycker jag också. Men varför måste varje familj skjuta sina egna? Låt kommunen ordna ett stort fyrverkeri vid hamnen klockan tolv, så kan alla som vill gå dit och titta. Då blir det fint för alla – även för Sixten.\n\nMatte till en rädd hund",
+     "image": {
+      "src": "raketer.svg",
+      "alt": "Raketer på en mörk himmel",
+      "size": "small"
+     },
+     "items": [
+      {
+       "id": "l21",
+       "type": "mcq",
+       "tags": [
+        "läs.slutsats"
+       ],
+       "q": "Matte till en rädd hund tycker att…",
+       "options": [
+        "…alla fyrverkerier borde förbjudas.",
+        "…det räcker med ett gemensamt fyrverkeri.",
+        "…hundar ska få lugnande medicin på nyår."
+       ],
+       "answer": 1,
+       "explain": "Hon vill att kommunen ordnar ett stort fyrverkeri som alla kan titta på, i stället för att varje familj skjuter egna. A är fel: hon tycker också att fyrverkerier är vackra. C: medicinen hjälpte inte.",
+       "explainEn": "She wants one big fireworks show by the council instead of every family firing their own. She also finds fireworks beautiful; the medicine didn't help."
+      },
+      {
+       "id": "l22",
+       "type": "mcq",
+       "tags": [
+        "läs.huvudtanke"
+       ],
+       "q": "Vilket alternativ passar som rubrik för texten från Matte till en rädd hund?",
+       "options": [
+        "Ett fyrverkeri för alla.",
+        "Förbjud alla raketer!",
+        "Hos veterinären på nyår."
+       ],
+       "answer": 0,
+       "explain": "Hennes förslag: ett fyrverkeri vid hamnen – \"då blir det fint för alla\". B är för starkt; hon vill inte förbjuda fyrverkerier. C är bara en detalj.",
+       "explainEn": "Her proposal is one fireworks show for everyone. B is too strong; C is only a detail."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "del4",
+   "title": "Läsförståelse Del 4",
+   "titleEn": "Reading Part 4",
+   "instructions": "Läs texten och svara på frågorna 23-30. Läs texten om lucia. Var exakt i texten står det? I vilken mening? Numret står före meningen. Exempel: Lucia firas i december. Mening: 1. Observera att du kanske inte hittar svaret till någon eller några uppgifter i texten. Exempel: Lucia är en helgdag då skolorna är stängda. Mening: 0. Frågorna är i kronologisk ordning.",
+   "instructionsEn": "Read the text and answer 23–30. In which sentence does it say this? Write the number, or 0 if it is not in the text. The questions are in chronological order.",
+   "parts": [
+    {
+     "heading": "Text",
+     "headingEn": "Text",
+     "passage": "Lucia – ljus i mörkret\n\n(1)Den 13 december firar man lucia i Sverige. (2)Tidigt på morgonen, medan det fortfarande är mörkt ute, går en person i lång vit klänning in i ett mörkt rum med levande ljus i håret. (3)Efter lucian kommer tärnor, stjärngossar och ibland små tomtar och pepparkaksgubbar. (4)Alla sjunger de välkända luciasångerna, och efteråt bjuds det på kaffe eller glögg, lussekatter och pepparkakor.\n\n(5)Namnet kommer från ett helgon, Sankta Lucia, som levde på Sicilien för ungefär 1 700 år sedan. (6)Enligt legenden hjälpte hon fattiga kristna och fick betala för det med sitt liv. (7)Men det svenska luciafirandet har inte så mycket med henne att göra. (8)I den gamla kalendern var natten mot den 13 december årets längsta natt. (9)Man trodde att onda väsen var ute och att djuren kunde tala den natten. (10)Därför höll många vakt hela natten och åt flera gånger för att få kraft inför vintern.\n\n(11)Den vita luciagestalten med ljus i håret dök först upp på stora gårdar i västra Sverige på 1700-talet. (12)Därifrån spred sig traditionen långsamt till andra delar av landet, men länge firade man lucia bara på vissa platser. (13)Det stora genombrottet kom 1927, när en tidning i Stockholm ordnade en tävling där läsarna fick rösta fram stadens lucia. (14)Snart hade många städer och byar sin egen lucia, som besökte sjukhus och äldreboenden och sjöng för dem som var där. (15)I dag finns luciatåg på nästan alla skolor, men också på arbetsplatser, i kyrkor och i köpcentrum.\n\n(16)Förr hade lucian riktiga ljus i kronan, och det hände att håret började brinna. (17)Nu använder de flesta batteriljus, särskilt när det är barn som går i tåget, eftersom det är mycket säkrare. (18)Tärnorna håller ofta ett ljus i handen och har glitter i håret eller runt midjan.\n\n(19)Lussekatterna bakas med saffran, som ger dem deras gula färg. (20)Saffran är en av världens dyraste kryddor, och förr var det en lyx som många familjer inte hade råd med. (21)Bullarna formas ofta som ett S, med ett russin i varje ände.\n\n(22)Den mest kända sången är ”Sankta Lucia”, som från början är en sång från Neapel i Italien. (23)Den svenska texten handlar däremot om den långa, mörka natten och om ljuset som kommer till ett mörkt land. (24)Varje år sänder SVT ett luciatåg på morgonen, och många familjer tittar på det medan de äter frukost.\n\n(25)Under de senaste åren har det blivit fler diskussioner om vem som får vara lucia. (26)Förr var det nästan alltid en ljushårig flicka. (27)I dag är det vanligare att barnen själva får välja om de vill vara lucia, tärna, stjärngosse eller tomte. (28)Några tycker att traditionen ska vara som förr, medan andra menar att den måste förändras med tiden.\n\n(29)För många som har flyttat till Sverige blir lucia den första svenska tradition de möter. (30)Ofta är det i barnens skola, när föräldrarna blir bjudna att titta på luciatåget. (31)Det tidiga morgonmörkret, ljusen och den lugna sången gör ett starkt intryck på de flesta. (32)Kanske är det därför lucia har blivit en av de mest älskade högtiderna i Sverige.",
+     "image": {
+      "src": "lucia.svg",
+      "alt": "Tända ljus i mörkret",
+      "size": "small"
+     },
+     "options": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32"
+     ],
+     "items": [
+      {
+       "id": "l23",
+       "type": "select",
+       "input": "number",
+       "tags": [
+        "läs.synonym",
+        "läs.del4"
+       ],
+       "q": "Det är inte bara lucian som går i luciatåget.",
+       "answer": 3,
+       "explain": "Mening 3: efter lucian kommer tärnor, stjärngossar, tomtar och pepparkaksgubbar.",
+       "explainEn": "Sentence 3: maids, star boys, elves and gingerbread men follow Lucia."
+      },
+      {
+       "id": "l24",
+       "type": "select",
+       "input": "number",
+       "tags": [
+        "läs.synonym",
+        "läs.del4"
+       ],
+       "q": "Kvinnan som har gett namn åt dagen dog för att hon hjälpte andra.",
+       "answer": 6,
+       "explain": "Mening 6: hon hjälpte fattiga kristna och \"fick betala för det med sitt liv\" (= dog). Mening 5 säger bara var och när hon levde.",
+       "explainEn": "Sentence 6: she helped poor Christians and paid with her life. Sentence 5 only says where and when she lived."
+      },
+      {
+       "id": "l25",
+       "type": "select",
+       "input": "number",
+       "tags": [
+        "läs.synonym",
+        "läs.del4"
+       ],
+       "q": "Förr var det många som inte sov på natten före luciadagen.",
+       "answer": 10,
+       "explain": "Mening 10: många höll vakt hela natten (= sov inte). Natten mot den 13 december = natten före luciadagen. Mening 9 säger vad man trodde, inte att man var vaken.",
+       "explainEn": "Sentence 10: many kept watch all night. Sentence 9 is about beliefs, not staying awake."
+      },
+      {
+       "id": "l26",
+       "type": "select",
+       "input": "number",
+       "tags": [
+        "läs.synonym",
+        "läs.del4"
+       ],
+       "q": "Det tog lång tid innan luciatraditionen fanns i hela landet.",
+       "answer": 12,
+       "explain": "Mening 12: traditionen spred sig långsamt till andra delar av landet. Mening 13 handlar om en tävling i Stockholm.",
+       "explainEn": "Sentence 12: the tradition spread slowly to other parts of the country."
+      },
+      {
+       "id": "l27",
+       "type": "select",
+       "input": "number",
+       "tags": [
+        "läs.synonym",
+        "läs.del4",
+        "läs.mening-0"
+       ],
+       "q": "Det är förbjudet att ha levande ljus när barn går i luciatåg.",
+       "answer": 0,
+       "explain": "0. Mening 17 säger att de flesta använder batteriljus när barn går i tåget – men inte att levande ljus är förbjudna.",
+       "explainEn": "0. Sentence 17 says most use battery candles with children, not that real candles are banned."
+      },
+      {
+       "id": "l28",
+       "type": "select",
+       "input": "number",
+       "tags": [
+        "läs.synonym",
+        "läs.del4"
+       ],
+       "q": "Förr hade inte alla råd med den krydda som behövs till lussekatter.",
+       "answer": 20,
+       "explain": "Mening 20: saffran var en lyx som många familjer inte hade råd med. Mening 19 säger bara att man bakar med saffran.",
+       "explainEn": "Sentence 20: saffron was a luxury many families could not afford."
+      },
+      {
+       "id": "l29",
+       "type": "select",
+       "input": "number",
+       "tags": [
+        "läs.synonym",
+        "läs.del4",
+        "läs.mening-0"
+       ],
+       "q": "Luciatåget på tv sänds alltid från en kyrka.",
+       "answer": 0,
+       "explain": "0. Mening 24 säger att SVT sänder ett luciatåg varje år, men inte varifrån.",
+       "explainEn": "0. Sentence 24 says SVT broadcasts a Lucia procession, but not from where."
+      },
+      {
+       "id": "l30",
+       "type": "select",
+       "input": "number",
+       "tags": [
+        "läs.synonym",
+        "läs.del4"
+       ],
+       "q": "I dag får barnen oftare själva bestämma vilken roll de ska ha i tåget.",
+       "answer": 27,
+       "explain": "Mening 27: det är vanligare att barnen själva får välja om de vill vara lucia, tärna, stjärngosse eller tomte.",
+       "explainEn": "Sentence 27: children more often choose their own role."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

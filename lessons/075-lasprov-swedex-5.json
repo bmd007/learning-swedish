@@ -1,0 +1,661 @@
+{
+ "id": "075-lasprov-swedex-5",
+ "title": "Läsprov: Swedex A2B1 – provtest 5",
+ "titleEn": "Reading test: Swedex A2B1 – mock test 5",
+ "mode": "exam",
+ "timeLimit": 60,
+ "hardStop": true,
+ "minutes": 60,
+ "scoring": {
+  "max": 30,
+  "A2": 17,
+  "B1": 22
+ },
+ "intro": "Ett helt läsprov som på riktiga Swedex A2B1, lika svårt som det officiella modellprovet. 60 minuter, 30 poäng, fyra delar, inga hjälpmedel. A2 = 17 poäng, B1 = 22 poäng. Tips: i del 2 måste alla villkor stämma, inte bara ett ord. I del 4 kan svaret vara 0. Använd tiden som blir över till att kontrollera del 2 och del 4.",
+ "introEn": "A full reading test like the real Swedex A2B1, as hard as the official model test. 60 minutes, 30 points, four parts, no aids. A2 = 17, B1 = 22. Tips: in part 2 every condition must fit, not just one word. In part 4 the answer can be 0. Use spare time to recheck parts 2 and 4.",
+ "sections": [
+  {
+   "id": "del1",
+   "title": "Läsförståelse Del 1",
+   "titleEn": "Reading Part 1",
+   "instructions": "Läs texterna och svara Ja eller Nej på fråga 1-10. Vilket alternativ är rätt? Kryssa för rätt alternativ!",
+   "instructionsEn": "Read the texts and answer Yes or No to questions 1–10.",
+   "parts": [
+    {
+     "heading": "Text 1",
+     "headingEn": "Text 1",
+     "passageTitle": "Brev från Johan",
+     "passage": "Umeå den 3 oktober\n\nHej Leyla!\nTack för ditt långa brev! Jag är glad att du trivs så bra på ditt nya jobb i Malmö. Här hemma har det hänt mycket. Sedan i augusti är jag föräldraledig med lille Vilgot, och Hanna har gått tillbaka till banken. Jag stannar hemma till jul. Sedan tar hans farmor hand om honom några dagar i veckan, tills han börjar på förskolan i mars.\nJag trodde att det skulle bli lugnt att vara hemma. Jag skulle läsa böcker och kanske måla om köket. Det var naivt! Vilgot sover bara en halvtimme åt gången, och när han är vaken vill han att någon bär runt på honom. Köket är fortfarande gult.\nMen jag ångrar mig inte en sekund. Jag har lärt känna min son på ett helt nytt sätt. Två förmiddagar i veckan går vi till en pappagrupp på familjecentralen. Där träffar jag andra pappor, och vi pratar om allt från blöjor till sömnbrist. Några av dem har blivit riktiga vänner.\nNär kommer du upp hit nästa gång? Du har ju inte träffat Vilgot än. Han har fått sin första tand och skrattar hela tiden.\nKram,\nJohan",
+     "image": {
+      "src": "brev.svg",
+      "alt": "Ett brev och en nappflaska",
+      "size": "small"
+     },
+     "items": [
+      {
+       "id": "l1",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.synonym"
+       ],
+       "q": "Hanna har börjat arbeta igen.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 0,
+       "explain": "Ja. \"Hanna har gått tillbaka till banken\" = hon arbetar på banken igen.",
+       "explainEn": "Yes. Hanna has gone back to the bank, i.e. back to work."
+      },
+      {
+       "id": "l2",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.slutsats"
+       ],
+       "q": "Johan har hunnit göra mycket hemma under sin ledighet.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 1,
+       "explain": "Nej. Han trodde att han skulle läsa och måla om köket, men \"det var naivt\" – \"köket är fortfarande gult\".",
+       "explainEn": "No. He planned to read and paint the kitchen, but the kitchen is still yellow."
+      },
+      {
+       "id": "l3",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.synonym"
+       ],
+       "q": "Johan är nöjd med att han valde att vara hemma med Vilgot.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 0,
+       "explain": "Ja. \"Jag ångrar mig inte en sekund.\" Han har lärt känna sin son på ett nytt sätt.",
+       "explainEn": "Yes. He doesn't regret it for a second."
+      },
+      {
+       "id": "l4",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.detalj"
+       ],
+       "q": "Leyla har redan träffat Johans son.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 1,
+       "explain": "Nej. \"Du har ju inte träffat Vilgot än.\"",
+       "explainEn": "No. She hasn't met Vilgot yet."
+      }
+     ]
+    },
+    {
+     "heading": "Text 2",
+     "headingEn": "Text 2",
+     "passageTitle": "Föräldrapenning – så fungerar det",
+     "passage": "När du får barn kan du vara ledig från jobbet och få föräldrapenning från Försäkringskassan. Föräldrarna får tillsammans 480 dagar för varje barn. Av dem är 90 dagar reserverade för var och en av föräldrarna. De dagarna kan inte ges bort till den andra föräldern.\n\nDu kan ta ut hela dagar, men också till exempel halva dagar eller en fjärdedels dag. Många väljer att jobba lite kortare dagar i stället för att vara ledig hela veckor.\n\nDu ansöker om föräldrapenning på Försäkringskassans webbplats eller i appen. Tala också med din arbetsgivare minst två månader innan du vill börja din ledighet.\n\nObservera: Om ditt barn blir sjukt ska du inte ta ut föräldrapenning. Då ansöker du i stället om tillfällig föräldrapenning, så kallad vab.",
+     "image": {
+      "src": "kalender.svg",
+      "alt": "En kalender och en barnvagn",
+      "size": "small"
+     },
+     "items": [
+      {
+       "id": "l5",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.synonym"
+       ],
+       "q": "Båda föräldrarna har några dagar som bara de själva kan använda.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 0,
+       "explain": "Ja. 90 dagar är reserverade för var och en av föräldrarna och \"kan inte ges bort till den andra föräldern\".",
+       "explainEn": "Yes. 90 days are reserved for each parent and can't be given to the other."
+      },
+      {
+       "id": "l6",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.detalj"
+       ],
+       "q": "Man måste vara ledig minst en hel dag i taget.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 1,
+       "explain": "Nej. Man kan också ta ut \"halva dagar eller en fjärdedels dag\".",
+       "explainEn": "No. You can also take half or a quarter of a day."
+      },
+      {
+       "id": "l7",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.detalj"
+       ],
+       "q": "Den som stannar hemma med ett sjukt barn får vanlig föräldrapenning.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 1,
+       "explain": "Nej. Om barnet är sjukt ska man inte ta ut föräldrapenning, utan söka tillfällig föräldrapenning (vab).",
+       "explainEn": "No. With a sick child you apply for temporary parental benefit (vab), not the normal one."
+      }
+     ]
+    },
+    {
+     "heading": "Text 3",
+     "headingEn": "Text 3",
+     "passageTitle": "Familjecentralen Ålidhem: Pappagruppen",
+     "passage": "Är du pappa och hemma med ditt barn? Välkommen till vår pappagrupp! Vi träffas tisdagar och torsdagar kl. 9.30–11.30. Barnen leker, och papporna fikar och pratar.\n\nIbland får vi besök av en barnsköterska eller en tandhygienist, som berättar om barnens hälsa och om hur man tar hand om små barns tänder.\n\nGruppen är gratis, och du behöver inte anmäla dig. Kaffe och te bjuder vi på – ta gärna med något att äta till.\n\nGruppen är för pappor med barn upp till ett år. Har du äldre barn? Välkommen till vår öppna lekstund på fredagar!\n\nVi har hiss och plats för barnvagnar i entrén.",
+     "image": {
+      "src": "familjecentral.svg",
+      "alt": "Ett hus med en barnvagn utanför",
+      "size": "small"
+     },
+     "items": [
+      {
+       "id": "l8",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.synonym"
+       ],
+       "q": "I gruppen kan papporna ibland få lära sig mer om tandvård för barn.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 0,
+       "explain": "Ja. Ibland kommer en tandhygienist och berättar \"om hur man tar hand om små barns tänder\".",
+       "explainEn": "Yes. Sometimes a dental hygienist talks about caring for small children's teeth."
+      },
+      {
+       "id": "l9",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.synonym"
+       ],
+       "q": "Man kan komma till pappagruppen utan att säga till i förväg.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 0,
+       "explain": "Ja. \"Du behöver inte anmäla dig.\"",
+       "explainEn": "Yes. You don't need to sign up."
+      },
+      {
+       "id": "l10",
+       "type": "mcq",
+       "tags": [
+        "läs.janej",
+        "läs.slutsats"
+       ],
+       "q": "En pappa med en treåring kan gå med i gruppen på tisdagar.",
+       "options": [
+        "Ja",
+        "Nej"
+       ],
+       "answer": 1,
+       "explain": "Nej. Pappagruppen (tisdagar och torsdagar) är för barn upp till ett år. Med äldre barn går man till lekstunden på fredagar.",
+       "explainEn": "No. The group is for children up to one year; older children go to the Friday playtime."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "del2",
+   "title": "Läsförståelse Del 2",
+   "titleEn": "Reading Part 2",
+   "instructions": "Välj vilken annons som passar bäst och svara på frågorna 11-16. Alla personerna (11-16) vill ha ett djur i sitt liv. Vilken annons (A-H) passar bäst för de olika personerna (11–16)? Du kan inte välja samma annons flera gånger. Skriv till exempel: Annons: L",
+   "instructionsEn": "Which ad (A–H) fits each person best? You cannot choose the same ad twice.",
+   "parts": [
+    {
+     "heading": "Annons A",
+     "headingEn": "Ad A",
+     "passageTitle": "Annons A:",
+     "passage": "Kattungar söker nya hem\nFyra söta kattungar, 12 veckor gamla. Vaccinerade och vana vid barn och hundar.\nSka vara innekatter, eftersom vi bor vid en stor väg.\n800 kr/st.\n\nRing Elin: 070-388 14 52",
+     "image": {
+      "src": "djur.svg",
+      "alt": "En anslagstavla med åtta lappar: annonser om djur",
+      "size": "small"
+     }
+    },
+    {
+     "heading": "Annons B",
+     "headingEn": "Ad B",
+     "passageTitle": "Annons B:",
+     "passage": "Bosse söker ett lugnt hem\nBosse är en snäll labrador på 9 år. Han behöver bara korta promenader och är van att vara ensam några timmar.\nHans matte har flyttat till ett äldreboende och kan inte ha kvar honom.\nInga små barn i familjen, tack – han blir rädd för höga ljud.\nGratis till rätt person.\n\nRing Mats: 073-551 09 87"
+    },
+    {
+     "heading": "Annons C",
+     "headingEn": "Ad C",
+     "passageTitle": "Annons C:",
+     "passage": "Kaniner – två syskon\nTvå kaniner, 6 månader. Säljs bara tillsammans.\nBehöver en stor bur inne och gärna en hage utomhus på sommaren.\nPassar barn som vill och kan ta hand om dem varje dag.\n300 kr för båda.\n\nRing Lisa: 076-120 77 34"
+    },
+    {
+     "heading": "Annons D",
+     "headingEn": "Ad D",
+     "passageTitle": "Annons D:",
+     "passage": "Border collie-valpar\nLämnas i maj. Föräldrarna är vallhundar på vår gård.\nEn mycket aktiv ras som behöver flera timmars motion varje dag och gärna något att arbeta med. Passar inte i lägenhet.\n15 000 kr.\n\nMejla: gardsvalpar@exempel.se"
+    },
+    {
+     "heading": "Annons E",
+     "headingEn": "Ad E",
+     "passageTitle": "Annons E:",
+     "passage": "Akvarium med fiskar\nVi flyttar utomlands och säljer vårt akvarium på 120 liter med pump, lampa och 20 tropiska fiskar.\nTyst och lättskött. Fiskarna klarar sig själva över en helg.\n1 500 kr.\nDu hämtar själv i Lund.\n\nRing Hampus: 070-912 40 03"
+    },
+    {
+     "heading": "Annons F",
+     "headingEn": "Ad F",
+     "passageTitle": "Annons F:",
+     "passage": "Dela hund?\nVi har en glad tax på två år, Kalle, men vi arbetar båda heltid. Vi söker någon som kan ha honom hos sig på vardagarna kl. 8–17. På kvällar och helger är han hemma hos oss.\nVi betalar hans mat och veterinär.\n\nRing Sara: 072-664 58 21"
+    },
+    {
+     "heading": "Annons G",
+     "headingEn": "Ad G",
+     "passageTitle": "Annons G:",
+     "passage": "Katthemmet Morrhåret söker volontärer!\nHjälp oss att leka med, borsta och klappa katter som väntar på ett nytt hem.\nDu kommer en gång i veckan, minst tre timmar. Du måste ha fyllt 15 år.\nVi börjar med en kort kurs för alla nya volontärer.\n\nwww.morrharet.se"
+    },
+    {
+     "heading": "Annons H",
+     "headingEn": "Ad H",
+     "passageTitle": "Annons H:",
+     "passage": "Undulater – ett par\nTvå glada fåglar som sjunger och pratar hela dagen.\nBur, mat och leksaker ingår.\n400 kr.\nPassar inte dig som är allergisk mot fjädrar.\n\nRing Bengt: 046-14 92 30"
+    },
+    {
+     "heading": "Frågor 11–16",
+     "headingEn": "Questions 11–16",
+     "options": [
+      "A.",
+      "B.",
+      "C.",
+      "D.",
+      "E.",
+      "F.",
+      "G.",
+      "H."
+     ],
+     "items": [
+      {
+       "id": "l11",
+       "type": "select",
+       "tags": [
+        "läs.matcha"
+       ],
+       "q": "Margareta är 72 år och bor ensam i ett radhus. Hon har haft hund i hela sitt liv, men nu orkar hon inte gå långa promenader. Hon vill inte ha en valp som måste tränas från början.",
+       "answer": 1,
+       "explain": "Annons B: en vuxen, lugn hund som bara behöver korta promenader. D är valpar som behöver flera timmars motion. F är också en hund, men man har den bara på dagarna.",
+       "explainEn": "Ad B: an adult, calm dog needing only short walks. D are puppies needing hours of exercise."
+      },
+      {
+       "id": "l12",
+       "type": "select",
+       "tags": [
+        "läs.matcha"
+       ],
+       "q": "Familjen Berg har en liten trädgård. Barnen, sju och tio år, tjatar om ett djur som de kan gosa med. Föräldrarna vill att barnen ska lära sig att ta ansvar. Mamma är allergisk mot både katter och hundar.",
+       "answer": 2,
+       "explain": "Annons C: kaniner att gosa med, en hage utomhus (= trädgården), passar barn som tar hand om dem varje dag (= ansvar). A och B är katter och hundar, som mamma är allergisk mot.",
+       "explainEn": "Ad C: rabbits to cuddle, an outdoor pen, for children who care for them daily. A and B are a cat and a dog – the mother is allergic to both."
+      },
+      {
+       "id": "l13",
+       "type": "select",
+       "tags": [
+        "läs.matcha"
+       ],
+       "q": "Ahmed och Lisa bor i en liten lägenhet med tunna väggar. De åker ofta bort över helgen. Lisa får astma av djur med päls eller fjädrar. De vill ha något lugnt att titta på när de kommer hem från jobbet.",
+       "answer": 4,
+       "explain": "Annons E: fiskar har ingen päls eller fjädrar, akvariet är tyst och fiskarna klarar sig själva över en helg. H är fåglar med fjädrar som sjunger hela dagen – inget för tunna väggar och astma.",
+       "explainEn": "Ad E: fish have no fur or feathers, the tank is quiet and the fish manage alone for a weekend. H has feathers and is noisy."
+      },
+      {
+       "id": "l14",
+       "type": "select",
+       "tags": [
+        "läs.matcha"
+       ],
+       "q": "Jonna studerar på distans och är hemma på dagarna. Hon längtar efter en hund, men hon har inte råd med alla kostnader. Hon vill också kunna resa bort på helgerna utan att behöva ordna hundvakt.",
+       "answer": 5,
+       "explain": "Annons F: hon har hunden på vardagar kl. 8–17 (= när hon är hemma), ägarna betalar mat och veterinär (= inga kostnader), och på helgerna är hunden hos ägarna. B är gratis, men då har hon hunden hela tiden, även på helgerna.",
+       "explainEn": "Ad F: she keeps the dog on weekdays, the owners pay food and vet, and at weekends the dog is with them. B is free but full-time."
+      },
+      {
+       "id": "l15",
+       "type": "select",
+       "tags": [
+        "läs.matcha"
+       ],
+       "q": "Petter bor på en gård på landet och springer flera mil varje vecka. Han vill ha en hund som kan följa med honom ut i alla väder och som han kan träna själv från början.",
+       "answer": 3,
+       "explain": "Annons D: valp (= träna från början), mycket aktiv ras som behöver flera timmars motion, passar inte i lägenhet (Petter bor på en gård). B är för gammal och behöver bara korta promenader.",
+       "explainEn": "Ad D: a puppy of a very active breed that needs hours of exercise and no flat. B is old and needs short walks."
+      },
+      {
+       "id": "l16",
+       "type": "select",
+       "tags": [
+        "läs.matcha"
+       ],
+       "q": "Sanna är 15 år och älskar katter, men hennes pappa vill inte ha djur hemma. Hon har tid på lördagarna och vill gärna göra något som är till nytta för andra.",
+       "answer": 6,
+       "explain": "Annons G: hon kan vara med katter utan att ha dem hemma, en gång i veckan (= lördagar), från 15 år, och hon hjälper katter som väntar på ett nytt hem (= till nytta). A är katter, men de ska bo hemma hos köparen.",
+       "explainEn": "Ad G: she can be with cats without keeping one at home, once a week, from age 15. A would mean a cat at home."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "del3",
+   "title": "Läsförståelse Del 3",
+   "titleEn": "Reading Part 3",
+   "instructions": "Läs texterna och svara på frågorna 17-22. Vilket alternativ är rätt? Kryssa för rätt alternativ!",
+   "instructionsEn": "Read the texts and answer questions 17–22. Choose the right option.",
+   "parts": [
+    {
+     "heading": "Text 1",
+     "headingEn": "Text 1",
+     "passage": "Förra veckan hjälpte jag min vuxna dotter att städa kylskåpet. Där hittade vi en oöppnad yoghurt, en halv ost, en flaska mjölk och en påse morötter. Allt skulle åka i soporna. ”Det har gått ut”, sa hon. Jag luktade på yoghurten och smakade. Den var helt fin, fast datumet hade gått ut för fyra dagar sedan.\n\nVarje år slänger svenska hushåll enorma mängder mat som hade kunnat ätas. Mycket slängs bara för att datumet har passerat. Men ”bäst före” betyder inte ”farligt efter”. Det betyder att företaget lovar att maten håller full kvalitet fram till det datumet. Mjölk, yoghurt och hård ost går ofta att äta länge efter datumet. Titta, lukta och smaka – det är vad min mormor gjorde, och hon blev 96 år.\n\nJag skyller inte bara på de unga. Butikerna lockar oss att köpa mer än vi behöver, med erbjudanden som ”ta tre, betala för två”. Och vem orkar planera veckans middagar när man kommer hem trött från jobbet? Själv har jag också köpt för mycket ibland, särskilt när jag har handlat hungrig.\n\nÄndå tror jag att det går att förändra. När jag var barn fick vi lära oss i skolan att ta vara på rester. Varför ska inte dagens barn få lära sig samma sak på hemkunskapen? Hur man gör en god soppa av grönsaker som har blivit lite mjuka, eller en pudding av gamla bullar. Det är inte svårt, och det kan till och med vara roligt.\n\nDet handlar inte bara om pengar, även om en vanlig familj skulle kunna spara flera tusen kronor om året. Det handlar om respekt för allt arbete som ligger bakom maten, och om respekt för vår jord.\n\nMin dotter har nu satt upp en lapp på kylskåpsdörren: ”Ät mig först!” Det är en bra början. Jag hoppas att fler gör som hon.\n\nTitta, lukta, smaka",
+     "image": {
+      "src": "kylskap.svg",
+      "alt": "En tidningssida med rubriken Insändare och ett kylskåp",
+      "size": "small"
+     },
+     "items": [
+      {
+       "id": "l17",
+       "type": "mcq",
+       "tags": [
+        "läs.detalj"
+       ],
+       "q": "Vad hände hemma hos skribentens dotter?",
+       "options": [
+        "Dottern ville slänga mat som fortfarande gick att äta.",
+        "Skribenten blev sjuk av en gammal yoghurt.",
+        "Dottern hade glömt att handla mat."
+       ],
+       "answer": 0,
+       "explain": "Dottern ville slänga yoghurten och annan mat för att datumet hade gått ut, men skribenten smakade: \"Den var helt fin.\"",
+       "explainEn": "The daughter wanted to throw away food past its date, but the yoghurt was fine."
+      },
+      {
+       "id": "l18",
+       "type": "mcq",
+       "tags": [
+        "läs.detalj"
+       ],
+       "q": "Vad betyder ”bäst före” enligt skribenten?",
+       "options": [
+        "Att maten blir farlig efter datumet.",
+        "Att maten är garanterat bra fram till datumet.",
+        "Att butiken måste slänga maten efter datumet."
+       ],
+       "answer": 1,
+       "explain": "\"Det betyder att företaget lovar att maten håller full kvalitet fram till det datumet.\" A är det hon säger att det INTE betyder: \"bäst före betyder inte farligt efter\".",
+       "explainEn": "It means the company promises full quality until that date. A is what she says it does NOT mean."
+      },
+      {
+       "id": "l19",
+       "type": "mcq",
+       "tags": [
+        "läs.slutsats"
+       ],
+       "q": "Vad säger skribenten om butikerna?",
+       "options": [
+        "De slänger mer mat än hushållen.",
+        "De får människor att köpa för mycket.",
+        "De borde sälja gammal mat billigare."
+       ],
+       "answer": 1,
+       "explain": "\"Butikerna lockar oss att köpa mer än vi behöver\" med erbjudanden som \"ta tre, betala för två\". A och C står inte i texten.",
+       "explainEn": "Shops tempt us to buy more than we need. A and C are not in the text."
+      },
+      {
+       "id": "l20",
+       "type": "mcq",
+       "tags": [
+        "läs.huvudtanke"
+       ],
+       "q": "Vilket alternativ passar som rubrik för texten från Titta, lukta, smaka?",
+       "options": [
+        "Mormors recept.",
+        "Billiga erbjudanden.",
+        "Mat är inte skräp."
+       ],
+       "answer": 2,
+       "explain": "Huvudtanken: vi slänger för mycket mat som går att äta, och vi måste lära oss att ta vara på den. A: mormor nämns bara som ett exempel. B är bara en detalj om butikerna.",
+       "explainEn": "Main idea: we throw away too much edible food. A and B are only details."
+      }
+     ]
+    },
+    {
+     "heading": "Text 2",
+     "headingEn": "Text 2",
+     "passage": "Från och med den 1 februari stannar buss 4 inte längre i Ekbacken. Trafikbolaget säger att bussen ska komma snabbare till centrum och att det är få resenärer som stiger på hos oss. Det kanske stämmer, men hur ska vi som inte har bil nu ta oss till vårdcentralen och affären? Närmaste hållplats ligger en kilometer bort, upp för en brant backe. För mig, som går med rollator, är det omöjligt på vintern. Jag har bott i Ekbacken i över trettio år, och många av oss som bor här är över sjuttio.\n\nJag begär inte att bussen ska gå var tionde minut. Men ett par turer på förmiddagen, när vi äldre behöver handla och gå till doktorn, skulle räcka långt. Lyssna på oss som bor här innan ni bestämmer!\n\nRollatorförare i Ekbacken",
+     "image": {
+      "src": "buss.svg",
+      "alt": "En busshållplats och en buss",
+      "size": "small"
+     },
+     "items": [
+      {
+       "id": "l21",
+       "type": "mcq",
+       "tags": [
+        "läs.slutsats"
+       ],
+       "q": "Rollatorförare i Ekbacken vill att…",
+       "options": [
+        "…buss 4 ska gå oftare än förut.",
+        "…bussen ska stanna i Ekbacken några gånger om dagen.",
+        "…trafikbolaget ska bygga en hållplats i backen."
+       ],
+       "answer": 1,
+       "explain": "\"Ett par turer på förmiddagen … skulle räcka långt.\" A är fel: \"Jag begär inte att bussen ska gå var tionde minut.\" C står inte i texten.",
+       "explainEn": "A couple of morning trips would be enough. She does not ask for more frequent buses."
+      },
+      {
+       "id": "l22",
+       "type": "mcq",
+       "tags": [
+        "läs.huvudtanke"
+       ],
+       "q": "Vilket alternativ passar som rubrik för texten från Rollatorförare i Ekbacken?",
+       "options": [
+        "Glöm inte oss.",
+        "Snabbare till centrum.",
+        "En brant backe."
+       ],
+       "answer": 0,
+       "explain": "Hon vill att trafikbolaget tänker på de äldre som bor i Ekbacken: \"Lyssna på oss som bor här.\" B är trafikbolagets argument. C är bara en detalj.",
+       "explainEn": "She wants the bus company to remember the people in Ekbacken. B is the company's argument; C is a detail."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "del4",
+   "title": "Läsförståelse Del 4",
+   "titleEn": "Reading Part 4",
+   "instructions": "Läs texten och svara på frågorna 23-30. Läs texten om bedrägerier. Var exakt i texten står det? I vilken mening? Numret står före meningen. Exempel: Många människor i Sverige blir lurade varje år. Mening: 1. Observera att du kanske inte hittar svaret till någon eller några uppgifter i texten. Exempel: Bedragarna ringer oftast på kvällen. Mening: 0. Frågorna är i kronologisk ordning.",
+   "instructionsEn": "Read the text and answer 23–30. In which sentence does it say this? Write the number, or 0 if it is not in the text. The questions are in chronological order.",
+   "parts": [
+    {
+     "heading": "Text",
+     "headingEn": "Text",
+     "passage": "Bedrägerier – så skyddar du dig\n\n(1)Varje år blir tiotusentals svenskar lurade av bedragare på telefon, i sms eller på internet. (2)Förr var det oftast äldre människor som drabbades, men i dag kan det hända vem som helst, även unga som är vana vid datorer. (3)Bedragarna är skickliga och använder ofta samma knep: de skapar stress, så att du inte hinner tänka efter.\n\n(4)Ett vanligt sätt är att någon ringer och säger att han arbetar på din bank. (5)Han berättar att någon just har försökt ta pengar från ditt konto och att du snabbt måste skydda dem. (6)Sedan ber han dig att logga in med ditt BankID för att ”stoppa” betalningen. (7)I själva verket är det du som godkänner att pengarna förs över till bedragaren. (8)Kom ihåg att en riktig bank aldrig ringer och ber dig att logga in eller lämna koder.\n\n(9)Ett annat knep är sms som ser ut att komma från ett paketföretag eller från Skatteverket. (10)I meddelandet står det att ett paket väntar på dig eller att du ska få pengar tillbaka på skatten. (11)För att få paketet eller pengarna ska du klicka på en länk och fylla i uppgifterna från ditt bankkort. (12)Länken leder till en falsk sida som kan se nästan exakt ut som den riktiga.\n\n(13)Många blir också lurade när de handlar på internet, till exempel på sidor där privatpersoner säljer begagnade saker. (14)En ny mobiltelefon som säljs för halva priset, eller en billig lägenhet som man kan hyra utan att titta på den först, är ofta för bra för att vara sann. (15)Betala aldrig i förskott till någon som du inte känner, särskilt inte med Swish. (16)En betalning med Swish går nämligen inte att ångra.\n\n(17)På senare år har det blivit vanligt med falska meddelanden från familjemedlemmar. (18)”Hej mamma, jag har tappat min telefon och har ett nytt nummer”, kan det stå. (19)Snart kommer en fråga om pengar till en räkning som måste betalas samma dag, och avsändaren skriver ofta att han inte kan prata just nu. (20)Ring alltid ditt barn på det gamla numret innan du gör något.\n\n(21)Vad ska man då göra om man ändå har blivit lurad? (22)Ring din bank direkt och be dem spärra ditt kort och ditt BankID, så att bedragaren inte kan använda dem igen. (23)Bankerna har öppet dygnet runt för spärrar. (24)Gör sedan en polisanmälan, antingen på telefon eller på polisens webbplats. (25)Det är viktigt att anmäla, även om det känns pinsamt. (26)Polisen kan sällan få tillbaka pengarna, men anmälningarna hjälper dem att hitta bedragarna.\n\n(27)Det bästa skyddet är att prata om bedrägerier med familj, vänner och grannar. (28)Många som har blivit lurade skäms och berättar inte för någon, inte ens för sina närmaste. (29)Men ju fler som känner till knepen, desto svårare blir det för bedragarna. (30)Om du känner dig osäker kan du alltid lägga på och själv ringa upp på ett nummer som du vet är rätt. (31)En riktig bank eller myndighet blir aldrig arg för det. (32)Den som har bråttom att få dina pengar är däremot nästan alltid en bedragare.",
+     "image": {
+      "src": "telefon.svg",
+      "alt": "En mobiltelefon och ett hänglås",
+      "size": "small"
+     },
+     "options": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32"
+     ],
+     "items": [
+      {
+       "id": "l23",
+       "type": "select",
+       "input": "number",
+       "tags": [
+        "läs.synonym",
+        "läs.del4"
+       ],
+       "q": "Bedragarna försöker få dig att handla snabbt.",
+       "answer": 3,
+       "explain": "Mening 3: de skapar stress, så att du inte hinner tänka efter.",
+       "explainEn": "Sentence 3: they create stress so you don't have time to think."
+      },
+      {
+       "id": "l24",
+       "type": "select",
+       "input": "number",
+       "tags": [
+        "läs.synonym",
+        "läs.del4"
+       ],
+       "q": "Den som ringer säger att dina pengar är i fara.",
+       "answer": 5,
+       "explain": "Mening 5: han berättar att någon har försökt ta pengar från ditt konto. Mening 4 säger bara att han påstår att han arbetar på banken.",
+       "explainEn": "Sentence 5: he says someone tried to take money from your account. Sentence 4 only says he claims to work at the bank."
+      },
+      {
+       "id": "l25",
+       "type": "select",
+       "input": "number",
+       "tags": [
+        "läs.synonym",
+        "läs.del4"
+       ],
+       "q": "Ett sms kan lova att du ska få tillbaka pengar från staten.",
+       "answer": 10,
+       "explain": "Mening 10: du ska \"få pengar tillbaka på skatten\". Skatteverket nämns i mening 9, men där står inget om pengar.",
+       "explainEn": "Sentence 10: money back on your taxes. Sentence 9 mentions the tax agency but not money."
+      },
+      {
+       "id": "l26",
+       "type": "select",
+       "input": "number",
+       "tags": [
+        "läs.synonym",
+        "läs.del4"
+       ],
+       "q": "Det kan vara svårt att se skillnad på en falsk webbsida och en äkta.",
+       "answer": 12,
+       "explain": "Mening 12: den falska sidan \"kan se nästan exakt ut som den riktiga\".",
+       "explainEn": "Sentence 12: the fake page can look almost exactly like the real one."
+      },
+      {
+       "id": "l27",
+       "type": "select",
+       "input": "number",
+       "tags": [
+        "läs.synonym",
+        "läs.del4"
+       ],
+       "q": "Den som har betalat med Swish kan inte få tillbaka pengarna.",
+       "answer": 16,
+       "explain": "Mening 16: en betalning med Swish \"går inte att ångra\". Mening 15 säger bara att man inte ska betala i förskott.",
+       "explainEn": "Sentence 16: a Swish payment cannot be undone."
+      },
+      {
+       "id": "l28",
+       "type": "select",
+       "input": "number",
+       "tags": [
+        "läs.synonym",
+        "läs.del4",
+        "läs.mening-0"
+       ],
+       "q": "Bedragarna låtsas ofta vara barnbarn som ringer från utlandet.",
+       "answer": 0,
+       "explain": "0. Mening 17–19 handlar om falska meddelanden från familjemedlemmar (\"Hej mamma\"), men inte om barnbarn eller om utlandet.",
+       "explainEn": "0. Sentences 17–19 are about fake messages from family ('Hi mum'), not grandchildren abroad."
+      },
+      {
+       "id": "l29",
+       "type": "select",
+       "input": "number",
+       "tags": [
+        "läs.synonym",
+        "läs.del4"
+       ],
+       "q": "Man kan anmäla ett bedrägeri utan att besöka en polisstation.",
+       "answer": 24,
+       "explain": "Mening 24: man kan göra en polisanmälan på telefon eller på polisens webbplats.",
+       "explainEn": "Sentence 24: you can report by phone or on the police website."
+      },
+      {
+       "id": "l30",
+       "type": "select",
+       "input": "number",
+       "tags": [
+        "läs.synonym",
+        "läs.del4",
+        "läs.mening-0"
+       ],
+       "q": "Bankerna betalar ofta tillbaka pengarna till den som har blivit lurad.",
+       "answer": 0,
+       "explain": "0. Texten säger att man ska be banken spärra kortet (22) och att polisen sällan kan få tillbaka pengarna (26), men inget om att bankerna betalar tillbaka.",
+       "explainEn": "0. The text says to block your card and that police rarely recover money, nothing about banks refunding."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
