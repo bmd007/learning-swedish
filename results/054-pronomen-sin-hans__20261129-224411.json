@@ -1,0 +1,319 @@
+{
+  "lessonId": "054-pronomen-sin-hans",
+  "attemptId": "2026-11-24T19-13-29-335Z",
+  "final": true,
+  "mode": "practice",
+  "startedAt": "2026-11-24T19:13:31.765Z",
+  "finishedAt": "2026-11-29T21:44:11.291Z",
+  "durationMin": 7351,
+  "currentSection": null,
+  "sectionMinutes": {
+    "ide": 22,
+    "fraser": 3.4,
+    "vems": 0.8,
+    "ordning": 1.2,
+    "lyssna": 3,
+    "sammanfattning": 0.2
+  },
+  "audioPlays": {
+    "d1": 2
+  },
+  "firstTry": {
+    "g5": true,
+    "g6": false,
+    "g7": true,
+    "g8": true,
+    "g9": false,
+    "g10": true,
+    "m1": true,
+    "m2": true,
+    "m3": true,
+    "m4": true,
+    "l1": true,
+    "l2": true,
+    "l3": true
+  },
+  "flags": [],
+  "score": {
+    "fraser": {
+      "correct": 10,
+      "total": 10
+    },
+    "vems": {
+      "correct": 4,
+      "total": 4
+    },
+    "ordning": {
+      "correct": 3,
+      "total": 3
+    },
+    "lyssna": {
+      "correct": 3,
+      "total": 3
+    }
+  },
+  "items": [
+    {
+      "id": "g1",
+      "section": "fraser",
+      "type": "gap",
+      "tags": [
+        "pronomen.sin",
+        "pronomen.possessiv"
+      ],
+      "prompt": "Erik tar ___ bil till jobbet varje dag.",
+      "given": "sin",
+      "expected": "sin",
+      "correct": true
+    },
+    {
+      "id": "g2",
+      "section": "fraser",
+      "type": "gap",
+      "tags": [
+        "pronomen.sin",
+        "pronomen.possessiv"
+      ],
+      "prompt": "Anna älskar ___ jobb.",
+      "given": "sitt",
+      "expected": "sitt",
+      "correct": true
+    },
+    {
+      "id": "g3",
+      "section": "fraser",
+      "type": "gap",
+      "tags": [
+        "pronomen.sin",
+        "pronomen.possessiv"
+      ],
+      "prompt": "Barnen leker med ___ kompisar.",
+      "given": "sina",
+      "expected": "sina",
+      "correct": true
+    },
+    {
+      "id": "g4",
+      "section": "fraser",
+      "type": "gap",
+      "tags": [
+        "pronomen.sin",
+        "pronomen.possessiv"
+      ],
+      "prompt": "Jag tar ___ cykel till skolan.",
+      "given": "min",
+      "expected": "min",
+      "correct": true
+    },
+    {
+      "id": "g5",
+      "section": "fraser",
+      "type": "gap",
+      "tags": [
+        "pronomen.sin",
+        "pronomen.possessiv"
+      ],
+      "prompt": "Erik hälsar på Lisa. Han träffar också ___ syster.",
+      "given": "hennes",
+      "expected": "hennes",
+      "correct": true
+    },
+    {
+      "id": "g6",
+      "section": "fraser",
+      "type": "gap",
+      "tags": [
+        "pronomen.sin",
+        "pronomen.possessiv"
+      ],
+      "prompt": "Ali och ___ fru bor i Göteborg.",
+      "given": "hans",
+      "expected": "hans",
+      "correct": true
+    },
+    {
+      "id": "g7",
+      "section": "fraser",
+      "type": "gap",
+      "tags": [
+        "pronomen.sin",
+        "pronomen.possessiv"
+      ],
+      "prompt": "Erik säger att han älskar ___ fru.",
+      "given": "sin",
+      "expected": "sin",
+      "correct": true
+    },
+    {
+      "id": "g8",
+      "section": "fraser",
+      "type": "gap",
+      "tags": [
+        "pronomen.sin",
+        "pronomen.possessiv"
+      ],
+      "prompt": "Erik säger att ___ fru är sjuk.",
+      "given": "hans",
+      "expected": "hans",
+      "correct": true
+    },
+    {
+      "id": "g9",
+      "section": "fraser",
+      "type": "gap",
+      "tags": [
+        "pronomen.sin",
+        "pronomen.possessiv"
+      ],
+      "prompt": "Mina grannar älskar ___ nya hus.",
+      "given": "sitt",
+      "expected": "sitt",
+      "correct": true
+    },
+    {
+      "id": "g10",
+      "section": "fraser",
+      "type": "gap",
+      "tags": [
+        "pronomen.sin",
+        "pronomen.possessiv"
+      ],
+      "prompt": "Vi hälsar på grannarna. Vi tycker mycket om ___ hund.",
+      "given": "deras",
+      "expected": "deras",
+      "correct": true
+    },
+    {
+      "id": "m1",
+      "section": "vems",
+      "type": "mcq",
+      "tags": [
+        "pronomen.sin",
+        "pronomen.possessiv"
+      ],
+      "prompt": "Anna ringer hennes mamma. Vems mamma ringer hon?",
+      "given": "En annan kvinnas mamma",
+      "expected": "En annan kvinnas mamma",
+      "correct": true
+    },
+    {
+      "id": "m2",
+      "section": "vems",
+      "type": "mcq",
+      "tags": [
+        "pronomen.sin",
+        "pronomen.possessiv"
+      ],
+      "prompt": "Erik tvättar sin bil. Vems bil är det?",
+      "given": "Eriks bil",
+      "expected": "Eriks bil",
+      "correct": true
+    },
+    {
+      "id": "m3",
+      "section": "vems",
+      "type": "mcq",
+      "tags": [
+        "pronomen.sin",
+        "pronomen.possessiv"
+      ],
+      "prompt": "Kalle och Eva bjuder deras vänner på middag. Vems vänner?",
+      "given": "Andras vänner, inte Kalles och Evas egna",
+      "expected": "Andras vänner, inte Kalles och Evas egna",
+      "correct": true
+    },
+    {
+      "id": "m4",
+      "section": "vems",
+      "type": "mcq",
+      "tags": [
+        "pronomen.sin",
+        "pronomen.possessiv"
+      ],
+      "prompt": "Vilken mening är fel?",
+      "given": "Sin bil är röd.",
+      "expected": "Sin bil är röd.",
+      "correct": true
+    },
+    {
+      "id": "o1",
+      "section": "ordning",
+      "type": "order",
+      "tags": [
+        "pronomen.sin",
+        "pronomen.possessiv"
+      ],
+      "prompt": "Sätt orden i rätt ordning.",
+      "given": "Erik tar sin cykel till jobbet",
+      "expected": "Erik tar sin cykel till jobbet",
+      "correct": true
+    },
+    {
+      "id": "o2",
+      "section": "ordning",
+      "type": "order",
+      "tags": [
+        "pronomen.sin",
+        "pronomen.possessiv"
+      ],
+      "prompt": "Sätt orden i rätt ordning.",
+      "given": "Anna säger att hennes man är sjuk",
+      "expected": "Anna säger att hennes man är sjuk",
+      "correct": true
+    },
+    {
+      "id": "o3",
+      "section": "ordning",
+      "type": "order",
+      "tags": [
+        "pronomen.sin",
+        "pronomen.possessiv"
+      ],
+      "prompt": "Sätt orden i rätt ordning.",
+      "given": "De bjuder sina grannar på middag",
+      "expected": "De bjuder sina grannar på middag",
+      "correct": true
+    },
+    {
+      "id": "l1",
+      "section": "lyssna",
+      "type": "mcq",
+      "tags": [
+        "hör.detalj",
+        "pronomen.sin"
+      ],
+      "prompt": "Varför lånade Johan Alis cykel?",
+      "given": "Johans egen cykel var trasig.",
+      "expected": "Johans egen cykel var trasig.",
+      "correct": true
+    },
+    {
+      "id": "l2",
+      "section": "lyssna",
+      "type": "mcq",
+      "tags": [
+        "pronomen.sin",
+        "pronomen.possessiv"
+      ],
+      "prompt": "Vilka nycklar tappade Johan?",
+      "given": "Sina egna nycklar",
+      "expected": "Sina egna nycklar",
+      "correct": true
+    },
+    {
+      "id": "l3",
+      "section": "lyssna",
+      "type": "mcq",
+      "tags": [
+        "hör.detalj",
+        "pronomen.sin"
+      ],
+      "prompt": "Var åt Ali och Johan middag?",
+      "given": "Hos Johan",
+      "expected": "Hos Johan",
+      "correct": true
+    }
+  ],
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+  "savedAt": "2026-11-29T22:44:11"
+}

@@ -1,0 +1,106 @@
+{
+  "lessonId": "035-modellsvar-amne-resor",
+  "attemptId": "2026-11-30T14-25-33-529Z",
+  "final": true,
+  "mode": "practice",
+  "startedAt": "2026-11-30T14:25:34.415Z",
+  "finishedAt": "2026-11-30T14:32:21.285Z",
+  "durationMin": 7,
+  "currentSection": null,
+  "sectionMinutes": {
+    "lyssna": 2.8,
+    "nu-du": 4
+  },
+  "audioPlays": {
+    "res1": 2,
+    "res2": 1,
+    "res-sa": 2
+  },
+  "firstTry": {
+    "res-q1": true,
+    "res-q2": true,
+    "res-q3": true,
+    "res-q4": false
+  },
+  "flags": [],
+  "score": {
+    "lyssna": {
+      "correct": 4,
+      "total": 4
+    }
+  },
+  "items": [
+    {
+      "id": "res-q1",
+      "section": "lyssna",
+      "type": "mcq",
+      "tags": [
+        "tal.berätta",
+        "hör.detalj"
+      ],
+      "prompt": "Vilket exempel från sitt eget liv ger Carlos?",
+      "given": "Han åkte till Spanien förra året med familjen",
+      "expected": "Han åkte till Spanien förra året med familjen",
+      "correct": true
+    },
+    {
+      "id": "res-q2",
+      "section": "lyssna",
+      "type": "gap",
+      "tags": [
+        "adjektiv.komparation",
+        "tal.berätta"
+      ],
+      "prompt": "Vädret var mycket ___ än här.",
+      "given": "varmare",
+      "expected": "varmare",
+      "correct": true
+    },
+    {
+      "id": "res-q3",
+      "section": "lyssna",
+      "type": "mcq",
+      "tags": [
+        "tal.argumentera",
+        "hör.detalj"
+      ],
+      "prompt": "Varför stannar Jelena helst i Sverige?",
+      "given": "En utlandsresa blir för dyr med fyra barn",
+      "expected": "En utlandsresa blir för dyr med fyra barn",
+      "correct": true
+    },
+    {
+      "id": "res-q4",
+      "section": "lyssna",
+      "type": "gap",
+      "tags": [
+        "verb.preteritum",
+        "tal.berätta"
+      ],
+      "prompt": "I somras ___ vi en stuga vid en sjö.",
+      "given": "hyrde",
+      "expected": "hyrde",
+      "correct": true
+    },
+    {
+      "id": "res-s",
+      "section": "nu-du",
+      "type": "speak",
+      "tags": [
+        "tal.argumentera",
+        "tal.interaktion",
+        "tal.fraser"
+      ],
+      "prompt": "Del 3 – Resor och semester",
+      "given": {
+        "recording": "035-modellsvar-amne-resor__res-s__20261130-153217.webm",
+        "transcript": "Jag tycker att det beror på  var man vill ju att resa  om man resa till  en bord till destination  man måste ha  man måste åka om man måste flicka  men  om man  resa  till resa inom land kanske man bara okej Tok  alltså men jag förstår om man säger flyg är inte miljövän  eftersom  flyg  can  vara  jag  men jag förstår om man säger flygar inte miljövän  jag bara  använda  flyg som min  resursat om jag  reser till  utomland  jag  Vad tycker du om  tåg  som  är en söt or a resa inom land to can bara dit  kan du har du  och har du åkt tåg  som var dyrt",
+        "seconds": 174
+      },
+      "expected": null,
+      "correct": null
+    }
+  ],
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+  "savedAt": "2026-11-30T15:32:21"
+}

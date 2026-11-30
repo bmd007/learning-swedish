@@ -84,3 +84,5 @@ Format: `tag` – count wrong / count seen – examples (lesson id)
 - `läs.matcha` (068 del 2) – same salient-word trap again: q11 *kafé* → A (weekends + summer only; she studies weekends, wants long-term), q14 *matematik* → D (teenagers, afternoons vs vuxna, en kväll). 3rd + 4th+5th miss of this type (070: 3). Only 6.6 min on Del 2, 19 min left over.
 - `läs.huvudtanke` (068 q20) – chose *Kortare arbetsdagar*, text says *längre, inte kortare*; main idea = loneliness.
 - `läs.mening-0` (068) – 8/8 Del 4 incl. both zeros. Fixed for now.
+- `ordföljd.bisats` (035 speak) – *om man säger flyg är inte miljövänligt* (att flyg inte är) – 3rd time (046, 064). `ordföljd.inversion` *Om man reser…, man måste flyga* (måste man). `verb.modal` *vill att resa* (vill resa; 034 too). `ord.val` miljövän, utomland, reserar.
+- `pronomen.possessiv` (054 first try) – *sin* in subject (Ali och sin fru), *sitt* with plural owner. Final 20/20.

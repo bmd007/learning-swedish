@@ -490,3 +490,7 @@
 - 069 las-del2-villkor (practice, Del 2 condition checks): keys checked, correct.
 - Paper sets ready: 073 (reading, untaken), 059 (listening, untaken, 29.7 min track). 068 also printable.
 - **Next step:** learner reviews 073 + 059 on paper → then 2 more of each.
+
+## 2026-11-30 – Graded 035 (speak pass A2, listening 4/4) and 054 (20/20)
+- 035 Del 3 resor: all parts there but long pauses, one unclear stretch; word order after att/om (3rd time), vill att.
+- Paper exams in progress: 4 agents writing 074–077 (reading) and 078–081 (listening); audio queued after.
