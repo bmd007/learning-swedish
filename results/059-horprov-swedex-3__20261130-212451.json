@@ -1,0 +1,439 @@
+{
+  "lessonId": "059-horprov-swedex-3",
+  "attemptId": "2026-11-30T20-21-01-826Z",
+  "final": true,
+  "mode": "paper",
+  "paperTest": {
+    "startedAt": 1796068239510
+  },
+  "startedAt": "2026-11-30T20:21:03.367Z",
+  "finishedAt": "2026-11-30T20:24:51.050Z",
+  "durationMin": 4,
+  "currentSection": null,
+  "sectionMinutes": {
+    "del1": 0.6,
+    "del2": 1.4,
+    "del3": 0.9,
+    "del4": 0.4,
+    "del5": 0.6
+  },
+  "audioPlays": {},
+  "firstTry": {},
+  "flags": [
+    "q4",
+    "q9",
+    "q11",
+    "q14",
+    "q15",
+    "q16",
+    "q17",
+    "q23",
+    "q25",
+    "q29",
+    "q30"
+  ],
+  "score": {
+    "del1": {
+      "correct": 6,
+      "total": 6
+    },
+    "del2": {
+      "correct": 6,
+      "total": 6
+    },
+    "del3": {
+      "correct": 3,
+      "total": 6
+    },
+    "del4": {
+      "correct": 4,
+      "total": 4
+    },
+    "del5": {
+      "correct": 7,
+      "total": 8
+    }
+  },
+  "items": [
+    {
+      "id": "q1",
+      "section": "del1",
+      "type": "mcq",
+      "tags": [
+        "hör.tid"
+      ],
+      "prompt": "När har Elin sin nya tid?",
+      "given": "Torsdag klockan kvart över två",
+      "expected": "Torsdag klockan kvart över två",
+      "correct": true
+    },
+    {
+      "id": "q2",
+      "section": "del1",
+      "type": "mcq",
+      "tags": [
+        "hör.detalj"
+      ],
+      "prompt": "Vad ska Noa ha med sig?",
+      "given": "Regnkläder och matsäck",
+      "expected": "Regnkläder och matsäck",
+      "correct": true
+    },
+    {
+      "id": "q3",
+      "section": "del1",
+      "type": "mcq",
+      "tags": [
+        "hör.siffror"
+      ],
+      "prompt": "Hur gammal blir mormor?",
+      "given": "Sjuttiofem år",
+      "expected": "Sjuttiofem år",
+      "correct": true
+    },
+    {
+      "id": "q4",
+      "section": "del1",
+      "type": "mcq",
+      "tags": [
+        "hör.tid"
+      ],
+      "prompt": "När stängs vattnet av?",
+      "given": "Onsdag om två veckor",
+      "expected": "Onsdag om två veckor",
+      "correct": true
+    },
+    {
+      "id": "q5",
+      "section": "del1",
+      "type": "mcq",
+      "tags": [
+        "hör.siffror"
+      ],
+      "prompt": "Vad kostar reparationen?",
+      "given": "650 kronor",
+      "expected": "650 kronor",
+      "correct": true
+    },
+    {
+      "id": "q6",
+      "section": "del1",
+      "type": "mcq",
+      "tags": [
+        "hör.detalj"
+      ],
+      "prompt": "Var ska de träffas?",
+      "given": "Vid fontänen på torget",
+      "expected": "Vid fontänen på torget",
+      "correct": true
+    },
+    {
+      "id": "q7",
+      "section": "del2",
+      "type": "short",
+      "tags": [
+        "hör.tid",
+        "hör.kortsvar"
+      ],
+      "prompt": "Vilken dag åker Britt?",
+      "given": "lördag",
+      "expected": "lördag",
+      "correct": true,
+      "teacherCheck": true
+    },
+    {
+      "id": "q8",
+      "section": "del2",
+      "type": "short",
+      "tags": [
+        "hör.detalj",
+        "hör.kortsvar"
+      ],
+      "prompt": "Varför är det kö?",
+      "given": "lastbil fel på E4",
+      "expected": "lastbil",
+      "correct": true,
+      "teacherCheck": true
+    },
+    {
+      "id": "q9",
+      "section": "del2",
+      "type": "short",
+      "tags": [
+        "hör.detalj",
+        "hör.kortsvar"
+      ],
+      "prompt": "I vilken sal är mötet?",
+      "given": "orion och vega",
+      "expected": "vega",
+      "correct": true,
+      "teacherCheck": true
+    },
+    {
+      "id": "q10",
+      "section": "del2",
+      "type": "short",
+      "tags": [
+        "hör.siffror",
+        "hör.kortsvar"
+      ],
+      "prompt": "Hur många grader blir det i Stockholm i morgon?",
+      "given": "9 grader",
+      "expected": "9",
+      "correct": true,
+      "teacherCheck": true
+    },
+    {
+      "id": "q11",
+      "section": "del2",
+      "type": "short",
+      "tags": [
+        "hör.detalj",
+        "hör.kortsvar"
+      ],
+      "prompt": "Vilka kommer in gratis på lördag?",
+      "given": "barn till 12 år och pentionar",
+      "expected": "barn",
+      "correct": true,
+      "teacherCheck": true
+    },
+    {
+      "id": "q12",
+      "section": "del2",
+      "type": "short",
+      "tags": [
+        "hör.detalj",
+        "hör.kortsvar"
+      ],
+      "prompt": "Hur länge är simhallen stängd?",
+      "given": "3 veckor",
+      "expected": "tre veckor",
+      "correct": true,
+      "teacherCheck": true
+    },
+    {
+      "id": "q13",
+      "section": "del3",
+      "type": "short",
+      "tags": [
+        "hör.tid"
+      ],
+      "prompt": "När ska loppisen vara?",
+      "given": "om två veckor lördag",
+      "expected": "om två veckor",
+      "correct": true,
+      "teacherCheck": true
+    },
+    {
+      "id": "q14",
+      "section": "del3",
+      "type": "short",
+      "tags": [
+        "hör.detalj"
+      ],
+      "prompt": "Var ska de ställa borden?",
+      "given": "gras",
+      "expected": "gräsmatta",
+      "correct": false,
+      "teacherCheck": true
+    },
+    {
+      "id": "q15",
+      "section": "del3",
+      "type": "short",
+      "tags": [
+        "hör.siffror"
+      ],
+      "prompt": "Hur många hushåll vill vara med?",
+      "given": "12",
+      "expected": "12",
+      "correct": true,
+      "teacherCheck": true
+    },
+    {
+      "id": "q16",
+      "section": "del3",
+      "type": "short",
+      "tags": [
+        "hör.detalj"
+      ],
+      "prompt": "Vad ska Ola göra på sitt jobb?",
+      "given": "skrive utan jobbet",
+      "expected": "skriva ut",
+      "correct": false,
+      "teacherCheck": true
+    },
+    {
+      "id": "q17",
+      "section": "del3",
+      "type": "short",
+      "tags": [
+        "hör.siffror"
+      ],
+      "prompt": "Vad ska varje hushåll betala för sitt bord?",
+      "given": "20 kronor",
+      "expected": "25",
+      "correct": false,
+      "teacherCheck": true
+    },
+    {
+      "id": "q18",
+      "section": "del3",
+      "type": "short",
+      "tags": [
+        "hör.tid"
+      ],
+      "prompt": "Vilken tid ska de börja ställa upp?",
+      "given": "8:30",
+      "expected": "halv nio",
+      "correct": true,
+      "teacherCheck": true
+    },
+    {
+      "id": "q19",
+      "section": "del4",
+      "type": "select",
+      "tags": [
+        "hör.matcha"
+      ],
+      "prompt": "Vilken rubrik passar inslag 1?",
+      "given": "D. Skolan testar: eleverna lämnar in mobilen på morgonen",
+      "expected": "D. Skolan testar: eleverna lämnar in mobilen på morgonen",
+      "correct": true
+    },
+    {
+      "id": "q20",
+      "section": "del4",
+      "type": "select",
+      "tags": [
+        "hör.matcha"
+      ],
+      "prompt": "Vilken rubrik passar inslag 2?",
+      "given": "F. Natten till tisdag: brand i lager utan personskador",
+      "expected": "F. Natten till tisdag: brand i lager utan personskador",
+      "correct": true
+    },
+    {
+      "id": "q21",
+      "section": "del4",
+      "type": "select",
+      "tags": [
+        "hör.matcha"
+      ],
+      "prompt": "Vilken rubrik passar inslag 3?",
+      "given": "A. Pensionär tog körkort vid 86 års ålder",
+      "expected": "A. Pensionär tog körkort vid 86 års ålder",
+      "correct": true
+    },
+    {
+      "id": "q22",
+      "section": "del4",
+      "type": "select",
+      "tags": [
+        "hör.matcha"
+      ],
+      "prompt": "Vilken rubrik passar inslag 4?",
+      "given": "E. Verktyg kan lånas gratis på stadsbiblioteket",
+      "expected": "E. Verktyg kan lånas gratis på stadsbiblioteket",
+      "correct": true
+    },
+    {
+      "id": "q23",
+      "section": "del5",
+      "type": "mcq",
+      "tags": [
+        "hör.detalj"
+      ],
+      "prompt": "Lisbeths femtioårsfest blev billig.",
+      "given": "Fel",
+      "expected": "Fel",
+      "correct": true
+    },
+    {
+      "id": "q24",
+      "section": "del5",
+      "type": "mcq",
+      "tags": [
+        "hör.detalj"
+      ],
+      "prompt": "Lisbeth skulle vilja ha en liten middag.",
+      "given": "Rätt",
+      "expected": "Rätt",
+      "correct": true
+    },
+    {
+      "id": "q25",
+      "section": "del5",
+      "type": "mcq",
+      "tags": [
+        "hör.detalj"
+      ],
+      "prompt": "Jonas vill fira med sin familj utomlands.",
+      "given": "Rätt",
+      "expected": "Rätt",
+      "correct": true
+    },
+    {
+      "id": "q26",
+      "section": "del5",
+      "type": "mcq",
+      "tags": [
+        "hör.detalj"
+      ],
+      "prompt": "Jonas fru vill åka till Thailand.",
+      "given": "Rätt",
+      "expected": "Fel",
+      "correct": false
+    },
+    {
+      "id": "q27",
+      "section": "del5",
+      "type": "mcq",
+      "tags": [
+        "hör.detalj"
+      ],
+      "prompt": "Elin vill planera sin fest själv.",
+      "given": "Fel",
+      "expected": "Fel",
+      "correct": true
+    },
+    {
+      "id": "q28",
+      "section": "del5",
+      "type": "mcq",
+      "tags": [
+        "hör.detalj"
+      ],
+      "prompt": "Elin vill ha tårta på festen.",
+      "given": "Fel",
+      "expected": "Fel",
+      "correct": true
+    },
+    {
+      "id": "q29",
+      "section": "del5",
+      "type": "mcq",
+      "tags": [
+        "hör.detalj"
+      ],
+      "prompt": "Stig firade sin femtioårsdag i fjällen.",
+      "given": "Rätt",
+      "expected": "Rätt",
+      "correct": true
+    },
+    {
+      "id": "q30",
+      "section": "del5",
+      "type": "mcq",
+      "tags": [
+        "hör.detalj"
+      ],
+      "prompt": "Stig skulle vilja fira på samma sätt igen.",
+      "given": "Rätt",
+      "expected": "Rätt",
+      "correct": true
+    }
+  ],
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+  "savedAt": "2026-11-30T21:24:51"
+}

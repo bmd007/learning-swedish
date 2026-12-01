@@ -86,3 +86,7 @@ Format: `tag` – count wrong / count seen – examples (lesson id)
 - `läs.mening-0` (068) – 8/8 Del 4 incl. both zeros. Fixed for now.
 - `ordföljd.bisats` (035 speak) – *om man säger flyg är inte miljövänligt* (att flyg inte är) – 3rd time (046, 064). `ordföljd.inversion` *Om man reser…, man måste flyga* (måste man). `verb.modal` *vill att resa* (vill resa; 034 too). `ord.val` miljövän, utomland, reserar.
 - `pronomen.possessiv` (054 first try) – *sin* in subject (Ali och sin fru), *sitt* with plural owner. Final 20/20.
+- `hör.kortsvar` (059 paper) – wrote two answers / an extra wrong fact: q9 *orion och vega* (Vega), q11 *barn … och pensionärer* (pensionärer only Sunday). One answer only.
+- `hör.siffror` (059 q17) – *tjugofem* → 20 (second half of the number lost again, like 1480/1804).
+- `hör.detalj` (059 q26) – *Min fru vill hellre ha fest hemma* → chose that the wife wants Thailand. *hellre* = wants something different. q16 *skriva ut* → *utan*.
+- `ordföljd.inversion` (031 speak) – *Om du är pensionär, du får* (får du) – after om-clause, 3rd time (035). `ordföljd.fråga` *eller du också måste* (måste du). Right: *eftersom jag inte kan*, *Så måste jag*. `ord.val` *en simhallen heter* (som heter).

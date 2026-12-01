@@ -510,3 +510,8 @@
 - Rebuilt 059, 078–081 + examiner lines + paper tracks (29.0 / 28.4 / 28.7 / 29.5 / 28.2 min). check_tts all ok.
   Lessons in the app get checked the next time their audio is built.
 - Next step: grade paper results when they come in; 036 oral mock; 071/072 dress rehearsal before 2026-12-04.
+
+## 2026-12-01 – Graded 059 paper listening (25/30, B1) and 031 (speak pass)
+- 059: 6/6, 4/6, 4/6, 4/4, 7/8. App said 26; by hand: q9 (two rooms) and q11 (extra wrong fact) wrong, q14 *gras* accepted, q16 *skrive utan* wrong. Best listening mock so far.
+- 031 draft (practice, speak done): listening 3/4 (*menar du att*); speak all 3 questions, B1 for the task. Inversion after om-clause (3rd time), question order.
+- **Next step:** more paper mocks (078–081 listening, 073–077 reading); 036 oral mock; 071/072 dress rehearsal before 2026-12-04.

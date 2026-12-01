@@ -1,0 +1,100 @@
+{
+  "lessonId": "031-modellsvar-annons-svara",
+  "attemptId": "2026-12-01T11-54-43-403Z",
+  "final": true,
+  "mode": "practice",
+  "startedAt": "2026-12-01T11:54:44.828Z",
+  "finishedAt": "2026-12-01T12:07:17.892Z",
+  "durationMin": 13,
+  "currentSection": null,
+  "sectionMinutes": {
+    "lyssna": 6.6,
+    "nu-du": 5.9
+  },
+  "audioPlays": {
+    "a1": 2,
+    "a2": 1,
+    "e1": 1
+  },
+  "firstTry": {
+    "q1": false,
+    "q4": true
+  },
+  "flags": [],
+  "score": {
+    "lyssna": {
+      "correct": 3,
+      "total": 4
+    }
+  },
+  "items": [
+    {
+      "id": "q1",
+      "section": "lyssna",
+      "type": "mcq",
+      "tags": [
+        "tal.interaktion"
+      ],
+      "prompt": "Testledaren säger: 'Och om jag går med min man?' Vad gör Marcos först?",
+      "given": "Han frågar för att förstå frågan.",
+      "expected": "Han frågar för att förstå frågan.",
+      "correct": true
+    },
+    {
+      "id": "q2",
+      "section": "lyssna",
+      "type": "gap",
+      "tags": [
+        "ordföljd.bisats",
+        "tal.fraser"
+      ],
+      "prompt": "Menar du ___ ni båda går kursen?",
+      "given": "ska",
+      "expected": "att",
+      "correct": false
+    },
+    {
+      "id": "q3",
+      "section": "lyssna",
+      "type": "gap",
+      "tags": [
+        "tal.fraser"
+      ],
+      "prompt": "Eh … får jag ___ en gång till?",
+      "given": "titta",
+      "expected": "titta",
+      "correct": true
+    },
+    {
+      "id": "q4",
+      "section": "lyssna",
+      "type": "mcq",
+      "tags": [
+        "hör.siffror"
+      ],
+      "prompt": "Hur mycket betalar familjen tillsammans (2 vuxna + 1 barn)?",
+      "given": "Tusen sjuhundrafyrtio kronor",
+      "expected": "Tusen sjuhundrafyrtio kronor",
+      "correct": true
+    },
+    {
+      "id": "s1",
+      "section": "nu-du",
+      "type": "speak",
+      "tags": [
+        "tal.interaktion",
+        "tal.annons"
+      ],
+      "prompt": "Del 2 A – Nu du: läs annonsen i 30 sekunder. Lyssna på testledaren och svara på de tre frågorna.",
+      "given": {
+        "recording": "031-modellsvar-annons-svara__s1__20261201-130637.webm",
+        "transcript": "Ja annonsen är om en simhallen heter Delfinen i Uppsala de har en simma skola  kursen börjar  den 8 februari  from Ekevallen from 19 till 20  Det kostar det kostar ett kostar 1200 kr per person men bara  Max 8 personer kan vara i klubben  om du är  pensionär du får 200 kr som rabatt  jag ska  ta den kursen eftersom jag kan inte simma  så måste jag lära mig  Kan du simma eller Du också måste lära dig",
+        "seconds": 96
+      },
+      "expected": null,
+      "correct": null
+    }
+  ],
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+  "savedAt": "2026-12-01T13:07:17"
+}
