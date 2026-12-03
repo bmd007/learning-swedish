@@ -1,0 +1,172 @@
+{
+  "lessonId": "083-tala-fragor-fran-tips",
+  "attemptId": "2026-12-03T12-12-46-783Z",
+  "final": true,
+  "mode": "practice",
+  "startedAt": "2026-12-03T15:03:05.484Z",
+  "finishedAt": "2026-12-03T15:06:08.899Z",
+  "durationMin": 3,
+  "currentSection": null,
+  "sectionMinutes": {
+    "monster": 0.6,
+    "ova": 1.1,
+    "nu-du": 1.3
+  },
+  "audioPlays": {
+    "m1": 3,
+    "e1": 1
+  },
+  "firstTry": {
+    "q1": true,
+    "q2": true,
+    "q3": true,
+    "q4": true,
+    "q7": false,
+    "q9": true
+  },
+  "flags": [],
+  "score": {
+    "ova": {
+      "correct": 9,
+      "total": 9
+    }
+  },
+  "items": [
+    {
+      "id": "q1",
+      "section": "ova",
+      "type": "mcq",
+      "tags": [
+        "tal.annons.fråga",
+        "ordföljd.fråga"
+      ],
+      "prompt": "Tips: parkering?",
+      "given": "Finns det parkering?",
+      "expected": "Finns det parkering?",
+      "correct": true
+    },
+    {
+      "id": "q2",
+      "section": "ova",
+      "type": "mcq",
+      "tags": [
+        "tal.annons.fråga",
+        "ordföljd.fråga"
+      ],
+      "prompt": "Tips: pris, barn?",
+      "given": "Vad kostar det för barn?",
+      "expected": "Vad kostar det för barn?",
+      "correct": true
+    },
+    {
+      "id": "q3",
+      "section": "ova",
+      "type": "mcq",
+      "tags": [
+        "tal.annons.fråga",
+        "ordföljd.fråga"
+      ],
+      "prompt": "Tips: lunch?",
+      "given": "Ingår lunch i priset?",
+      "expected": "Ingår lunch i priset?",
+      "correct": true
+    },
+    {
+      "id": "q4",
+      "section": "ova",
+      "type": "mcq",
+      "tags": [
+        "tal.annons.fråga",
+        "ordföljd.fråga"
+      ],
+      "prompt": "Tips: boka?",
+      "given": "Hur bokar man?",
+      "expected": "Hur bokar man?",
+      "correct": true
+    },
+    {
+      "id": "q5",
+      "section": "ova",
+      "type": "order",
+      "tags": [
+        "tal.annons.fråga",
+        "ordföljd.fråga"
+      ],
+      "prompt": "Sätt orden i rätt ordning.",
+      "given": "När börjar kursen",
+      "expected": "När börjar kursen",
+      "correct": true
+    },
+    {
+      "id": "q6",
+      "section": "ova",
+      "type": "order",
+      "tags": [
+        "tal.annons.fråga",
+        "ordföljd.fråga"
+      ],
+      "prompt": "Sätt orden i rätt ordning.",
+      "given": "Finns det wifi i stugan",
+      "expected": "Finns det wifi i stugan",
+      "correct": true
+    },
+    {
+      "id": "q7",
+      "section": "ova",
+      "type": "order",
+      "tags": [
+        "tal.annons.fråga",
+        "ordföljd.fråga"
+      ],
+      "prompt": "Sätt orden i rätt ordning.",
+      "given": "Kan man ta med hund",
+      "expected": "Kan man ta med hund",
+      "correct": true
+    },
+    {
+      "id": "q8",
+      "section": "ova",
+      "type": "order",
+      "tags": [
+        "tal.annons.fråga",
+        "ordföljd.fråga"
+      ],
+      "prompt": "Sätt orden i rätt ordning.",
+      "given": "Var ligger hotellet",
+      "expected": "Var ligger hotellet",
+      "correct": true
+    },
+    {
+      "id": "q9",
+      "section": "ova",
+      "type": "gap",
+      "tags": [
+        "tal.annons.fråga"
+      ],
+      "prompt": "Hur mycket ___ biljetten?",
+      "given": "kostar",
+      "expected": "kostar",
+      "correct": true
+    },
+    {
+      "id": "s1",
+      "section": "nu-du",
+      "type": "speak",
+      "tags": [
+        "tal.annons.fråga",
+        "ordföljd.fråga",
+        "tal.interaktion"
+      ],
+      "prompt": "Ställ frågor om annonsen. En fråga per tips + en egen.",
+      "given": {
+        "recording": "083-tala-fragor-fran-tips__s1__20261203-160606.webm",
+        "transcript": "när det öppna  vadar priset är full elcykel per dag  och Vad kostar vanlig cykel för dag  ingår hjälm eller lås  och den man boka  finnes et barn sitt",
+        "seconds": 53
+      },
+      "expected": null,
+      "correct": null
+    }
+  ],
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+  "savedAt": "2026-12-03T16:06:08"
+}

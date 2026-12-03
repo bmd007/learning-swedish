@@ -533,3 +533,6 @@
 - Taken before the micro lessons. Good: V2 after time words, *Jag håller inte med* + reason + concession (t11), real questions in Del 2 B.
 - Remaining: Del 2 B opener/lunch/boka, *också/ofta* position, *när* = weekday + time, skipped second half of questions.
 - **Next step:** 083 + 086 first (biggest gain), then 084/085. Exam 2026-12-04.
+
+## 2026-12-03 – 083 done: 9/9, Del 2 B questions now right (one *När det öppnar*)
+- **Next step:** 086, then 084/085.
