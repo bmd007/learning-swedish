@@ -1,0 +1,406 @@
+{
+ "id": "082-tala-swedex-2",
+ "title": "Tala – som på Swedex 2",
+ "titleEn": "Speaking – Swedex style 2",
+ "mode": "exam",
+ "minutes": 18,
+ "intro": "Ett nytt muntligt prov i fyra delar, som på Swedex A2B1: vardagsfrågor, svara om en annons, fråga om en annons och prata om ett ämne med bilder. Examinatorn ställer frågor, du spelar in dina svar. Använd Chrome, tillåt mikrofonen och prata tydligt. Allt sparas direkt.",
+ "introEn": "A new 4-part speaking test like Swedex A2B1: everyday questions, answer about an ad, ask about an ad, talk about a theme with photos. The examiner asks, you record. Use Chrome, allow the microphone, speak clearly.",
+ "sections": [
+  {
+   "id": "tala-1",
+   "title": "Del 1: Vardagsfrågor",
+   "titleEn": "Part 1: Everyday questions",
+   "instructions": "Ingen text, inga bilder. Examinatorn ställer en fråga i taget, med följdfrågor. Lyssna, klicka på ”Spela in” och svara. Säg mer än en mening – berätta och ge exempel.",
+   "instructionsEn": "No paper. One question at a time with follow-ups. Give more than one sentence: explain, give examples.",
+   "items": [
+    {
+     "id": "t1",
+     "type": "speak",
+     "tags": [
+      "tal.interaktion",
+      "tal.berätta"
+     ],
+     "maxSeconds": 90,
+     "q": "Del 1 – Fråga 1",
+     "audio": {
+      "id": "e1",
+      "maxPlays": 2,
+      "strict": false,
+      "speakers": {
+       "Examinator": {
+        "voice": "f",
+        "cast": "swedex-examinator"
+       }
+      },
+      "script": [
+       {
+        "speaker": "Examinator",
+        "text": "Hej och välkommen! Vad heter du, och var bor du? … Hur länge har du bott där? Berätta lite om ditt bostadsområde."
+       }
+      ]
+     }
+    },
+    {
+     "id": "t2",
+     "type": "speak",
+     "tags": [
+      "tal.interaktion",
+      "tal.berätta"
+     ],
+     "maxSeconds": 90,
+     "q": "Del 1 – Fråga 2",
+     "audio": {
+      "id": "e2",
+      "maxPlays": 2,
+      "strict": false,
+      "speakers": {
+       "Examinator": {
+        "voice": "f",
+        "cast": "swedex-examinator"
+       }
+      },
+      "script": [
+       {
+        "speaker": "Examinator",
+        "text": "Arbetar du eller studerar du just nu? … Vad gör du en vanlig dag på jobbet eller i skolan? Vad tycker du om det?"
+       }
+      ]
+     }
+    },
+    {
+     "id": "t3",
+     "type": "speak",
+     "tags": [
+      "tal.interaktion",
+      "tal.berätta",
+      "verb.preteritum"
+     ],
+     "maxSeconds": 90,
+     "q": "Del 1 – Fråga 3",
+     "audio": {
+      "id": "e3",
+      "maxPlays": 2,
+      "strict": false,
+      "speakers": {
+       "Examinator": {
+        "voice": "f",
+        "cast": "swedex-examinator"
+       }
+      },
+      "script": [
+       {
+        "speaker": "Examinator",
+        "text": "Vad gjorde du i helgen? … Var det en bra helg? Varför, eller varför inte?"
+       }
+      ]
+     }
+    },
+    {
+     "id": "t4",
+     "type": "speak",
+     "tags": [
+      "tal.interaktion",
+      "tal.berätta",
+      "verb.futurum"
+     ],
+     "maxSeconds": 90,
+     "q": "Del 1 – Fråga 4",
+     "audio": {
+      "id": "e4",
+      "maxPlays": 2,
+      "strict": false,
+      "speakers": {
+       "Examinator": {
+        "voice": "f",
+        "cast": "swedex-examinator"
+       }
+      },
+      "script": [
+       {
+        "speaker": "Examinator",
+        "text": "Vad har du för planer för julen och nyåret? … Och vad skulle du vilja göra nästa sommar?"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "tala-2a",
+   "title": "Del 2 A: Svara om en annons",
+   "titleEn": "Part 2 A: Answer about an ad",
+   "instructions": "Du ser annonsen. Du har 30 sekunder att läsa. Sedan ställer examinatorn frågor. Svara med fakta från annonsen.",
+   "instructionsEn": "You see the ad. 30 seconds to read, then the examiner asks about it. Answer with facts from the ad.",
+   "parts": [
+    {
+     "heading": "Annons A",
+     "passageTitle": "Annons A",
+     "passage": "Lär dig dansa salsa!\nDansstudion Rytm, Uppsala\n\n• nybörjarkurs, sex gånger\n• torsdagar kl. 18.30–20.00\n• start: 15 januari\n• du behöver ingen partner\n• inga förkunskaper\n\nPris: 900 kr per person, 1 600 kr för par\n\nAnmälan senast 8 januari: www.dansrytm.se",
+     "image": {
+      "src": "/materials/video/082-tala-swedex-2/ad-a.jpg",
+      "alt": "Fyra foton: ett par som dansar salsa, en grupp som tränar dans utomhus, ett brudpar som dansar och människor som dansar vid en sjö",
+      "credit": "Foton: Pixabay"
+     },
+     "items": [
+      {
+       "id": "t5",
+       "type": "speak",
+       "tags": [
+        "tal.annons",
+        "tal.interaktion"
+       ],
+       "maxSeconds": 120,
+       "q": "Del 2 A – Frågor 1 och 2",
+       "audio": {
+        "id": "e5",
+        "maxPlays": 2,
+        "strict": false,
+        "speakers": {
+         "Examinator": {
+          "voice": "f",
+          "cast": "swedex-examinator"
+         }
+        },
+        "script": [
+         {
+          "speaker": "Examinator",
+          "text": "Nu får du en annons. Du har trettio sekunder på dig att läsa den."
+         },
+         {
+          "speaker": "Examinator",
+          "text": "Tiden är slut. Då börjar vi. Vad är det för annons? … Och när är kursen? Hur många gånger träffas man?",
+          "pause": 30
+         }
+        ]
+       }
+      },
+      {
+       "id": "t6",
+       "type": "speak",
+       "tags": [
+        "tal.annons",
+        "tal.interaktion",
+        "hör.siffror"
+       ],
+       "maxSeconds": 120,
+       "q": "Del 2 A – Frågor 3 och 4",
+       "audio": {
+        "id": "e6",
+        "maxPlays": 2,
+        "strict": false,
+        "speakers": {
+         "Examinator": {
+          "voice": "f",
+          "cast": "swedex-examinator"
+         }
+        },
+        "script": [
+         {
+          "speaker": "Examinator",
+          "text": "Vad kostar kursen? Är det billigare om man är två? … Och måste man ha en partner för att gå kursen?"
+         }
+        ]
+       }
+      },
+      {
+       "id": "t7",
+       "type": "speak",
+       "tags": [
+        "tal.annons",
+        "tal.argumentera"
+       ],
+       "maxSeconds": 90,
+       "q": "Del 2 A – Fråga 5",
+       "audio": {
+        "id": "e7",
+        "maxPlays": 2,
+        "strict": false,
+        "speakers": {
+         "Examinator": {
+          "voice": "f",
+          "cast": "swedex-examinator"
+         }
+        },
+        "script": [
+         {
+          "speaker": "Examinator",
+          "text": "Tycker du om att dansa? Skulle du vilja gå den här kursen? Varför, eller varför inte?"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tala-2b",
+   "title": "Del 2 B: Fråga om en annons",
+   "titleEn": "Part 2 B: Ask about an ad",
+   "instructions": "Du ser annons B och rutan Frågor. Nu ställer du frågor till examinatorn. Ställ hela frågor – verbet först eller ett frågeord först. Avsluta med: Tack, då vet jag allt.",
+   "instructionsEn": "You see ad B and the Frågor box. Ask the examiner full questions (verb first, or question word + verb). End with: Tack, då vet jag allt.",
+   "parts": [
+    {
+     "heading": "Annons B",
+     "passageTitle": "Annons B",
+     "passage": "Dagstur i Stockholms skärgård!\n\n• båten går från Strömkajen kl. 9.30\n• tillbaka i stan kl. 17.00\n• två timmar på ön Sandhamn\n• lunch ombord: lax med potatis\n\nPris: 495 kr, barn under 12 år 250 kr\nLunch ingår i priset.\n\nTurer varje lördag och söndag, maj–september\nBoka på www.skargardsturen.se\n\nFrågor:\nnär, båten?\nlunch?\npris, barn?\nboka?",
+     "image": {
+      "src": "/materials/video/082-tala-swedex-2/ad-b.jpg",
+      "alt": "Fyra foton: öar i havet, Stockholm från ovan, en person på en båt med måsar och lax med potatis",
+      "credit": "Foton: Pixabay"
+     },
+     "items": [
+      {
+       "id": "t8",
+       "type": "speak",
+       "tags": [
+        "tal.annons.fråga",
+        "tal.interaktion",
+        "ordföljd.fråga"
+       ],
+       "maxSeconds": 180,
+       "q": "Del 2 B – Ställ frågor om annonsen. Använd tipsen i rutan och ställ gärna egna frågor.",
+       "qEn": "Ask one full question per tip, then one of your own.",
+       "bullets": [
+        "När går båten?",
+        "Ingår lunchen?",
+        "Vad kostar det för barn?",
+        "Hur bokar man?",
+        "Din egen fråga",
+        "Tack, då vet jag allt."
+       ],
+       "audio": {
+        "id": "e8",
+        "maxPlays": 2,
+        "strict": false,
+        "speakers": {
+         "Examinator": {
+          "voice": "f",
+          "cast": "swedex-examinator"
+         }
+        },
+        "script": [
+         {
+          "speaker": "Examinator",
+          "text": "Nu byter vi annons. Du ska fråga mig om annonsen. Här är några tips i rutan. Du får också fråga om andra saker. Varsågod."
+         }
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tala-3",
+   "title": "Del 3: Samtal om ett ämne",
+   "titleEn": "Part 3: Discussion",
+   "instructions": "Du ser en sida med bilder om mat och måltider. Examinatorn ställer frågor. Säg vad du tycker, ge skäl och berätta något från ditt liv. Du kan hålla med eller säga emot artigt.",
+   "instructionsEn": "A page of photos about food and meals. Give your opinion, reasons, something from your life. Agree or disagree politely. Useful: Jag tycker att… eftersom… · Å ena sidan… å andra sidan… · Till exempel… · Jag förstår, men…",
+   "parts": [
+    {
+     "heading": "Mat och måltider",
+     "image": {
+      "src": "/materials/video/082-tala-swedex-2/ad-del3.jpg",
+      "alt": "Åtta foton: vänner skålar vid ett bord, en hamburgare, ett par lagar mat, morötter i en korg, vänner äter ute i skogen, frukost med kaffe, deg som ska bli bröd och en sallad",
+      "credit": "Foton: Pixabay"
+     },
+     "items": [
+      {
+       "id": "t9",
+       "type": "speak",
+       "tags": [
+        "tal.argumentera",
+        "tal.berätta"
+       ],
+       "maxSeconds": 210,
+       "q": "Del 3 – Mat och måltider",
+       "bullets": [
+        "Din åsikt",
+        "Två skäl",
+        "Ett exempel från ditt liv"
+       ],
+       "audio": {
+        "id": "e9",
+        "maxPlays": 2,
+        "strict": false,
+        "speakers": {
+         "Examinator": {
+          "voice": "f",
+          "cast": "swedex-examinator"
+         }
+        },
+        "script": [
+         {
+          "speaker": "Examinator",
+          "text": "Nu ska vi prata om mat och måltider. Titta på bilderna. Vad tycker du är bäst: att laga mat hemma eller att äta ute? Berätta!"
+         }
+        ]
+       }
+      },
+      {
+       "id": "t10",
+       "type": "speak",
+       "tags": [
+        "tal.berätta",
+        "tal.jämföra"
+       ],
+       "maxSeconds": 180,
+       "q": "Del 3 – Följdfråga",
+       "audio": {
+        "id": "e10",
+        "maxPlays": 2,
+        "strict": false,
+        "speakers": {
+         "Examinator": {
+          "voice": "f",
+          "cast": "swedex-examinator"
+         }
+        },
+        "script": [
+         {
+          "speaker": "Examinator",
+          "text": "Är det någon skillnad mellan mat och måltider i Sverige och i ditt hemland? … Vad brukade din familj äta när du var barn?"
+         }
+        ]
+       }
+      },
+      {
+       "id": "t11",
+       "type": "speak",
+       "tags": [
+        "tal.argumentera",
+        "tal.interaktion"
+       ],
+       "maxSeconds": 150,
+       "q": "Del 3 – Säg emot artigt",
+       "bullets": [
+        "Jag förstår, men…",
+        "Ditt skäl",
+        "Ett exempel"
+       ],
+       "audio": {
+        "id": "e11",
+        "maxPlays": 2,
+        "strict": false,
+        "speakers": {
+         "Examinator": {
+          "voice": "f",
+          "cast": "swedex-examinator"
+         }
+        },
+        "script": [
+         {
+          "speaker": "Examinator",
+          "text": "Jag tycker att det är slöseri med tid att laga mat varje dag. Det är bättre att köpa färdig mat. Vad säger du om det? Håller du med?"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
