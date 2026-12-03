@@ -1,0 +1,163 @@
+{
+  "lessonId": "086-tala-asikt-skal-exempel",
+  "attemptId": "2026-12-03T15-07-24-527Z",
+  "final": true,
+  "mode": "practice",
+  "startedAt": "2026-12-03T15:07:39.000Z",
+  "finishedAt": "2026-12-03T15:16:15.875Z",
+  "durationMin": 9,
+  "currentSection": null,
+  "sectionMinutes": {
+    "modell": 2.8,
+    "ova": 2.1,
+    "nu-du": 3.7
+  },
+  "audioPlays": {
+    "m1": 3,
+    "e1": 1,
+    "e2": 1,
+    "e3": 1
+  },
+  "firstTry": {
+    "q1": true,
+    "q2": true,
+    "q3": true,
+    "q5": false,
+    "q6": false
+  },
+  "flags": [],
+  "score": {
+    "ova": {
+      "correct": 5,
+      "total": 6
+    }
+  },
+  "items": [
+    {
+      "id": "q1",
+      "section": "ova",
+      "type": "mcq",
+      "tags": [
+        "tal.argumentera"
+      ],
+      "prompt": "Fråga: Bo i stan eller på landet – vad är bäst? Vilket svar börjar rätt?",
+      "given": "Jag tycker att det är bäst att bo i stan, eftersom allt är nära.",
+      "expected": "Jag tycker att det är bäst att bo i stan, eftersom allt är nära.",
+      "correct": true
+    },
+    {
+      "id": "q2",
+      "section": "ova",
+      "type": "mcq",
+      "tags": [
+        "tal.argumentera"
+      ],
+      "prompt": "Fråga: Ska barn ha mobil i skolan? Vilket svar har svar + skäl + exempel?",
+      "given": "Jag tycker inte det, eftersom de inte koncentrerar sig. Till exempel tittar min brorson på mobilen hela lektionen.",
+      "expected": "Jag tycker inte det, eftersom de inte koncentrerar sig. Till exempel tittar min brorson på mobilen hela lektionen.",
+      "correct": true
+    },
+    {
+      "id": "q3",
+      "section": "ova",
+      "type": "order",
+      "tags": [
+        "tal.argumentera",
+        "ordföljd.adverb"
+      ],
+      "prompt": "Sätt orden i rätt ordning.",
+      "given": "Jag håller inte med",
+      "expected": "Jag håller inte med",
+      "correct": true
+    },
+    {
+      "id": "q4",
+      "section": "ova",
+      "type": "order",
+      "tags": [
+        "tal.argumentera"
+      ],
+      "prompt": "Sätt orden i rätt ordning.",
+      "given": "Det beror på situationen",
+      "expected": "Det beror på situationen",
+      "correct": true
+    },
+    {
+      "id": "q5",
+      "section": "ova",
+      "type": "order",
+      "tags": [
+        "tal.berätta",
+        "ordföljd.inversion"
+      ],
+      "prompt": "Sätt orden i rätt ordning.",
+      "given": "När jag var barn brukade jag spela fotboll",
+      "expected": "När jag var barn brukade jag spela fotboll",
+      "correct": true
+    },
+    {
+      "id": "q6",
+      "section": "ova",
+      "type": "gap",
+      "tags": [
+        "tal.argumentera"
+      ],
+      "prompt": "Till ___ cyklar jag till jobbet varje dag.",
+      "given": "exemple",
+      "expected": "exempel",
+      "correct": false
+    },
+    {
+      "id": "s1",
+      "section": "nu-du",
+      "type": "speak",
+      "tags": [
+        "tal.argumentera"
+      ],
+      "prompt": "Bo i stan eller på landet?",
+      "given": {
+        "recording": "086-tala-asikt-skal-exempel__s1__20261203-161355.webm",
+        "transcript": "Jag tycker att det är bättre  att bo i landet eftersom men  är nära till naturen i landet på landet också Jag gillar att  våra Rundt Jorda  som  er som finns mer på landet  en storm  man kan också ha lite Gold i  innlandet  men det är inte så långt att ha gått på stan",
+        "seconds": 64
+      },
+      "expected": null,
+      "correct": null
+    },
+    {
+      "id": "s2",
+      "section": "nu-du",
+      "type": "speak",
+      "tags": [
+        "tal.argumentera",
+        "tal.interaktion"
+      ],
+      "prompt": "Säg emot artigt",
+      "given": {
+        "recording": "086-tala-asikt-skal-exempel__s2__20261203-161504.webm",
+        "transcript": "jag håller  inte med jag tror  att man måste  vara måste  göra aktivitet på  fritid  där inte hälsosamt att  chilla alltid och sitta  hemma alltid Man måste vara mer  pigg och göra med aktivitet på fritid",
+        "seconds": 57
+      },
+      "expected": null,
+      "correct": null
+    },
+    {
+      "id": "s3",
+      "section": "nu-du",
+      "type": "speak",
+      "tags": [
+        "tal.berätta",
+        "verb.preteritum"
+      ],
+      "prompt": "Barndomen",
+      "given": {
+        "recording": "086-tala-asikt-skal-exempel__s3__20261203-161611.webm",
+        "transcript": "när jag var barn brukade jag spela volleyboll tre eller fyra gånger  för vecka Jag gillar det Och gillar att spela volleyboll  det var roligt eftersom jag kunde träffa alla min vänner och spelar tillsammans  jag ja kunde Mora  jättebra efter  en Volleyboll  dag",
+        "seconds": 60
+      },
+      "expected": null,
+      "correct": null
+    }
+  ],
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+  "savedAt": "2026-12-03T16:16:15"
+}

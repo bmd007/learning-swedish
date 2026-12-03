@@ -536,3 +536,7 @@
 
 ## 2026-12-03 – 083 done: 9/9, Del 2 B questions now right (one *När det öppnar*)
 - **Next step:** 086, then 084/085.
+
+## 2026-12-03 – 086 done: 5/6, Del 3 answers now start with the answer; example step missing
+- 087/088 speaking mocks written (seasons, health); audio building.
+- **Next step:** 084/085 or 087 mock.
