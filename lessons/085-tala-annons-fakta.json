@@ -166,52 +166,52 @@
       "script": [
        {
         "speaker": "Mahdi",
-        "text": "annonsen.",
+        "text": "Annonsen.",
         "pause": 2
        },
        {
         "speaker": "Mahdi",
-        "text": "lördag.",
+        "text": "På lördag.",
         "pause": 2
        },
        {
         "speaker": "Mahdi",
-        "text": "klockan.",
+        "text": "Klockan tio.",
         "pause": 2
        },
        {
         "speaker": "Mahdi",
-        "text": "kronor.",
+        "text": "Tvåhundra kronor.",
         "pause": 2
        },
        {
         "speaker": "Mahdi",
-        "text": "rabatt.",
+        "text": "Rabatt.",
         "pause": 2
        },
        {
         "speaker": "Mahdi",
-        "text": "ingår.",
+        "text": "Det ingår.",
         "pause": 2
        },
        {
         "speaker": "Mahdi",
-        "text": "sele.",
+        "text": "Skor och sele.",
         "pause": 2
        },
        {
         "speaker": "Mahdi",
-        "text": "frukost.",
+        "text": "Till frukost.",
         "pause": 2
        },
        {
         "speaker": "Mahdi",
-        "text": "ett möte.",
+        "text": "Ett möte.",
         "pause": 2
        },
        {
         "speaker": "Mahdi",
-        "text": "lägenhet.",
+        "text": "Min lägenhet.",
         "pause": 2
        }
       ]
@@ -228,7 +228,7 @@
        "tags": [
         "tal.uttal"
        ],
-       "q": "Läs högt: annonsen, lördag, klockan, kronor, rabatt, ingår, sele, frukost, ett möte, lägenhet.",
+       "q": "Läs högt: annonsen, på lördag, klockan tio, tvåhundra kronor, rabatt, det ingår, skor och sele, till frukost, ett möte, min lägenhet.",
        "maxSeconds": 45
       }
      ]
