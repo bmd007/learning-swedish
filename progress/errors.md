@@ -101,3 +101,4 @@ Format: `tag` – count wrong / count seen – examples (lesson id)
 - `tal.argumentera` (086) – answer first + reason now right; example step still missing (s1, s2). *en* for *än*, *exemple*, *kunde må* (mådde).
 - `tal.annons` (085) – times now right (halv sex till halv åtta, tisdagar, 3 februari); *I priset ingår* frame still shaky; price unclear; *på kvällen*, *keramik* (tj-sound) pronunciation.
 - `ordföljd.inversion` (084 speak) – 4/4 inversions right in free speech (när-sats, om-sats, därför). *varje veckor*, *ledning* (fritid).
+- `tal.*` (087 speaking mock) – A2 solid, Del 2 B + Del 3 near B1; both halves answered. Left: V2 slips under pressure (*Jag ofta jobbar*, *kanske en gång per månad jag måste*, *om du är student du får*, *I Iran man kan*); *i går kväll* answered in perfekt (*jag har spelat*); *ska … om jag hade* (skulle); *på Iran*; pron. *kvällen, lördagar, piggare*.

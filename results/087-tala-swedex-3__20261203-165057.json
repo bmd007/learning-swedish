@@ -1,0 +1,225 @@
+{
+  "lessonId": "087-tala-swedex-3",
+  "attemptId": "2026-12-03T15-34-13-799Z",
+  "final": true,
+  "mode": "exam",
+  "startedAt": "2026-12-03T15:34:15.238Z",
+  "finishedAt": "2026-12-03T15:50:57.722Z",
+  "durationMin": 17,
+  "currentSection": null,
+  "sectionMinutes": {
+    "tala-1": 5.4,
+    "tala-2a": 3.8,
+    "tala-2b": 1.5,
+    "tala-3": 6
+  },
+  "audioPlays": {
+    "e1": 1,
+    "e2": 1,
+    "e3": 1,
+    "e4": 1,
+    "e5": 1,
+    "e6": 1,
+    "e7": 1,
+    "e8": 1,
+    "e9": 1,
+    "e10": 1,
+    "e11": 1
+  },
+  "firstTry": {},
+  "flags": [],
+  "score": {},
+  "items": [
+    {
+      "id": "t1",
+      "section": "tala-1",
+      "type": "speak",
+      "tags": [
+        "tal.interaktion",
+        "tal.berätta"
+      ],
+      "prompt": "Del 1 – Fråga 1",
+      "given": {
+        "recording": "087-tala-swedex-3__t1__20261203-163550.webm",
+        "transcript": "hej tack Jag hittar Matti Jag är från jag kommer från Iran jag  min familj på Iran Jag har to Jag har två systrar en syster 10 år gammal  10 år äldre än jag och andra syster to år  you only and York i Uppsala Jag har fått i Uppsala  i åtta år nu Men min familj  har fått i Iran hela tiden  Jag har inga inge Andre syskon  Jag är",
+        "seconds": 84
+      },
+      "expected": null,
+      "correct": null
+    },
+    {
+      "id": "t2",
+      "section": "tala-1",
+      "type": "speak",
+      "tags": [
+        "tal.interaktion",
+        "tal.berätta"
+      ],
+      "prompt": "Del 1 – Fråga 2",
+      "given": {
+        "recording": "087-tala-swedex-3__t2__20261203-163706.webm",
+        "transcript": "ja ofta jobba hemifrån så det tar ingen tid för mig för att  gå till kontor men  kanske en gång per månad jag måste åka tåg till kontor  det kan ta kanske en Tim me från min hem till kontor  måste Bare få min promenera lite och  åker tåg Jag behöver inte att ta buss  åker eller",
+        "seconds": 68
+      },
+      "expected": null,
+      "correct": null
+    },
+    {
+      "id": "t3",
+      "section": "tala-1",
+      "type": "speak",
+      "tags": [
+        "tal.interaktion",
+        "tal.berätta",
+        "verb.preteritum"
+      ],
+      "prompt": "Del 1 – Fråga 3",
+      "given": {
+        "recording": "087-tala-swedex-3__t3__20261203-163816.webm",
+        "transcript": "Jag spelar volleyboll  på kanalen men  jag  spelar med min vän nu ofta  hade de mår bra Jag mår piggare efter jag spelar volleyball  Ibland jag ibland cyklar jag i skogen mer i Sommer en vinter  på vinter er det forkalt for Sickla  för att cykla i Skogås skogen",
+        "seconds": 64
+      },
+      "expected": null,
+      "correct": null
+    },
+    {
+      "id": "t4",
+      "section": "tala-1",
+      "type": "speak",
+      "tags": [
+        "tal.interaktion",
+        "tal.berätta"
+      ],
+      "prompt": "Del 1 – Fråga 4",
+      "given": {
+        "recording": "087-tala-swedex-3__t4__20261203-163939.webm",
+        "transcript": "Jag tycker inte om några regnar det mycket  jag  Jag gillar att sitta i naturen har solen  på havet min favoritvädret  Är solink  eftersom jag kan  göra  olika aktivitet i naturen och jag kan  vara att vara din tur och promenera och cyklar med lite  så mycket kläder på mig",
+        "seconds": 74
+      },
+      "expected": null,
+      "correct": null
+    },
+    {
+      "id": "t5",
+      "section": "tala-2a",
+      "type": "speak",
+      "tags": [
+        "tal.annons",
+        "tal.interaktion"
+      ],
+      "prompt": "Del 2 A – Frågor 1 och 2",
+      "given": {
+        "recording": "087-tala-swedex-3__t5__20261203-164132.webm",
+        "transcript": "handla om en fotos  fotokursen i en fotbollsskolan efter Leos som finns i Malmö Kursen är för nybörjare som vill göra att lära sig  hur man tar bil de börjar på den mars  skal være 4 * 4 lørdager  från klockan tio till 14",
+        "seconds": 62
+      },
+      "expected": null,
+      "correct": null
+    },
+    {
+      "id": "t6",
+      "section": "tala-2a",
+      "type": "speak",
+      "tags": [
+        "tal.annons",
+        "tal.interaktion"
+      ],
+      "prompt": "Del 2 A – Frågor 3 och 4",
+      "given": {
+        "recording": "087-tala-swedex-3__t6__20261203-164220.webm",
+        "transcript": "kursen kostar 400 400 kr men om du är studenter du får rabatt så det blir 1100 kr fika  Men du måste ta med ögon kamera eller mobil",
+        "seconds": 40
+      },
+      "expected": null,
+      "correct": null
+    },
+    {
+      "id": "t7",
+      "section": "tala-2a",
+      "type": "speak",
+      "tags": [
+        "tal.annons",
+        "tal.argumentera"
+      ],
+      "prompt": "Del 2 A – Fråga 5",
+      "given": {
+        "recording": "087-tala-swedex-3__t7__20261203-164327.webm",
+        "transcript": "Jag gillar torka fyra faktiskt så jag tycker att en mellan mig på kursen men jag har ingen bra Jag har ingen kamera Min mobil är också har en inte så bra kamera så kanske jag måste spara pengar  och köpa en kamera innan jag kan anmäla på kursen",
+        "seconds": 53
+      },
+      "expected": null,
+      "correct": null
+    },
+    {
+      "id": "t8",
+      "section": "tala-2b",
+      "type": "speak",
+      "tags": [
+        "tal.annons.fråga",
+        "tal.interaktion",
+        "ordföljd.fråga"
+      ],
+      "prompt": "Del 2 B – Ställ frågor om annonsen. Använd tipsen i rutan och ställ gärna egna frågor.",
+      "given": {
+        "recording": "087-tala-swedex-3__t8__20261203-164455.webm",
+        "transcript": "sommarkonsert i Stockholm När börjar konserten  Finns det mat och Konsulten  Vad kostar konserten och kan man ha rabatt  og få barn  finns det parkering  på hvor Koster parkering Hur mycket kostar parkering  her kan man boka och eller köpa en biljett på konserten  det var allt",
+        "seconds": 72
+      },
+      "expected": null,
+      "correct": null
+    },
+    {
+      "id": "t9",
+      "section": "tala-3",
+      "type": "speak",
+      "tags": [
+        "tal.argumentera",
+        "tal.berätta"
+      ],
+      "prompt": "Del 3 – Årstider och väder",
+      "given": {
+        "recording": "087-tala-swedex-3__t9__20261203-164701.webm",
+        "transcript": "Min favorit årstid är sommar När kan man vara i natur varje dag Solen är i havet alltid om man inte  ovan behöver inte att ha  mycket kläder på sig  Jag kan cyklar på morgonen och promenera i  kanalen  sedan gå på  Sedan har en fest min med vänner  och  visa och titta på solen i havet  fortfarande i kvalen  jag också åker  bil varje sommar och gå å Reise til nature when are there when i Sverige  det er Jo her bra bil är från do you do og blommor i",
+        "seconds": 106
+      },
+      "expected": null,
+      "correct": null
+    },
+    {
+      "id": "t10",
+      "section": "tala-3",
+      "type": "speak",
+      "tags": [
+        "tal.berätta",
+        "tal.jämföra"
+      ],
+      "prompt": "Del 3 – Följdfråga",
+      "given": {
+        "recording": "087-tala-swedex-3__t10__20261203-164844.webm",
+        "transcript": "vädret på Sverige är  mycket under mycket olika  än min hemma  Iran Iran Man kan Man kan känna olika  årstider Lunger och  vinter är  värmare  Sommar är mycket värmare än Sverige i Iran kanske får  en  när jag var barn  på vintern brukar jag spela  fotboll på Snow ever Det var mycket svårt men det var då  cool  Har vi  var jättepig  efter resfällade fotboll på snö",
+        "seconds": 92
+      },
+      "expected": null,
+      "correct": null
+    },
+    {
+      "id": "t11",
+      "section": "tala-3",
+      "type": "speak",
+      "tags": [
+        "tal.argumentera",
+        "tal.interaktion"
+      ],
+      "prompt": "Del 3 – Säg emot artigt",
+      "given": {
+        "recording": "087-tala-swedex-3__t11__20261203-165054.webm",
+        "transcript": "Jag håller med dem  är viktig  Jag ska  och jag ska resa till en varmt land varje vinterarvintrar om jag hade pengar på det  jag  åkte bil till varmare länder av Sverige på en  vinter  men jag måste gå måste resa till Spanien kanske nästa Vinter nästa vinter  Men behöver solen för att stanna flygare  men när det  när är det new k på vinterja Sverige  menar  med når det er mjölk i vinter på i Sverige Kan man bli stressad och  känner en sån  mår du efter sa att på vinter med en sommar också",
+        "seconds": 117
+      },
+      "expected": null,
+      "correct": null
+    }
+  ],
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+  "savedAt": "2026-12-03T16:50:57"
+}

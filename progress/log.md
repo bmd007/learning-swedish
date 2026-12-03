@@ -546,3 +546,7 @@
 
 ## 2026-12-03 – 084 done: 9/9, V2 right in free speech. All 4 micro lessons done.
 - **Next step:** speaking mock 087 (088 spare).
+
+## 2026-12-03 – 087 speaking mock: A2 solid pass, best so far
+- 036 (borderline) → 082 (A2) → micro lessons 083–086 → 087 (A2 solid, Del 2 B/Del 3 near B1).
+- **Next step:** exam 2026-12-04. 088 spare speaking mock. After the exam: ask how it went, then SFI D plan.
