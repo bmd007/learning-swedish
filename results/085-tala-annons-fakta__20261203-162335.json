@@ -1,0 +1,142 @@
+{
+  "lessonId": "085-tala-annons-fakta",
+  "attemptId": "2026-12-03T15-17-04-852Z",
+  "final": true,
+  "mode": "practice",
+  "startedAt": "2026-12-03T15:17:05.890Z",
+  "finishedAt": "2026-12-03T15:23:35.249Z",
+  "durationMin": 6,
+  "currentSection": null,
+  "sectionMinutes": {
+    "fraser": 1.5,
+    "ova": 0.8,
+    "uttal": 0.7,
+    "nu-du": 3.4
+  },
+  "audioPlays": {
+    "m1": 3,
+    "m2": 3,
+    "e1": 1
+  },
+  "firstTry": {
+    "q1": true,
+    "q2": true,
+    "q3": true,
+    "q6": false
+  },
+  "flags": [],
+  "score": {
+    "ova": {
+      "correct": 6,
+      "total": 6
+    }
+  },
+  "items": [
+    {
+      "id": "q1",
+      "section": "ova",
+      "type": "mcq",
+      "tags": [
+        "tal.annons",
+        "hör.tid"
+      ],
+      "prompt": "Hur säger man 10–13 i annonsen?",
+      "given": "från klockan tio till klockan ett",
+      "expected": "från klockan tio till klockan ett",
+      "correct": true
+    },
+    {
+      "id": "q2",
+      "section": "ova",
+      "type": "mcq",
+      "tags": [
+        "tal.annons",
+        "hör.siffror"
+      ],
+      "prompt": "Hur säger man 250 kr?",
+      "given": "tvåhundrafemtio kronor",
+      "expected": "tvåhundrafemtio kronor",
+      "correct": true
+    },
+    {
+      "id": "q3",
+      "section": "ova",
+      "type": "mcq",
+      "tags": [
+        "tal.annons",
+        "hör.tid"
+      ],
+      "prompt": "Hur säger man 18.30?",
+      "given": "halv sju",
+      "expected": "halv sju",
+      "correct": true
+    },
+    {
+      "id": "q4",
+      "section": "ova",
+      "type": "gap",
+      "tags": [
+        "tal.annons"
+      ],
+      "prompt": "I priset ___ skor och sele.",
+      "given": "ingår",
+      "expected": "ingår",
+      "correct": true
+    },
+    {
+      "id": "q5",
+      "section": "ova",
+      "type": "gap",
+      "tags": [
+        "tal.annons"
+      ],
+      "prompt": "Annonsen ___ om en kurs i klättring.",
+      "given": "handlar",
+      "expected": "handlar",
+      "correct": true
+    },
+    {
+      "id": "q6",
+      "section": "ova",
+      "type": "gap",
+      "tags": [
+        "tal.annons"
+      ],
+      "prompt": "Pensionärer får tvåhundra kronor i ___.",
+      "given": "rabatt",
+      "expected": "rabatt",
+      "correct": true
+    },
+    {
+      "id": "s1",
+      "section": "uttal",
+      "type": "speak",
+      "tags": [
+        "tal.uttal"
+      ],
+      "prompt": "Läs högt: annonsen, på lördag, klockan tio, tvåhundra kronor, rabatt, det ingår, skor och sele, till frukost, ett möte, min lägenhet.",
+      "given": null,
+      "expected": null,
+      "correct": null
+    },
+    {
+      "id": "s2",
+      "section": "nu-du",
+      "type": "speak",
+      "tags": [
+        "tal.annons",
+        "tal.interaktion"
+      ],
+      "prompt": "Del 2 A – svara på frågorna",
+      "given": {
+        "recording": "085-tala-annons-fakta__s2__20261203-162333.webm",
+        "transcript": "handlar det annonsen handlar om en kurs i keramik i Efter kursen vara ska vara i kultur Kulturhuset i Västerås  det ska vara fem gånger på tistiger från klockan halv  sex i kanalen till halv åtta till kvalen den är start på den  tre tre februari  priser är Andy the Koster  100 kr men om du har pensjonær du får rabatt så det blir 900 kr og priser igår i går  Lero rectic  på i vara i i  am a 8 personer Max Can the",
+        "seconds": 115
+      },
+      "expected": null,
+      "correct": null
+    }
+  ],
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+  "savedAt": "2026-12-03T16:23:35"
+}
