@@ -519,5 +519,5 @@
 ## 2026-12-03 – Graded 073 paper reading (28/30, B1), 051 (11/11), 037 (23/23 + writing pass)
 - 073: misses l1 (*inget annat än* = busy) and l21 (insändare proposal at the end). Best reading mock.
 - 037 writing: content bra, structure OK, formell korrekthet svag (å/ä/ö spelling, *Det gör bra med mig*, *inte heller*).
-- Mocks now: reading 070 official ?, 068, 073 28/30; listening 059 25/30. Ready for B1 in reading and listening.
+- Mocks now: reading 070 official 22/30, 068 27/30, 073 28/30; listening 059 25/30. Ready for B1 in reading and listening.
 - **Next step:** exam 2026-12-04. After: grade any mocks left, then SFI D plan.
