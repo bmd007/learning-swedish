@@ -543,3 +543,6 @@
 
 ## 2026-12-03 – 085 done: 6/6, ad times now right
 - **Next step:** 084, then speaking mock 087.
+
+## 2026-12-03 – 084 done: 9/9, V2 right in free speech. All 4 micro lessons done.
+- **Next step:** speaking mock 087 (088 spare).

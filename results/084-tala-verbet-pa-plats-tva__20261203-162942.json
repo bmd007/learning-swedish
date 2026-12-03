@@ -1,0 +1,162 @@
+{
+  "lessonId": "084-tala-verbet-pa-plats-tva",
+  "attemptId": "2026-12-03T15-25-48-834Z",
+  "final": true,
+  "mode": "practice",
+  "startedAt": "2026-12-03T15:25:51.903Z",
+  "finishedAt": "2026-12-03T15:29:42.665Z",
+  "durationMin": 4,
+  "currentSection": null,
+  "sectionMinutes": {
+    "regel": 0.3,
+    "ova": 1.9,
+    "nu-du": 1.7
+  },
+  "audioPlays": {
+    "m1": 3,
+    "e1": 1
+  },
+  "firstTry": {
+    "q5": false,
+    "q6": true,
+    "q7": true,
+    "q8": true,
+    "q9": true
+  },
+  "flags": [],
+  "score": {
+    "ova": {
+      "correct": 9,
+      "total": 9
+    }
+  },
+  "items": [
+    {
+      "id": "q1",
+      "section": "ova",
+      "type": "order",
+      "tags": [
+        "ordföljd.inversion"
+      ],
+      "prompt": "Sätt orden i rätt ordning.",
+      "given": "Idag spelar jag volleyboll",
+      "expected": "Idag spelar jag volleyboll",
+      "correct": true
+    },
+    {
+      "id": "q2",
+      "section": "ova",
+      "type": "order",
+      "tags": [
+        "ordföljd.inversion"
+      ],
+      "prompt": "Sätt orden i rätt ordning.",
+      "given": "Ibland äter vi på restaurang",
+      "expected": "Ibland äter vi på restaurang",
+      "correct": true
+    },
+    {
+      "id": "q3",
+      "section": "ova",
+      "type": "order",
+      "tags": [
+        "ordföljd.inversion"
+      ],
+      "prompt": "Sätt orden i rätt ordning.",
+      "given": "Om du är student får du rabatt",
+      "expected": "Om du är student, får du rabatt",
+      "correct": true
+    },
+    {
+      "id": "q4",
+      "section": "ova",
+      "type": "order",
+      "tags": [
+        "ordföljd.adverb"
+      ],
+      "prompt": "Sätt orden i rätt ordning.",
+      "given": "Jag cyklar också varje dag",
+      "expected": "Jag cyklar också varje dag",
+      "correct": true
+    },
+    {
+      "id": "q5",
+      "section": "ova",
+      "type": "order",
+      "tags": [
+        "ordföljd.bisats"
+      ],
+      "prompt": "Sätt orden i rätt ordning.",
+      "given": "Jag har spelat sedan jag var tolv år",
+      "expected": "Jag har spelat sedan jag var tolv år",
+      "correct": true
+    },
+    {
+      "id": "q6",
+      "section": "ova",
+      "type": "order",
+      "tags": [
+        "ordföljd.inversion"
+      ],
+      "prompt": "Sätt orden i rätt ordning.",
+      "given": "När jag var barn spelade jag fotboll",
+      "expected": "När jag var barn, spelade jag fotboll",
+      "correct": true
+    },
+    {
+      "id": "q7",
+      "section": "ova",
+      "type": "mcq",
+      "tags": [
+        "substantiv.genus"
+      ],
+      "prompt": "Volleyboll är ___ bra spel.",
+      "given": "ett",
+      "expected": "ett",
+      "correct": true
+    },
+    {
+      "id": "q8",
+      "section": "ova",
+      "type": "mcq",
+      "tags": [
+        "pronomen.possessiv"
+      ],
+      "prompt": "Jag pratar med ___ kollegor.",
+      "given": "mina",
+      "expected": "mina",
+      "correct": true
+    },
+    {
+      "id": "q9",
+      "section": "ova",
+      "type": "mcq",
+      "tags": [
+        "pronomen.objekt"
+      ],
+      "prompt": "Vill du spela med ___?",
+      "given": "dig",
+      "expected": "dig",
+      "correct": true
+    },
+    {
+      "id": "s1",
+      "section": "nu-du",
+      "type": "speak",
+      "tags": [
+        "ordföljd.inversion",
+        "tal.berätta"
+      ],
+      "prompt": "Vad gör du på fritiden?",
+      "given": {
+        "recording": "084-tala-verbet-pa-plats-tva__s1__20261203-162939.webm",
+        "transcript": "jag när jag var barn spelade  jag är volleyboll varje veckor kanske tre gånger per vecka ja  orka  spela volleyboll nå også på fritiden  om jag har en om jag har mer tid jag cykla  i skogen och promenera i staden  när jag var barn ja hette när jag var barn hade jag med Fritid  men nu jag  Jag är med skillnad så därför  jag kan göra olika saker  på min ledig till väldigt tid  och gör vad gör du",
+        "seconds": 90
+      },
+      "expected": null,
+      "correct": null
+    }
+  ],
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+  "savedAt": "2026-12-03T16:29:42"
+}

@@ -100,3 +100,4 @@ Format: `tag` – count wrong / count seen – examples (lesson id)
 - `ordföljd.fråga` (083) – *När det öppnar?* (När öppnar det?) – bisats order in a direct question, 2nd time (mock oral *hur man kan boka*). Otherwise Del 2 B questions right; no *Vad är annonsen?*.
 - `tal.argumentera` (086) – answer first + reason now right; example step still missing (s1, s2). *en* for *än*, *exemple*, *kunde må* (mådde).
 - `tal.annons` (085) – times now right (halv sex till halv åtta, tisdagar, 3 februari); *I priset ingår* frame still shaky; price unclear; *på kvällen*, *keramik* (tj-sound) pronunciation.
+- `ordföljd.inversion` (084 speak) – 4/4 inversions right in free speech (när-sats, om-sats, därför). *varje veckor*, *ledning* (fritid).
