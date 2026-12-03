@@ -1,0 +1,227 @@
+{
+  "lessonId": "082-tala-swedex-2",
+  "attemptId": "2026-12-03T11-45-31-747Z",
+  "final": true,
+  "mode": "exam",
+  "startedAt": "2026-12-03T11:45:33.128Z",
+  "finishedAt": "2026-12-03T12:04:50.490Z",
+  "durationMin": 19,
+  "currentSection": null,
+  "sectionMinutes": {
+    "tala-1": 7.1,
+    "tala-2a": 3.6,
+    "tala-2b": 1.6,
+    "tala-3": 6.9
+  },
+  "audioPlays": {
+    "e1": 1,
+    "e2": 1,
+    "e3": 2,
+    "e4": 1,
+    "e5": 1,
+    "e6": 1,
+    "e7": 2,
+    "e8": 1,
+    "e9": 1,
+    "e10": 2,
+    "e11": 1
+  },
+  "firstTry": {},
+  "flags": [],
+  "score": {},
+  "items": [
+    {
+      "id": "t1",
+      "section": "tala-1",
+      "type": "speak",
+      "tags": [
+        "tal.interaktion",
+        "tal.berätta"
+      ],
+      "prompt": "Del 1 – Fråga 1",
+      "given": {
+        "recording": "082-tala-swedex-2__t1__20261203-124648.webm",
+        "transcript": "Hej jag heter Matti Jag är från jag kommer från Iran Jag har bott i Uppsala  i åtta år  jag har  Jag har en lite lägenhet i Uppsala sentrum  Det er en bra området  ja  jag tycker om att jag kan  många människor från min fönster varje dag  Sala är en stor stad  Hur många människor bor där",
+        "seconds": 62
+      },
+      "expected": null,
+      "correct": null
+    },
+    {
+      "id": "t2",
+      "section": "tala-1",
+      "type": "speak",
+      "tags": [
+        "tal.interaktion",
+        "tal.berätta"
+      ],
+      "prompt": "Del 1 – Fråga 2",
+      "given": {
+        "recording": "082-tala-swedex-2__t2__20261203-124829.webm",
+        "transcript": "Ja Nu jobbar jag som en saft för ingenjör i Nordnet Jag gillar min jobb varje dag börja jag min dag med en måte med min kollegor  var vi prata om vad ska vi göra på dagar  jag jobbar Kanske  6 timmar varje dag  ja ofta jobba med min dator  men  ibland vi har lång  motor också  på konton  Det är en lagom jobb Jag är",
+        "seconds": 90
+      },
+      "expected": null,
+      "correct": null
+    },
+    {
+      "id": "t3",
+      "section": "tala-1",
+      "type": "speak",
+      "tags": [
+        "tal.interaktion",
+        "tal.berätta",
+        "verb.preteritum"
+      ],
+      "prompt": "Del 1 – Fråga 3",
+      "given": {
+        "recording": "082-tala-swedex-2__t3__20261203-125050.webm",
+        "transcript": "Jag har lärat mig och svenska och pluggade svenska i helgen Det var en bra Helen men jag var inte så pigg på helgen eftersom jag sitter hela tiden  och pluggade svenska  Det är ofta göra  som fritidaktivitet på helgerna Han kanske jag spelar  Kanske spelar jag volleyboll eller cyklar jag i skogen  cykla  eller cykla i staden  alla går Mycket bra och gillar jag  Ja  allt",
+        "seconds": 86
+      },
+      "expected": null,
+      "correct": null
+    },
+    {
+      "id": "t4",
+      "section": "tala-1",
+      "type": "speak",
+      "tags": [
+        "tal.interaktion",
+        "tal.berätta",
+        "verb.futurum"
+      ],
+      "prompt": "Del 1 – Fråga 4",
+      "given": {
+        "recording": "082-tala-swedex-2__t4__20261203-125228.webm",
+        "transcript": "Jag har inga special  plan for you  Jag ska  ha en lite fest med min vänner i Uppsala Men vi bara pratat om det Vi måste börja  planera  den första  den fest  i sommaren På sommaren  ska jag  och bil  till Norge Ja  gillar att vara i  natur  och jag tror att natur i Norge är vacker i sommaren  är vacker i sovrum  Jag gillar att",
+        "seconds": 90
+      },
+      "expected": null,
+      "correct": null
+    },
+    {
+      "id": "t5",
+      "section": "tala-2a",
+      "type": "speak",
+      "tags": [
+        "tal.annons",
+        "tal.interaktion"
+      ],
+      "prompt": "Del 2 A – Frågor 1 och 2",
+      "given": {
+        "recording": "082-tala-swedex-2__t5__20261203-125423.webm",
+        "transcript": "annonser handlar om en kurs för ni börjar det som vill att klara  sig Dance det går 6 * Igår du det ska gå det ska gå bara sex gånger  och det ska börja  i den 15 januari  det ska det kursen Och Dansstudio ligger",
+        "seconds": 55
+      },
+      "expected": null,
+      "correct": null
+    },
+    {
+      "id": "t6",
+      "section": "tala-2a",
+      "type": "speak",
+      "tags": [
+        "tal.annons",
+        "tal.interaktion",
+        "hör.siffror"
+      ],
+      "prompt": "Del 2 A – Frågor 3 och 4",
+      "given": {
+        "recording": "082-tala-swedex-2__t6__20261203-125516.webm",
+        "transcript": "kursen kostar 900 kr per person om du om du är en par Du får rabatt det blir  en tusen 1600 Men du behov är inte ha Partner Du kan få på ett par en partner på kursen kanske",
+        "seconds": 43
+      },
+      "expected": null,
+      "correct": null
+    },
+    {
+      "id": "t7",
+      "section": "tala-2a",
+      "type": "speak",
+      "tags": [
+        "tal.annons",
+        "tal.argumentera"
+      ],
+      "prompt": "Del 2 A – Fråga 5",
+      "given": {
+        "recording": "082-tala-swedex-2__t7__20261203-125605.webm",
+        "transcript": "Jag gillar att dansa och jag  är jag kan inte dansa så jag gärna jag  en mal på den kursen  där lite dyrt för mig men kanske jag spara lite",
+        "seconds": 41
+      },
+      "expected": null,
+      "correct": null
+    },
+    {
+      "id": "t8",
+      "section": "tala-2b",
+      "type": "speak",
+      "tags": [
+        "tal.annons.fråga",
+        "tal.interaktion",
+        "ordföljd.fråga"
+      ],
+      "prompt": "Del 2 B – Ställ frågor om annonsen. Använd tipsen i rutan och ställ gärna egna frågor.",
+      "given": {
+        "recording": "082-tala-swedex-2__t8__20261203-125751.webm",
+        "transcript": "Vad är annonser om När går båten  Hur kostar Vad kostar barn  Vad kostar det för barn  kan man boka  på en hemsidan eller måste man ringa  Hur kan man  få lunch  är det är lunch  igår i priset  och Vad är lunchen  vad det ska lunchen  vara",
+        "seconds": 81
+      },
+      "expected": null,
+      "correct": null
+    },
+    {
+      "id": "t9",
+      "section": "tala-3",
+      "type": "speak",
+      "tags": [
+        "tal.argumentera",
+        "tal.berätta"
+      ],
+      "prompt": "Del 3 – Mat och måltider",
+      "given": {
+        "recording": "082-tala-swedex-2__t9__20261203-130012.webm",
+        "transcript": "Jag gillar att  jag gillar att laga mat hemma  Du kan använda  vad de man kan använda vad man helst och så där en bra Fritid aktivitet för mig  men jag förstår om man  kan inte laga mat  som  bra  an restaurangen  eller Restaurangen har olika  maten på menyn  så Men kan  gå och äter på restaurang också Det är bra Det bror om du har Om du har pengar  eller tid när jag gör det Jag tror  ja ofta laga mat hemma men jag  jag är inte så skillnad med screen så jag ofta när jag  vilja att äta kyckling Ja att ta i en restaurang",
+        "seconds": 126
+      },
+      "expected": null,
+      "correct": null
+    },
+    {
+      "id": "t10",
+      "section": "tala-3",
+      "type": "speak",
+      "tags": [
+        "tal.berätta",
+        "tal.jämföra"
+      ],
+      "prompt": "Del 3 – Följdfråga",
+      "given": {
+        "recording": "082-tala-swedex-2__t10__20261203-130231.webm",
+        "transcript": "mat i Sverige är har  mindre  material  and mat Iran mat Iran tar lång tid  innan  du kan äta  du måste  vara  du måste  vara Du måste hinner för att  om du vill jag precis mat  Vi har Mange  driletten mat  mer än jag har sett i Sverige  Jag gillar gula det mat mest  så  jag hoppas att jag kan köpa en  grill plats Ja jag hoppas att jag hade Skrill plats nära min lägenhet men jag har inte",
+        "seconds": 115
+      },
+      "expected": null,
+      "correct": null
+    },
+    {
+      "id": "t11",
+      "section": "tala-3",
+      "type": "speak",
+      "tags": [
+        "tal.argumentera",
+        "tal.interaktion"
+      ],
+      "prompt": "Del 3 – Säg emot artigt",
+      "given": {
+        "recording": "082-tala-swedex-2__t11__20261203-130445.webm",
+        "transcript": "Jag håller inte med jag tror att det är inte hälsosamt att  att inte ta mat som är lagade och sommardagar jag  Jag lagar mat varje dag  och  jag  spara inte mat på nästa dagen  Jag tycker att mat som är lagade på samma dag  har mer  hälsosamt  Hälsa som saker på det  Ja och jag förstår  att det kan ta mycket tid  för att handla mat varje dag  men jag har tid och jag tycker att min  häls Hälsa är  viktigare  än min tid",
+        "seconds": 115
+      },
+      "expected": null,
+      "correct": null
+    }
+  ],
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+  "savedAt": "2026-12-03T13:04:50"
+}

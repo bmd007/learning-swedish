@@ -528,3 +528,8 @@
   085 Del 2 A ad facts + key-word pronunciation, 086 Del 3 svar–skäl–exempel. Audio: Chatterbox (edge-tts dropped lines again).
 - 082 (new speaking mock) ready, audio checked; one draft with only t1 (learner started before audio was done).
 - **Next step:** learner does 083–086, then 082 as re-test. Grade speak items.
+
+## 2026-12-03 – 082 speaking mock graded: A2 pass, better than 036
+- Taken before the micro lessons. Good: V2 after time words, *Jag håller inte med* + reason + concession (t11), real questions in Del 2 B.
+- Remaining: Del 2 B opener/lunch/boka, *också/ofta* position, *när* = weekday + time, skipped second half of questions.
+- **Next step:** 083 + 086 first (biggest gain), then 084/085. Exam 2026-12-04.
