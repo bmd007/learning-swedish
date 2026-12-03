@@ -1,0 +1,404 @@
+{
+ "id": "088-tala-swedex-4",
+ "title": "Tala – som på Swedex 4",
+ "titleEn": "Speaking – Swedex style 4",
+ "mode": "exam",
+ "minutes": 18,
+ "intro": "Ett muntligt prov i fyra delar, som på Swedex A2B1: vardagsfrågor, svara om en annons, fråga om en annons och prata om ett ämne med bilder. Examinatorn ställer frågor, du spelar in dina svar. Använd Chrome, tillåt mikrofonen och prata tydligt. Allt sparas direkt.",
+ "introEn": "A 4-part speaking test like Swedex A2B1. The examiner asks, you record. Use Chrome, allow the microphone, speak clearly.",
+ "sections": [
+  {
+   "id": "tala-1",
+   "title": "Del 1: Vardagsfrågor",
+   "titleEn": "Part 1: Everyday questions",
+   "instructions": "Ingen text, inga bilder. Examinatorn ställer en fråga i taget, med följdfrågor. Lyssna, klicka på ”Spela in” och svara. Säg mer än en mening – berätta och ge exempel.",
+   "instructionsEn": "No paper. One question at a time with follow-ups. Give more than one sentence: explain, give examples.",
+   "items": [
+    {
+     "id": "t1",
+     "type": "speak",
+     "tags": [
+      "tal.interaktion",
+      "tal.berätta"
+     ],
+     "maxSeconds": 90,
+     "q": "Del 1 – Fråga 1",
+     "audio": {
+      "id": "e1",
+      "maxPlays": 2,
+      "strict": false,
+      "speakers": {
+       "Examinator": {
+        "voice": "f",
+        "cast": "swedex-examinator"
+       }
+      },
+      "script": [
+       {
+        "speaker": "Examinator",
+        "text": "Hej och välkommen! Vad heter du, och vad gör du just nu – jobbar du eller studerar du? … Hur länge har du gjort det?"
+       }
+      ]
+     }
+    },
+    {
+     "id": "t2",
+     "type": "speak",
+     "tags": [
+      "tal.interaktion",
+      "tal.berätta"
+     ],
+     "maxSeconds": 90,
+     "q": "Del 1 – Fråga 2",
+     "audio": {
+      "id": "e2",
+      "maxPlays": 2,
+      "strict": false,
+      "speakers": {
+       "Examinator": {
+        "voice": "f",
+        "cast": "swedex-examinator"
+       }
+      },
+      "script": [
+       {
+        "speaker": "Examinator",
+        "text": "Berätta om ditt hem. Bor du i lägenhet eller hus? … Vad tycker du om dina grannar?"
+       }
+      ]
+     }
+    },
+    {
+     "id": "t3",
+     "type": "speak",
+     "tags": [
+      "tal.interaktion",
+      "tal.berätta"
+     ],
+     "maxSeconds": 90,
+     "q": "Del 1 – Fråga 3",
+     "audio": {
+      "id": "e3",
+      "maxPlays": 2,
+      "strict": false,
+      "speakers": {
+       "Examinator": {
+        "voice": "f",
+        "cast": "swedex-examinator"
+       }
+      },
+      "script": [
+       {
+        "speaker": "Examinator",
+        "text": "Var brukar du handla mat? … Handlar du något på nätet? Varför, eller varför inte?"
+       }
+      ]
+     }
+    },
+    {
+     "id": "t4",
+     "type": "speak",
+     "tags": [
+      "tal.interaktion",
+      "tal.berätta",
+      "verb.preteritum"
+     ],
+     "maxSeconds": 90,
+     "q": "Del 1 – Fråga 4",
+     "audio": {
+      "id": "e4",
+      "maxPlays": 2,
+      "strict": false,
+      "speakers": {
+       "Examinator": {
+        "voice": "f",
+        "cast": "swedex-examinator"
+       }
+      },
+      "script": [
+       {
+        "speaker": "Examinator",
+        "text": "Finns det någon högtid som du tycker mycket om? … Hur firade du den förra gången?"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "tala-2a",
+   "title": "Del 2 A: Svara om en annons",
+   "titleEn": "Part 2 A: Answer about an ad",
+   "instructions": "Du ser annonsen. Du har 30 sekunder att läsa. Sedan ställer examinatorn frågor. Svara med fakta från annonsen.",
+   "instructionsEn": "You see the ad. 30 seconds to read, then the examiner asks about it. Answer with facts from the ad.",
+   "parts": [
+    {
+     "heading": "Annons A",
+     "passageTitle": "Annons A",
+     "passage": "Språkcafé på biblioteket\nStadsbiblioteket, Örebro\n\n• prata svenska med andra i lugn och ro\n• onsdagar kl. 17–19\n• start: 21 januari\n• alla nivåer är välkomna\n• ingen anmälan – kom bara!\n\nGratis. Kaffe och kanelbulle: 10 kr\n\nFrågor? Ring 019-555 30 40",
+     "image": {
+      "src": "/materials/video/088-tala-swedex-4/ad-a.jpg",
+      "alt": "Fyra foton: gamla böcker i en hylla, ett café med människor, en kanelbulle med kaffe och tre kvinnor som pratar och skrattar",
+      "credit": "Foton: Pixabay"
+     },
+     "items": [
+      {
+       "id": "t5",
+       "type": "speak",
+       "tags": [
+        "tal.annons",
+        "tal.interaktion"
+       ],
+       "maxSeconds": 120,
+       "q": "Del 2 A – Frågor 1 och 2",
+       "audio": {
+        "id": "e5",
+        "maxPlays": 2,
+        "strict": false,
+        "speakers": {
+         "Examinator": {
+          "voice": "f",
+          "cast": "swedex-examinator"
+         }
+        },
+        "script": [
+         {
+          "speaker": "Examinator",
+          "text": "Nu får du en annons. Du har trettio sekunder på dig att läsa den."
+         },
+         {
+          "speaker": "Examinator",
+          "text": "Tiden är slut. Då börjar vi. Vad är det för annons? … Och när är språkcaféet?",
+          "pause": 30
+         }
+        ]
+       }
+      },
+      {
+       "id": "t6",
+       "type": "speak",
+       "tags": [
+        "tal.annons",
+        "tal.interaktion"
+       ],
+       "maxSeconds": 120,
+       "q": "Del 2 A – Frågor 3 och 4",
+       "audio": {
+        "id": "e6",
+        "maxPlays": 2,
+        "strict": false,
+        "speakers": {
+         "Examinator": {
+          "voice": "f",
+          "cast": "swedex-examinator"
+         }
+        },
+        "script": [
+         {
+          "speaker": "Examinator",
+          "text": "Vad kostar det att vara med? … Och måste man anmäla sig?"
+         }
+        ]
+       }
+      },
+      {
+       "id": "t7",
+       "type": "speak",
+       "tags": [
+        "tal.annons",
+        "tal.argumentera"
+       ],
+       "maxSeconds": 90,
+       "q": "Del 2 A – Fråga 5",
+       "audio": {
+        "id": "e7",
+        "maxPlays": 2,
+        "strict": false,
+        "speakers": {
+         "Examinator": {
+          "voice": "f",
+          "cast": "swedex-examinator"
+         }
+        },
+        "script": [
+         {
+          "speaker": "Examinator",
+          "text": "Skulle du vilja gå på ett språkcafé? Varför, eller varför inte?"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tala-2b",
+   "title": "Del 2 B: Fråga om en annons",
+   "titleEn": "Part 2 B: Ask about an ad",
+   "instructions": "Du ser annons B och rutan Frågor. Nu ställer du frågor till examinatorn. Ställ hela frågor – verbet först eller ett frågeord först. Avsluta med: Tack, då vet jag allt.",
+   "instructionsEn": "You see ad B and the Frågor box. Ask the examiner full questions. End with: Tack, då vet jag allt.",
+   "parts": [
+    {
+     "heading": "Annons B",
+     "passageTitle": "Annons B",
+     "passage": "Bussresa till Oslo!\nTre dagar, 13–15 mars\n\n• buss från Göteborg, avgång kl. 7.00\n• två nätter på hotell i centrum\n• frukost varje morgon\n• guidad tur i Oslo på lördag\n\nPris: 2 300 kr/person, barn 4–12 år 1 500 kr\nEnkelrum: +500 kr\nBoka senast 15 februari: www.resbolaget.se\n\nFrågor:\nnär, åka?\nhotell?\npris, barn?\nfrukost?",
+     "image": {
+      "src": "/materials/video/088-tala-swedex-4/ad-b.jpg",
+      "alt": "Fyra foton: en röd buss, operahuset i Oslo, ett hotellrum och frukost med ägg och tomater",
+      "credit": "Foton: Pixabay"
+     },
+     "items": [
+      {
+       "id": "t8",
+       "type": "speak",
+       "tags": [
+        "tal.annons.fråga",
+        "tal.interaktion",
+        "ordföljd.fråga"
+       ],
+       "maxSeconds": 180,
+       "q": "Del 2 B – Ställ frågor om annonsen. Använd tipsen i rutan och ställ gärna egna frågor.",
+       "qEn": "Ask one full question per tip, then one of your own.",
+       "bullets": [
+        "När åker bussen?",
+        "Var ligger hotellet?",
+        "Vad kostar det för barn?",
+        "Ingår frukost?",
+        "Din egen fråga",
+        "Tack, då vet jag allt."
+       ],
+       "audio": {
+        "id": "e8",
+        "maxPlays": 2,
+        "strict": false,
+        "speakers": {
+         "Examinator": {
+          "voice": "f",
+          "cast": "swedex-examinator"
+         }
+        },
+        "script": [
+         {
+          "speaker": "Examinator",
+          "text": "Nu byter vi annons. Du ska fråga mig om annonsen. Här är några tips i rutan. Du får också fråga om andra saker. Varsågod."
+         }
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tala-3",
+   "title": "Del 3: Samtal om ett ämne",
+   "titleEn": "Part 3: Discussion",
+   "instructions": "Du ser en sida med bilder om hälsa och träning. Examinatorn ställer frågor. Säg vad du tycker, ge skäl och berätta något från ditt liv. Du kan hålla med eller säga emot artigt.",
+   "instructionsEn": "A page of photos about health and exercise. Give your opinion, reasons, something from your life. Agree or disagree politely.",
+   "parts": [
+    {
+     "heading": "Hälsa och träning",
+     "image": {
+      "src": "/materials/video/088-tala-swedex-4/ad-del3.jpg",
+      "alt": "Åtta foton: en löpare på en väg, en man som tränar med vikter, en kvinna som gör yoga, morötter, en katt som sover, en skogsväg, två personer som cyklar till jobbet och en läkare vid datorn",
+      "credit": "Foton: Pixabay"
+     },
+     "items": [
+      {
+       "id": "t9",
+       "type": "speak",
+       "tags": [
+        "tal.argumentera",
+        "tal.berätta"
+       ],
+       "maxSeconds": 210,
+       "q": "Del 3 – Hälsa och träning",
+       "bullets": [
+        "Din åsikt",
+        "Två skäl",
+        "Ett exempel från ditt liv"
+       ],
+       "audio": {
+        "id": "e9",
+        "maxPlays": 2,
+        "strict": false,
+        "speakers": {
+         "Examinator": {
+          "voice": "f",
+          "cast": "swedex-examinator"
+         }
+        },
+        "script": [
+         {
+          "speaker": "Examinator",
+          "text": "Nu ska vi prata om hälsa och träning. Titta på bilderna. Vad gör du för att må bra? Berätta!"
+         }
+        ]
+       }
+      },
+      {
+       "id": "t10",
+       "type": "speak",
+       "tags": [
+        "tal.berätta",
+        "tal.jämföra"
+       ],
+       "maxSeconds": 180,
+       "q": "Del 3 – Följdfråga",
+       "audio": {
+        "id": "e10",
+        "maxPlays": 2,
+        "strict": false,
+        "speakers": {
+         "Examinator": {
+          "voice": "f",
+          "cast": "swedex-examinator"
+         }
+        },
+        "script": [
+         {
+          "speaker": "Examinator",
+          "text": "Tror du att folk i Sverige tränar mer än folk i ditt hemland? Varför? … Och hur rörde du dig när du var barn?"
+         }
+        ]
+       }
+      },
+      {
+       "id": "t11",
+       "type": "speak",
+       "tags": [
+        "tal.argumentera",
+        "tal.interaktion"
+       ],
+       "maxSeconds": 150,
+       "q": "Del 3 – Säg emot artigt",
+       "bullets": [
+        "Jag förstår, men…",
+        "Ditt skäl",
+        "Ett exempel"
+       ],
+       "audio": {
+        "id": "e11",
+        "maxPlays": 2,
+        "strict": false,
+        "speakers": {
+         "Examinator": {
+          "voice": "f",
+          "cast": "swedex-examinator"
+         }
+        },
+        "script": [
+         {
+          "speaker": "Examinator",
+          "text": "Jag tycker att det är onödigt att träna om man äter nyttig mat. Maten är det viktigaste. Vad säger du om det? Håller du med?"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
