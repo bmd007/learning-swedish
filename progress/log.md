@@ -521,3 +521,10 @@
 - 037 writing: content bra, structure OK, formell korrekthet svag (å/ä/ö spelling, *Det gör bra med mig*, *inte heller*).
 - Mocks now: reading 070 official 22/30, 068 27/30, 073 28/30; listening 059 25/30. Ready for B1 in reading and listening.
 - **Next step:** exam 2026-12-04. After: grade any mocks left, then SFI D plan.
+
+## 2026-12-03 – 036 speaking mock graded (borderline A2) → micro lessons 083–086
+- 036: kept talking, Del 1 OK; Del 2 B weak (questions from tips), V2 slips, ad facts unclear, Del 3 circular. Feedback file has details.
+- Learner asked for many very small lessons for the weak parts: 083 tips → questions, 084 verb on place 2 (+ en/ett, mina, dig),
+  085 Del 2 A ad facts + key-word pronunciation, 086 Del 3 svar–skäl–exempel. Audio: Chatterbox (edge-tts dropped lines again).
+- 082 (new speaking mock) ready, audio checked; one draft with only t1 (learner started before audio was done).
+- **Next step:** learner does 083–086, then 082 as re-test. Grade speak items.
