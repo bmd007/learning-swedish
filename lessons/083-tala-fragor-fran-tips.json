@@ -1,0 +1,314 @@
+{
+ "id": "083-tala-fragor-fran-tips",
+ "title": "Del 2 B: från tips till fråga",
+ "titleEn": "Part 2 B: from tip to question",
+ "mode": "practice",
+ "minutes": 8,
+ "intro": "I Del 2 B ser du en annons och en ruta med tips, till exempel: bastu? pris, barn? Du gör en hel fråga av varje tips. Det finns bara fyra mönster.",
+ "introEn": "In Part 2 B you see an ad and a box of tips (bastu? pris, barn?). Turn each tip into one full question. Only four patterns.",
+ "sections": [
+  {
+   "id": "monster",
+   "title": "Fyra mönster",
+   "titleEn": "Four patterns",
+   "instructions": "Läs och lyssna.",
+   "instructionsEn": "Read and listen.",
+   "parts": [
+    {
+     "heading": "Mönstren",
+     "audio": {
+      "id": "m1",
+      "title": "Exempel: skidhelg i Åre",
+      "maxPlays": 3,
+      "speakers": {
+       "Mahdi": {
+        "voice": "m"
+       },
+       "Examinator": {
+        "voice": "f",
+        "cast": "swedex-examinator"
+       }
+      },
+      "script": [
+       {
+        "speaker": "Mahdi",
+        "text": "Var ligger stugan?"
+       },
+       {
+        "speaker": "Examinator",
+        "text": "Den ligger i Åre, nära backen."
+       },
+       {
+        "speaker": "Mahdi",
+        "text": "Finns det bastu i stugan?"
+       },
+       {
+        "speaker": "Examinator",
+        "text": "Ja, det finns bastu."
+       },
+       {
+        "speaker": "Mahdi",
+        "text": "Vad kostar det för en familj?"
+       },
+       {
+        "speaker": "Examinator",
+        "text": "Sju tusen niohundra kronor."
+       },
+       {
+        "speaker": "Mahdi",
+        "text": "Vad är webbadressen?"
+       },
+       {
+        "speaker": "Examinator",
+        "text": "Den är arestugor punkt se."
+       },
+       {
+        "speaker": "Mahdi",
+        "text": "Ingår frukost i priset?"
+       },
+       {
+        "speaker": "Examinator",
+        "text": "Ja, frukost ingår varje morgon."
+       },
+       {
+        "speaker": "Mahdi",
+        "text": "Tack, då vet jag allt."
+       }
+      ]
+     },
+     "image": {
+      "src": "/materials/video/036-tala-swedex/ad-b.jpg",
+      "alt": "Fyra foton: en skidbacke, en stuga i snön, en bastu och en person på snöskor",
+      "credit": "Foton: Pixabay"
+     },
+     "items": [
+      {
+       "id": "i1",
+       "type": "info",
+       "md": "**Tips → fråga. Fyra mönster:**\n\n| Tips | Fråga |\n|---|---|\n| **bastu? wifi? parkering?** (finns det?) | **Finns det** bastu? |\n| **frukost? lunch?** (i priset?) | **Ingår** frukost i priset? |\n| **pris? pris, barn?** | **Vad kostar** det? **Vad kostar** det för barn? |\n| **när? var? hur länge? boka?** | **När börjar** kursen? **Var ligger** stugan? **Hur bokar man?** |\n\n**Regel:** ja/nej-fråga → **verbet först** (*Finns det…? Ingår…? Kan man…?*).\nFrågeord → **frågeord + verb** (*När börjar…? Var ligger…?*).\n\n**فارسی:** در فارسی می‌گوییم «سونا هست؟» – فعل آخر است. در سوئدی فعل **اول** می‌آید: **Finns det** bastu?\n\n**Fråga inte** *Vad är annonsen?* – du ser den ju. Fråga om **detaljer**: tid, plats, pris, vad som ingår."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ova",
+   "title": "Gör frågan",
+   "titleEn": "Make the question",
+   "instructions": "Välj eller bygg frågan.",
+   "instructionsEn": "Pick or build the question.",
+   "items": [
+    {
+     "id": "q1",
+     "type": "mcq",
+     "tags": [
+      "tal.annons.fråga",
+      "ordföljd.fråga"
+     ],
+     "q": "Tips: parkering?",
+     "options": [
+      "Finns det parkering?",
+      "Det finns parkering?",
+      "Parkering finns?"
+     ],
+     "answer": 0,
+     "explain": "Ja/nej-fråga: verbet först. **Finns det** parkering?"
+    },
+    {
+     "id": "q2",
+     "type": "mcq",
+     "tags": [
+      "tal.annons.fråga",
+      "ordföljd.fråga"
+     ],
+     "q": "Tips: pris, barn?",
+     "options": [
+      "Vad är barn?",
+      "Vad kostar det för barn?",
+      "Kostar barn?"
+     ],
+     "answer": 1,
+     "explain": "Pris → **Vad kostar det för** barn?"
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "tags": [
+      "tal.annons.fråga",
+      "ordföljd.fråga"
+     ],
+     "q": "Tips: lunch?",
+     "options": [
+      "Lunch ingår?",
+      "Vad är lunchen?",
+      "Ingår lunch i priset?"
+     ],
+     "answer": 2,
+     "explain": "I priset? → **Ingår** lunch i priset?"
+    },
+    {
+     "id": "q4",
+     "type": "mcq",
+     "tags": [
+      "tal.annons.fråga",
+      "ordföljd.fråga"
+     ],
+     "q": "Tips: boka?",
+     "options": [
+      "Hur bokar man?",
+      "Hur man bokar?",
+      "Boka man hur?"
+     ],
+     "answer": 0,
+     "explain": "Frågeord + verb + subjekt: **Hur bokar man?** (*hur man bokar* är bisats – inte en fråga.)"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "tags": [
+      "tal.annons.fråga",
+      "ordföljd.fråga"
+     ],
+     "q": "Sätt orden i rätt ordning.",
+     "qEn": "Put the words in order.",
+     "words": [
+      "börjar",
+      "När",
+      "kursen"
+     ],
+     "answers": [
+      "När börjar kursen"
+     ],
+     "explain": "Frågeord + verb + subjekt."
+    },
+    {
+     "id": "q6",
+     "type": "order",
+     "tags": [
+      "tal.annons.fråga",
+      "ordföljd.fråga"
+     ],
+     "q": "Sätt orden i rätt ordning.",
+     "qEn": "Put the words in order.",
+     "words": [
+      "Finns",
+      "stugan",
+      "det",
+      "wifi",
+      "i"
+     ],
+     "answers": [
+      "Finns det wifi i stugan"
+     ],
+     "explain": "Ja/nej-fråga: verbet först."
+    },
+    {
+     "id": "q7",
+     "type": "order",
+     "tags": [
+      "tal.annons.fråga",
+      "ordföljd.fråga"
+     ],
+     "q": "Sätt orden i rätt ordning.",
+     "qEn": "Put the words in order.",
+     "words": [
+      "med",
+      "hund",
+      "ta",
+      "man",
+      "Kan"
+     ],
+     "answers": [
+      "Kan man ta med hund"
+     ],
+     "explain": "Kan man …? = Can you …? (verbet först)"
+    },
+    {
+     "id": "q8",
+     "type": "order",
+     "tags": [
+      "tal.annons.fråga",
+      "ordföljd.fråga"
+     ],
+     "q": "Sätt orden i rätt ordning.",
+     "qEn": "Put the words in order.",
+     "words": [
+      "Var",
+      "hotellet",
+      "ligger"
+     ],
+     "answers": [
+      "Var ligger hotellet"
+     ],
+     "explain": "Frågeord + verb + subjekt."
+    },
+    {
+     "id": "q9",
+     "type": "gap",
+     "tags": [
+      "tal.annons.fråga"
+     ],
+     "q": "Hur mycket ___ biljetten?",
+     "base": "kosta",
+     "answers": [
+      "kostar"
+     ],
+     "explain": "Hur mycket **kostar** biljetten? (presens -ar)"
+    }
+   ]
+  },
+  {
+   "id": "nu-du",
+   "title": "Nu du",
+   "titleEn": "Your turn",
+   "instructions": "Läs annonsen. Ställ en hel fråga för varje tips. Sedan en egen fråga. Avsluta: Tack, då vet jag allt.",
+   "instructionsEn": "Read the ad. One full question per tip, then one of your own. End: Tack, då vet jag allt.",
+   "parts": [
+    {
+     "heading": "Annons",
+     "passageTitle": "Hyr en cykel på Gotland!",
+     "passage": "Hyr en cykel på Gotland!\nCykelbutiken vid hamnen i Visby\n\n• öppet varje dag 8–18, maj–september\n• vanlig cykel 150 kr/dag, elcykel 300 kr/dag\n• hjälm och lås ingår\n• barnsits finns\n\nBoka på www.gotlandscykel.se\n\nFrågor:\nöppet?\npris, elcykel?\nhjälm?\nbarn?\nboka?",
+     "items": [
+      {
+       "id": "s1",
+       "type": "speak",
+       "tags": [
+        "tal.annons.fråga",
+        "ordföljd.fråga",
+        "tal.interaktion"
+       ],
+       "q": "Ställ frågor om annonsen. En fråga per tips + en egen.",
+       "maxSeconds": 120,
+       "bullets": [
+        "öppet? → När …?",
+        "pris, elcykel? → Vad kostar …?",
+        "hjälm? → Ingår …?",
+        "barn? → Finns det …?",
+        "boka? → Hur …?",
+        "Din egen fråga",
+        "Tack, då vet jag allt."
+       ],
+       "audio": {
+        "id": "e1",
+        "maxPlays": 3,
+        "strict": false,
+        "speakers": {
+         "Examinator": {
+          "voice": "f",
+          "cast": "swedex-examinator"
+         }
+        },
+        "script": [
+         {
+          "speaker": "Examinator",
+          "text": "Nu ska du fråga mig om annonsen. Använd tipsen i rutan. Varsågod."
+         }
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

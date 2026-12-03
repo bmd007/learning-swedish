@@ -1,0 +1,278 @@
+{
+ "id": "086-tala-asikt-skal-exempel",
+ "title": "Del 3: svar, skäl, exempel",
+ "titleEn": "Part 3: answer, reason, example",
+ "mode": "practice",
+ "minutes": 9,
+ "intro": "I Del 3 vill examinatorn höra din åsikt. Svara på själva frågan i första meningen. Sedan ett skäl och ett exempel. Tre steg – varje gång.",
+ "introEn": "In Part 3 the examiner wants your opinion. Answer the actual question in the first sentence, then a reason, then an example. Three steps, every time.",
+ "sections": [
+  {
+   "id": "modell",
+   "title": "Tre steg",
+   "titleEn": "Three steps",
+   "instructions": "Lyssna på modellsvaret. Hitta de tre stegen.",
+   "instructionsEn": "Listen to the model answer. Find the three steps.",
+   "parts": [
+    {
+     "heading": "Modellsvar",
+     "image": {
+      "src": "/materials/video/036-tala-swedex/ad-del3.jpg",
+      "alt": "Åtta foton om fritid och hobbyer",
+      "credit": "Foton: Pixabay"
+     },
+     "audio": {
+      "id": "m1",
+      "title": "Aktiv eller vila?",
+      "maxPlays": 3,
+      "speakers": {
+       "Examinator": {
+        "voice": "f",
+        "cast": "swedex-examinator"
+       },
+       "Mahdi": {
+        "voice": "m"
+       }
+      },
+      "script": [
+       {
+        "speaker": "Examinator",
+        "text": "Vad tycker du är viktigast när man är ledig: att vara aktiv eller att vila?"
+       },
+       {
+        "speaker": "Mahdi",
+        "text": "Jag tycker att det är viktigast att vara aktiv. Det är eftersom jag sitter vid datorn hela dagen på jobbet. Till exempel spelar jag volleyboll två gånger i veckan, och efteråt mår jag mycket bättre. Men jag förstår att man ibland behöver vila också."
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "i1",
+       "type": "info",
+       "md": "**Tre steg:**\n\n1. **Svar** – säg vad du tycker, direkt: *Jag tycker att det är viktigast att **vara aktiv**.*\n2. **Skäl** – *eftersom … / Det är för att …*\n3. **Exempel** – *Till exempel … / När jag …*\n(+ bonus: *Men jag förstår att …*)\n\n**Om examinatorn säger något du inte håller med om:**\n- **Jag håller med.** / **Jag håller inte med**, för att …  (*inte* före *med*!)\n- **Det beror på** … (situationen, vädret, personen)\n- **Å ena sidan** …, **å andra sidan** …\n\n**Om barndomen:** **När jag var barn brukade jag** spela fotboll. (*brukade* = used to, عادت داشتم)\n\n**Undvik cirkeln:** *Det viktigaste med en fritidsaktivitet är att man har en fritidsaktivitet* – det säger inget. Säg **vad** och **varför**."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ova",
+   "title": "Öva",
+   "titleEn": "Practise",
+   "instructions": "Välj eller bygg.",
+   "instructionsEn": "Choose or build.",
+   "items": [
+    {
+     "id": "q1",
+     "type": "mcq",
+     "tags": [
+      "tal.argumentera"
+     ],
+     "q": "Fråga: Bo i stan eller på landet – vad är bäst? Vilket svar börjar rätt?",
+     "options": [
+      "Det finns många saker man kan göra.",
+      "Jag tycker att det är bäst att bo i stan, eftersom allt är nära.",
+      "Stan och landet är två ställen."
+     ],
+     "answer": 1,
+     "explain": "Första meningen = **svaret** + skäl."
+    },
+    {
+     "id": "q2",
+     "type": "mcq",
+     "tags": [
+      "tal.argumentera"
+     ],
+     "q": "Fråga: Ska barn ha mobil i skolan? Vilket svar har svar + skäl + exempel?",
+     "options": [
+      "Jag tycker inte det, eftersom de inte koncentrerar sig. Till exempel tittar min brorson på mobilen hela lektionen.",
+      "Mobiler är vanliga idag och alla har mobil.",
+      "Det är en svår fråga om mobiler."
+     ],
+     "answer": 0,
+     "explain": "Svar (*Jag tycker inte det*) + skäl (*eftersom …*) + exempel (*Till exempel …*)."
+    },
+    {
+     "id": "q3",
+     "type": "order",
+     "tags": [
+      "tal.argumentera",
+      "ordföljd.adverb"
+     ],
+     "q": "Sätt orden i rätt ordning.",
+     "qEn": "Put the words in order.",
+     "words": [
+      "inte",
+      "Jag",
+      "håller",
+      "med"
+     ],
+     "answers": [
+      "Jag håller inte med"
+     ],
+     "explain": "*inte* före *med*: Jag håller **inte med**."
+    },
+    {
+     "id": "q4",
+     "type": "order",
+     "tags": [
+      "tal.argumentera"
+     ],
+     "q": "Sätt orden i rätt ordning.",
+     "qEn": "Put the words in order.",
+     "words": [
+      "på",
+      "Det",
+      "beror",
+      "situationen"
+     ],
+     "answers": [
+      "Det beror på situationen"
+     ],
+     "explain": "**Det beror på** … = It depends on …"
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "tags": [
+      "tal.berätta",
+      "ordföljd.inversion"
+     ],
+     "q": "Sätt orden i rätt ordning.",
+     "qEn": "Put the words in order.",
+     "words": [
+      "jag",
+      "fotboll",
+      "När",
+      "barn",
+      "brukade",
+      "jag",
+      "spela",
+      "var"
+     ],
+     "answers": [
+      "När jag var barn brukade jag spela fotboll",
+      "När jag var barn, brukade jag spela fotboll"
+     ],
+     "explain": "När-satsen = plats 1 → **brukade jag**."
+    },
+    {
+     "id": "q6",
+     "type": "gap",
+     "tags": [
+      "tal.argumentera"
+     ],
+     "q": "Till ___ cyklar jag till jobbet varje dag.",
+     "base": "",
+     "answers": [
+      "exempel"
+     ],
+     "explain": "**Till exempel** …"
+    }
+   ]
+  },
+  {
+   "id": "nu-du",
+   "title": "Nu du",
+   "titleEn": "Your turn",
+   "instructions": "Svara med tre steg: svar, skäl, exempel.",
+   "instructionsEn": "Answer in three steps: answer, reason, example.",
+   "items": [
+    {
+     "id": "s1",
+     "type": "speak",
+     "tags": [
+      "tal.argumentera"
+     ],
+     "q": "Bo i stan eller på landet?",
+     "maxSeconds": 90,
+     "bullets": [
+      "Svar: Jag tycker att det är bäst att …",
+      "Skäl: eftersom …",
+      "Exempel: Till exempel …"
+     ],
+     "audio": {
+      "id": "e1",
+      "maxPlays": 3,
+      "strict": false,
+      "speakers": {
+       "Examinator": {
+        "voice": "f",
+        "cast": "swedex-examinator"
+       }
+      },
+      "script": [
+       {
+        "speaker": "Examinator",
+        "text": "Vad tycker du är bäst: att bo i stan eller på landet? Varför?"
+       }
+      ]
+     }
+    },
+    {
+     "id": "s2",
+     "type": "speak",
+     "tags": [
+      "tal.argumentera",
+      "tal.interaktion"
+     ],
+     "q": "Säg emot artigt",
+     "maxSeconds": 90,
+     "bullets": [
+      "Jag håller inte med, för att …",
+      "Till exempel …",
+      "Men jag förstår att …"
+     ],
+     "audio": {
+      "id": "e2",
+      "maxPlays": 3,
+      "strict": false,
+      "speakers": {
+       "Examinator": {
+        "voice": "f",
+        "cast": "swedex-examinator"
+       }
+      },
+      "script": [
+       {
+        "speaker": "Examinator",
+        "text": "Jag tycker att det är slöseri med tid att träna. Det är bättre att vila på fritiden. Håller du med?"
+       }
+      ]
+     }
+    },
+    {
+     "id": "s3",
+     "type": "speak",
+     "tags": [
+      "tal.berätta",
+      "verb.preteritum"
+     ],
+     "q": "Barndomen",
+     "maxSeconds": 60,
+     "bullets": [
+      "När jag var barn brukade jag …",
+      "Det var roligt eftersom …"
+     ],
+     "audio": {
+      "id": "e3",
+      "maxPlays": 3,
+      "strict": false,
+      "speakers": {
+       "Examinator": {
+        "voice": "f",
+        "cast": "swedex-examinator"
+       }
+      },
+      "script": [
+       {
+        "speaker": "Examinator",
+        "text": "Vad brukade du göra på fritiden när du var barn?"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

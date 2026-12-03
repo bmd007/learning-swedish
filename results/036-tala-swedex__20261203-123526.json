@@ -1,0 +1,226 @@
+{
+  "lessonId": "036-tala-swedex",
+  "attemptId": "2026-12-03T11-13-40-655Z",
+  "final": true,
+  "mode": "exam",
+  "startedAt": "2026-12-03T11:13:55.843Z",
+  "finishedAt": "2026-12-03T11:35:26.779Z",
+  "durationMin": 22,
+  "currentSection": null,
+  "sectionMinutes": {
+    "tala-1": 8.3,
+    "tala-2a": 5.1,
+    "tala-2b": 1.9,
+    "tala-3": 6.2
+  },
+  "audioPlays": {
+    "e1": 1,
+    "e2": 2,
+    "e3": 2,
+    "e3b": 2,
+    "e4": 1,
+    "e5": 1,
+    "e5b": 1,
+    "e6": 1,
+    "e7": 2,
+    "e8": 2,
+    "e9": 2
+  },
+  "firstTry": {},
+  "flags": [
+    "t4"
+  ],
+  "score": {},
+  "items": [
+    {
+      "id": "t1",
+      "section": "tala-1",
+      "type": "speak",
+      "tags": [
+        "tal.interaktion",
+        "tal.berätta"
+      ],
+      "prompt": "Del 1 – Fråga 1",
+      "given": {
+        "recording": "036-tala-swedex__t1__20261203-121453.webm",
+        "transcript": "Hej jag heter Matti Jag kommer från Iran Jag har bott i Uppsala i åtta år åtta år  Jag spelar volleyboll i mitt i min ledig Team  jag  också cykla  nästan varje dag  eftersom jag gillar cykla  Var bor du idag",
+        "seconds": 48
+      },
+      "expected": null,
+      "correct": null
+    },
+    {
+      "id": "t2",
+      "section": "tala-1",
+      "type": "speak",
+      "tags": [
+        "tal.interaktion",
+        "tal.berätta"
+      ],
+      "prompt": "Del 1 – Fråga 2",
+      "given": {
+        "recording": "036-tala-swedex__t2__20261203-121643.webm",
+        "transcript": "Ja jag spelar volleyboll som Min hobby Jag spelade volleyboll Sedan var jag 12 år gammal  Idag jag spelar  to eller tre gånger per vecka  Jag tycker att volleyboll är en bra spel eftersom man kan spela men med en social  socialt spell  men kan säga  det är också  en  riktig  så det kan det kan vara  viktig är svar  att spela volleyboll  om du har om du spelar mot en bra lag",
+        "seconds": 89
+      },
+      "expected": null,
+      "correct": null
+    },
+    {
+      "id": "t3",
+      "section": "tala-1",
+      "type": "speak",
+      "tags": [
+        "tal.interaktion",
+        "tal.argumentera"
+      ],
+      "prompt": "Del 1 – Fråga 3",
+      "given": {
+        "recording": "036-tala-swedex__t3__20261203-122020.webm",
+        "transcript": "Jag tycker att måste jag lära mig att lära mig att prata svenska Eftersom jag bo  på och jobba i Sverige  Ja  jag gillar att prata med min kollegor  ovänner på svenska Jag jobbar i en företag  var  som jag kan  prata engelska med kollegor det går bra men jag tycker  jag kan försöka att prata svenska också  Jag är olika mot det varje dag  med olika kollegor  i  i för",
+        "seconds": 90
+      },
+      "expected": null,
+      "correct": null
+    },
+    {
+      "id": "t3b",
+      "section": "tala-1",
+      "type": "speak",
+      "tags": [
+        "tal.interaktion",
+        "tal.berätta"
+      ],
+      "prompt": "Del 1 – Fråga 4",
+      "given": {
+        "recording": "036-tala-swedex__t3b__20261203-122206.webm",
+        "transcript": "Jag börjar min dag  ofta med en mot med min kollegor och vi prata om vad vi ska göra  på den dagar  nästa gång jag  sedan Jag kanske är att äta frukost eller promenera lite några min lägenhet  får lunch  ibland  att jag  på restaurangen Jag gillar att  jag gillar att  köpa mat och laga mat  är själv",
+        "seconds": 90
+      },
+      "expected": null,
+      "correct": null
+    },
+    {
+      "id": "t4",
+      "section": "tala-2a",
+      "type": "speak",
+      "tags": [
+        "tal.annons",
+        "tal.interaktion"
+      ],
+      "prompt": "Del 2 A – Frågor 1 och 2",
+      "given": {
+        "recording": "036-tala-swedex__t4__20261203-122519.webm",
+        "transcript": "annonsen handlar om till en klättring Center i Göteborg var man kan ta en kurs  for klatring om klatring vara för ni börja på klättring  det är varje lördag i mars på morgonen från klockan 10 till 13  score och sela ingår  en och  Max 10 personer kan vara i varje gruppen priser Det kostar 250 kr men om du är still student du kan du få rabatt så Det kostar 150 bara  man kan boka på hennes hemsidan eller ringer dem  Vad tycker du om klättring",
+        "seconds": 120
+      },
+      "expected": null,
+      "correct": null
+    },
+    {
+      "id": "t5",
+      "section": "tala-2a",
+      "type": "speak",
+      "tags": [
+        "tal.annons",
+        "tal.interaktion"
+      ],
+      "prompt": "Del 2 A – Frågor 3 och 4",
+      "given": {
+        "recording": "036-tala-swedex__t5__20261203-122607.webm",
+        "transcript": "Det kostar 25 0 men om du är studenter du får 100 kr som rabatt så  du  Det kostar 150 för studenter priser i skor och celler",
+        "seconds": 33
+      },
+      "expected": null,
+      "correct": null
+    },
+    {
+      "id": "t5b",
+      "section": "tala-2a",
+      "type": "speak",
+      "tags": [
+        "tal.annons",
+        "tal.interaktion"
+      ],
+      "prompt": "Del 2 A – Fråga 5",
+      "given": {
+        "recording": "036-tala-swedex__t5b__20261203-122717.webm",
+        "transcript": "Jag tycker om att prova klättring men nu Jag har ont i min händerna så kanske jag försöker klättring i  Helsingborg  men det er en bra aktivitet man kan  lära  själv hur man kan balansera  i svar situationen  Har du provet klatring",
+        "seconds": 63
+      },
+      "expected": null,
+      "correct": null
+    },
+    {
+      "id": "t6",
+      "section": "tala-2b",
+      "type": "speak",
+      "tags": [
+        "tal.annons.fråga",
+        "tal.interaktion",
+        "ordföljd.fråga"
+      ],
+      "prompt": "Del 2 B – Ställ frågor om annonsen. Använd tipsen i rutan och ställ gärna egna frågor.",
+      "given": {
+        "recording": "036-tala-swedex__t6__20261203-122912.webm",
+        "transcript": "Vad är de annonser Vad handlar annonser om  vad är priset vad Var ligger stugan  can man få rabatt  har du  websidan  någon något webbsidan  Vad är priset for en family  tycker du om  Tycker du  om Bus 2  Ja jag gillar bastu  men det kan de kan  vara ditt  ja  tack för informationen",
+        "seconds": 87
+      },
+      "expected": null,
+      "correct": null
+    },
+    {
+      "id": "t7",
+      "section": "tala-3",
+      "type": "speak",
+      "tags": [
+        "tal.argumentera",
+        "tal.berätta"
+      ],
+      "prompt": "Del 3 – Fritid och hobbyer",
+      "given": {
+        "recording": "036-tala-swedex__t7__20261203-123127.webm",
+        "transcript": "Jag tycker att  de mest viktiga  om att ha en Fritid aktivitet  är Men ha en Fritid aktivitet Det är inte viktig vad du Vad gör du som Fritid aktivitet du kan göra vad som helst och vad som du gillar Du kan gå promenera eller du kan  läsa en bok du kan simma eller spela volleyboll eller fotboll  Jag spelar volleyboll ofta varje varje vecka  så  där  det går bra allt går bra  där  bara viktig om du någon sak här som aktivitet Jag tycker  du  tycker du är special aktivitet som går bra  till Fritid aktivitet",
+        "seconds": 104
+      },
+      "expected": null,
+      "correct": null
+    },
+    {
+      "id": "t8",
+      "section": "tala-3",
+      "type": "speak",
+      "tags": [
+        "tal.argumentera",
+        "tal.berätta"
+      ],
+      "prompt": "Del 3 – Följdfråga",
+      "given": {
+        "recording": "036-tala-swedex__t8__20261203-123320.webm",
+        "transcript": "Jag förstår man kan ha  lite fritid för  aktivitet att ha hobby  människor som har barn  har det svårare men  ja  håller inte med  Men kan har en svår en lite hobby  du kan man kan måler  eller Man kan promenera eller cykla däck de kan vara en bra hobby  Ja  gillar att promenera när jag har  inte när jag inte har fritid for  andra aktivitet",
+        "seconds": 92
+      },
+      "expected": null,
+      "correct": null
+    },
+    {
+      "id": "t9",
+      "section": "tala-3",
+      "type": "speak",
+      "tags": [
+        "tal.argumentera",
+        "tal.interaktion"
+      ],
+      "prompt": "Del 3 – Säg emot artigt",
+      "given": {
+        "recording": "036-tala-swedex__t9__20261203-123523.webm",
+        "transcript": "Jag håller med inte Det bror på  din situation om du har vänner  som kan  göra olika aktivitet  med du Jag tycker det är bättre om du  om man göra Fritid aktivitet tillsamma med vänner eller Kalle går  det om om du träffa människor Ofta du blir piggare men kan bli figure  men jag förstår om man är introvert  men kanske behöver inte mycket  kommunikation På  prova inte  att mutter vänner  flera gånger per vecka  Ja jag gillar att spela med min vänner som min fritidsaktivitet",
+        "seconds": 107
+      },
+      "expected": null,
+      "correct": null
+    }
+  ],
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+  "savedAt": "2026-12-03T12:35:26"
+}

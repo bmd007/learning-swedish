@@ -1,0 +1,288 @@
+{
+ "id": "085-tala-annons-fakta",
+ "title": "Del 2 A: säg annonsens fakta tydligt",
+ "titleEn": "Part 2 A: say the ad's facts clearly",
+ "mode": "practice",
+ "minutes": 9,
+ "intro": "I Del 2 A frågar examinatorn om annonsen. Du läser upp fakta: vad, när, pris, vad som ingår. Här tränar du sex fasta fraser och de svåra orden.",
+ "introEn": "In Part 2 A the examiner asks about the ad. You say the facts: what, when, price, what's included. Six fixed phrases and the tricky words.",
+ "sections": [
+  {
+   "id": "fraser",
+   "title": "Sex fraser",
+   "titleEn": "Six phrases",
+   "instructions": "Lyssna på ett modellsvar om klätterannonsen. Läs fraserna.",
+   "instructionsEn": "Listen to a model answer about the climbing ad. Read the phrases.",
+   "parts": [
+    {
+     "heading": "Modellsvar",
+     "passageTitle": "Annons A",
+     "passage": "Prova på klättring!\nKlättercentret Vertikal, Göteborg\n\n• nybörjarkurs, tre timmar\n• varje lördag i mars kl. 10–13\n• skor och sele ingår\n• max tio personer i gruppen\n\nPris: 250 kr (studenter 150 kr)\n\nAnmälan: www.vertikal.se eller 031-555 10 20",
+     "image": {
+      "src": "/materials/video/036-tala-swedex/ad-a.jpg",
+      "alt": "Fyra foton: en klättervägg, klätterutrustning, vänner som klättrar och en bergsklättrare",
+      "credit": "Foton: Pixabay"
+     },
+     "audio": {
+      "id": "m1",
+      "title": "Modellsvar",
+      "maxPlays": 3,
+      "speakers": {
+       "Mahdi": {
+        "voice": "m"
+       }
+      },
+      "script": [
+       {
+        "speaker": "Mahdi",
+        "text": "Annonsen handlar om en nybörjarkurs i klättring i Göteborg. Kursen är varje lördag i mars, från klockan tio till klockan ett. Den håller på i tre timmar. Den kostar tvåhundrafemtio kronor, men studenter betalar bara hundrafemtio kronor. I priset ingår skor och sele. Man anmäler sig på webben eller per telefon."
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "i1",
+       "type": "info",
+       "md": "**Sex fasta fraser för Del 2 A:**\n\n1. **Annonsen handlar om** en kurs i … / en resa till …\n2. **Kursen är** varje lördag, **från klockan** tio **till klockan** ett.\n3. **Den kostar** tvåhundrafemtio **kronor**.\n4. **Studenter betalar** … / **Pensionärer får** … kronor **i rabatt**.\n5. **I priset ingår** skor och sele.\n6. **Man anmäler sig** på webben / per telefon.\n\n**Klockslag:** 10–13 = *från klockan tio till klockan ett* (eller *tretton*). 18.30 = *halv sju*.\n**Tips:** säg siffror långsamt. Det är bättre att vara tydlig än snabb."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ova",
+   "title": "Öva",
+   "titleEn": "Practise",
+   "instructions": "Välj eller skriv.",
+   "instructionsEn": "Choose or write.",
+   "items": [
+    {
+     "id": "q1",
+     "type": "mcq",
+     "tags": [
+      "tal.annons",
+      "hör.tid"
+     ],
+     "q": "Hur säger man 10–13 i annonsen?",
+     "options": [
+      "från klockan tio till klockan ett",
+      "tio tretton",
+      "klockan tio och tretton"
+     ],
+     "answer": 0,
+     "explain": "**från klockan** tio **till klockan** ett (eller tretton)."
+    },
+    {
+     "id": "q2",
+     "type": "mcq",
+     "tags": [
+      "tal.annons",
+      "hör.siffror"
+     ],
+     "q": "Hur säger man 250 kr?",
+     "options": [
+      "tvåhundra femtio krone",
+      "tvåhundrafemtio kronor",
+      "två femtio kronan"
+     ],
+     "answer": 1,
+     "explain": "**tvåhundrafemtio kronor** – ett ord, och plural *kronor*."
+    },
+    {
+     "id": "q3",
+     "type": "mcq",
+     "tags": [
+      "tal.annons",
+      "hör.tid"
+     ],
+     "q": "Hur säger man 18.30?",
+     "options": [
+      "halv sju",
+      "halv arton",
+      "arton och trettio"
+     ],
+     "answer": 0,
+     "explain": "18.30 = **halv sju** (halvvägs till sju)."
+    },
+    {
+     "id": "q4",
+     "type": "gap",
+     "tags": [
+      "tal.annons"
+     ],
+     "q": "I priset ___ skor och sele.",
+     "base": "ingå",
+     "answers": [
+      "ingår"
+     ],
+     "explain": "**ingår** = is included (شامل می‌شود)."
+    },
+    {
+     "id": "q5",
+     "type": "gap",
+     "tags": [
+      "tal.annons"
+     ],
+     "q": "Annonsen ___ om en kurs i klättring.",
+     "base": "handla",
+     "answers": [
+      "handlar"
+     ],
+     "explain": "**Annonsen handlar om …**"
+    },
+    {
+     "id": "q6",
+     "type": "gap",
+     "tags": [
+      "tal.annons"
+     ],
+     "q": "Pensionärer får tvåhundra kronor i ___.",
+     "base": "",
+     "answers": [
+      "rabatt"
+     ],
+     "explain": "**i rabatt** (تخفیف)."
+    }
+   ]
+  },
+  {
+   "id": "uttal",
+   "title": "Säg orden tydligt",
+   "titleEn": "Say the words clearly",
+   "instructions": "Lyssna och säg efter. Spela sedan in dig själv när du läser orden.",
+   "instructionsEn": "Listen and repeat. Then record yourself reading the words.",
+   "parts": [
+    {
+     "heading": "Svåra ord",
+     "audio": {
+      "id": "m2",
+      "title": "Säg efter",
+      "maxPlays": 3,
+      "speakers": {
+       "Mahdi": {
+        "voice": "m"
+       }
+      },
+      "script": [
+       {
+        "speaker": "Mahdi",
+        "text": "annonsen.",
+        "pause": 2
+       },
+       {
+        "speaker": "Mahdi",
+        "text": "lördag.",
+        "pause": 2
+       },
+       {
+        "speaker": "Mahdi",
+        "text": "klockan.",
+        "pause": 2
+       },
+       {
+        "speaker": "Mahdi",
+        "text": "kronor.",
+        "pause": 2
+       },
+       {
+        "speaker": "Mahdi",
+        "text": "rabatt.",
+        "pause": 2
+       },
+       {
+        "speaker": "Mahdi",
+        "text": "ingår.",
+        "pause": 2
+       },
+       {
+        "speaker": "Mahdi",
+        "text": "sele.",
+        "pause": 2
+       },
+       {
+        "speaker": "Mahdi",
+        "text": "frukost.",
+        "pause": 2
+       },
+       {
+        "speaker": "Mahdi",
+        "text": "ett möte.",
+        "pause": 2
+       },
+       {
+        "speaker": "Mahdi",
+        "text": "lägenhet.",
+        "pause": 2
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "i2",
+       "type": "info",
+       "md": "| Ord | Tänk på |\n|---|---|\n| **annonsen** | *a-NON-sen*, inte *annunsen* |\n| **lördag** | **ö** (som i *för*), inte *lårdag* |\n| **klockan** | *KLOCK-an*, kort o |\n| **kronor** | två o: *KRO-nor* |\n| **sele** | *SE-le* (harness) |\n| **frukost** | *FRU-kost*, u som i *hus* |\n| **möte** | ö, inte *måte* |"
+      },
+      {
+       "id": "s1",
+       "type": "speak",
+       "tags": [
+        "tal.uttal"
+       ],
+       "q": "Läs högt: annonsen, lördag, klockan, kronor, rabatt, ingår, sele, frukost, ett möte, lägenhet.",
+       "maxSeconds": 45
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nu-du",
+   "title": "Nu du",
+   "titleEn": "Your turn",
+   "instructions": "Läs annonsen i 30 sekunder. Svara sedan på examinatorns frågor med fraserna.",
+   "instructionsEn": "Read the ad for 30 seconds. Answer with the phrases.",
+   "parts": [
+    {
+     "heading": "Annons",
+     "passageTitle": "Kurs i keramik",
+     "passage": "Kurs i keramik\nKulturhuset, Västerås\n\n• fem tisdagar, kl. 17.30–19.30\n• start: 3 februari\n• lera och verktyg ingår\n• max åtta deltagare\n\nPris: 1 100 kr\nPensionärer 900 kr\n\nAnmälan: www.kulturhusetvasteras.se",
+     "items": [
+      {
+       "id": "s2",
+       "type": "speak",
+       "tags": [
+        "tal.annons",
+        "tal.interaktion"
+       ],
+       "q": "Del 2 A – svara på frågorna",
+       "maxSeconds": 120,
+       "bullets": [
+        "Annonsen handlar om …",
+        "Kursen är …, från klockan … till …",
+        "Den kostar … / Pensionärer betalar …",
+        "I priset ingår …"
+       ],
+       "audio": {
+        "id": "e1",
+        "maxPlays": 3,
+        "strict": false,
+        "speakers": {
+         "Examinator": {
+          "voice": "f",
+          "cast": "swedex-examinator"
+         }
+        },
+        "script": [
+         {
+          "speaker": "Examinator",
+          "text": "Vad handlar annonsen om? När är kursen? Vad kostar den, och vad ingår i priset?"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

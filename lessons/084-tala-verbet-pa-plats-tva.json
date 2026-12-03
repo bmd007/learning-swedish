@@ -1,0 +1,293 @@
+{
+ "id": "084-tala-verbet-pa-plats-tva",
+ "title": "Verbet på plats 2 – när du pratar",
+ "titleEn": "Verb in place 2 – when speaking",
+ "mode": "practice",
+ "minutes": 8,
+ "intro": "När du pratar fort glömmer du ibland ordföljden: Idag jag spelar. Här tränar du de fyra ställen där det händer, plus några små ord.",
+ "introEn": "When you speak fast you sometimes forget word order: Idag jag spelar. Practise the four places where it happens, plus some small words.",
+ "sections": [
+  {
+   "id": "regel",
+   "title": "Regeln",
+   "titleEn": "The rule",
+   "instructions": "Läs och lyssna. Säg meningarna högt efter rösten.",
+   "instructionsEn": "Read and listen. Repeat aloud.",
+   "parts": [
+    {
+     "heading": "Verbet är alltid nummer 2",
+     "audio": {
+      "id": "m1",
+      "title": "Säg efter",
+      "maxPlays": 3,
+      "speakers": {
+       "Mahdi": {
+        "voice": "m"
+       }
+      },
+      "script": [
+       {
+        "speaker": "Mahdi",
+        "text": "Idag spelar jag volleyboll.",
+        "pause": 2.5
+       },
+       {
+        "speaker": "Mahdi",
+        "text": "På helgen cyklar jag till skogen.",
+        "pause": 2.5
+       },
+       {
+        "speaker": "Mahdi",
+        "text": "Om du är student, får du rabatt.",
+        "pause": 2.5
+       },
+       {
+        "speaker": "Mahdi",
+        "text": "Jag cyklar också varje dag.",
+        "pause": 2.5
+       },
+       {
+        "speaker": "Mahdi",
+        "text": "Jag har spelat sedan jag var tolv år.",
+        "pause": 2.5
+       }
+      ]
+     },
+     "image": {
+      "src": "/materials/video/082-tala-swedex-2/ad-a-2.jpg",
+      "alt": "En grupp som tränar utomhus",
+      "credit": "Foto: Pixabay"
+     },
+     "items": [
+      {
+       "id": "i1",
+       "type": "info",
+       "md": "**Huvudsats: verbet är alltid nummer 2.**\n\n| 1 | 2 (verb) | 3 |\n|---|---|---|\n| Jag | **spelar** | volleyboll idag. |\n| Idag | **spelar** | jag volleyboll. |\n| Om du är student, | **får** | du rabatt. |\n\nAllt som står först – *Idag, Ibland, På helgen, Sedan, Om du är student,* – räknas som **ett** ställe. Sedan kommer verbet, sedan *jag/du/man*.\n\n**också** står **efter** verbet: Jag **cyklar också**. (inte *jag också cyklar*)\n\n**Bisats** (efter *sedan, eftersom, när, om, att*): subjekt + verb som vanligt: *sedan **jag var** tolv*.\n\n**فارسی:** فعل فارسی آخر جمله است. در سوئدی فعل همیشه **خانه‌ی دوم** است – مثل یک صندلی رزرو شده."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ova",
+   "title": "Öva",
+   "titleEn": "Practise",
+   "instructions": "Bygg meningen.",
+   "instructionsEn": "Build the sentence.",
+   "items": [
+    {
+     "id": "q1",
+     "type": "order",
+     "tags": [
+      "ordföljd.inversion"
+     ],
+     "q": "Sätt orden i rätt ordning.",
+     "qEn": "Put the words in order.",
+     "words": [
+      "Idag",
+      "volleyboll",
+      "jag",
+      "spelar"
+     ],
+     "answers": [
+      "Idag spelar jag volleyboll"
+     ],
+     "explain": "Idag (1) **spelar** (2) jag."
+    },
+    {
+     "id": "q2",
+     "type": "order",
+     "tags": [
+      "ordföljd.inversion"
+     ],
+     "q": "Sätt orden i rätt ordning.",
+     "qEn": "Put the words in order.",
+     "words": [
+      "på",
+      "äter",
+      "Ibland",
+      "vi",
+      "restaurang"
+     ],
+     "answers": [
+      "Ibland äter vi på restaurang"
+     ],
+     "explain": "Ibland (1) **äter** (2) vi."
+    },
+    {
+     "id": "q3",
+     "type": "order",
+     "tags": [
+      "ordföljd.inversion"
+     ],
+     "q": "Sätt orden i rätt ordning.",
+     "qEn": "Put the words in order.",
+     "words": [
+      "får",
+      "Om",
+      "student",
+      "är",
+      "rabatt",
+      "du",
+      "du"
+     ],
+     "answers": [
+      "Om du är student, får du rabatt",
+      "Om du är student får du rabatt"
+     ],
+     "explain": "Om-satsen är plats 1 → **får du**."
+    },
+    {
+     "id": "q4",
+     "type": "order",
+     "tags": [
+      "ordföljd.adverb"
+     ],
+     "q": "Sätt orden i rätt ordning.",
+     "qEn": "Put the words in order.",
+     "words": [
+      "också",
+      "varje",
+      "cyklar",
+      "Jag",
+      "dag"
+     ],
+     "answers": [
+      "Jag cyklar också varje dag"
+     ],
+     "explain": "*också* efter verbet."
+    },
+    {
+     "id": "q5",
+     "type": "order",
+     "tags": [
+      "ordföljd.bisats"
+     ],
+     "q": "Sätt orden i rätt ordning.",
+     "qEn": "Put the words in order.",
+     "words": [
+      "Jag",
+      "sedan",
+      "år",
+      "spelat",
+      "tolv",
+      "jag",
+      "har",
+      "var"
+     ],
+     "answers": [
+      "Jag har spelat sedan jag var tolv år"
+     ],
+     "explain": "Efter *sedan* (= since) kommer en bisats: **jag var**."
+    },
+    {
+     "id": "q6",
+     "type": "order",
+     "tags": [
+      "ordföljd.inversion"
+     ],
+     "q": "Sätt orden i rätt ordning.",
+     "qEn": "Put the words in order.",
+     "words": [
+      "jag",
+      "fotboll",
+      "barn",
+      "spelade",
+      "jag",
+      "var",
+      "När"
+     ],
+     "answers": [
+      "När jag var barn, spelade jag fotboll",
+      "När jag var barn spelade jag fotboll"
+     ],
+     "explain": "När-satsen är plats 1 → **spelade jag**."
+    },
+    {
+     "id": "q7",
+     "type": "mcq",
+     "tags": [
+      "substantiv.genus"
+     ],
+     "q": "Volleyboll är ___ bra spel.",
+     "options": [
+      "en",
+      "ett"
+     ],
+     "answer": 1,
+     "explain": "**ett spel** (ett-ord). Också: **ett företag, ett möte**."
+    },
+    {
+     "id": "q8",
+     "type": "mcq",
+     "tags": [
+      "pronomen.possessiv"
+     ],
+     "q": "Jag pratar med ___ kollegor.",
+     "options": [
+      "min",
+      "mina"
+     ],
+     "answer": 1,
+     "explain": "Flera kollegor → **mina**. En kollega → min."
+    },
+    {
+     "id": "q9",
+     "type": "mcq",
+     "tags": [
+      "pronomen.objekt"
+     ],
+     "q": "Vill du spela med ___?",
+     "options": [
+      "du",
+      "dig"
+     ],
+     "answer": 1,
+     "explain": "Efter *med* → **dig** (objekt)."
+    }
+   ]
+  },
+  {
+   "id": "nu-du",
+   "title": "Nu du",
+   "titleEn": "Your turn",
+   "instructions": "Svara på examinatorns fråga. Börja minst tre meningar med ett tidsord: Varje vecka …, På helgen …, Om jag har tid …",
+   "instructionsEn": "Answer. Start at least three sentences with a time word: Varje vecka…, På helgen…, Om jag har tid…",
+   "items": [
+    {
+     "id": "s1",
+     "type": "speak",
+     "tags": [
+      "ordföljd.inversion",
+      "tal.berätta"
+     ],
+     "q": "Vad gör du på fritiden?",
+     "maxSeconds": 90,
+     "bullets": [
+      "Varje vecka …",
+      "På helgen …",
+      "Om jag har tid, …",
+      "När jag var barn, …"
+     ],
+     "audio": {
+      "id": "e1",
+      "maxPlays": 3,
+      "strict": false,
+      "speakers": {
+       "Examinator": {
+        "voice": "f",
+        "cast": "swedex-examinator"
+       }
+      },
+      "script": [
+       {
+        "speaker": "Examinator",
+        "text": "Vad gör du på fritiden? Och vad gjorde du på fritiden när du var barn?"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
