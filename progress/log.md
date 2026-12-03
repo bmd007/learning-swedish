@@ -515,3 +515,9 @@
 - 059: 6/6, 4/6, 4/6, 4/4, 7/8. App said 26; by hand: q9 (two rooms) and q11 (extra wrong fact) wrong, q14 *gras* accepted, q16 *skrive utan* wrong. Best listening mock so far.
 - 031 draft (practice, speak done): listening 3/4 (*menar du att*); speak all 3 questions, B1 for the task. Inversion after om-clause (3rd time), question order.
 - **Next step:** more paper mocks (078–081 listening, 073–077 reading); 036 oral mock; 071/072 dress rehearsal before 2026-12-04.
+
+## 2026-12-03 – Graded 073 paper reading (28/30, B1), 051 (11/11), 037 (23/23 + writing pass)
+- 073: misses l1 (*inget annat än* = busy) and l21 (insändare proposal at the end). Best reading mock.
+- 037 writing: content bra, structure OK, formell korrekthet svag (å/ä/ö spelling, *Det gör bra med mig*, *inte heller*).
+- Mocks now: reading 070 official ?, 068, 073 28/30; listening 059 25/30. Ready for B1 in reading and listening.
+- **Next step:** exam 2026-12-04. After: grade any mocks left, then SFI D plan.

@@ -1,0 +1,428 @@
+{
+  "lessonId": "073-lasprov-swedex-3",
+  "attemptId": "2026-12-02T00-17-55-555Z",
+  "final": true,
+  "mode": "paper",
+  "paperTest": null,
+  "startedAt": "2026-12-02T00:17:57.517Z",
+  "finishedAt": "2026-12-02T00:23:02.951Z",
+  "durationMin": 5,
+  "currentSection": null,
+  "sectionMinutes": {
+    "del1": 2.7,
+    "del2": 0.4,
+    "del3": 1,
+    "del4": 0.9
+  },
+  "audioPlays": {},
+  "firstTry": {},
+  "flags": [
+    "l4",
+    "l11",
+    "l23",
+    "l25",
+    "l26",
+    "l28"
+  ],
+  "score": {
+    "del1": {
+      "correct": 9,
+      "total": 10
+    },
+    "del2": {
+      "correct": 6,
+      "total": 6
+    },
+    "del3": {
+      "correct": 5,
+      "total": 6
+    },
+    "del4": {
+      "correct": 8,
+      "total": 8
+    }
+  },
+  "items": [
+    {
+      "id": "l1",
+      "section": "del1",
+      "type": "mcq",
+      "tags": [
+        "läs.janej",
+        "läs.synonym"
+      ],
+      "prompt": "Ellen har haft ont om tid de senaste månaderna.",
+      "given": "Nej",
+      "expected": "Ja",
+      "correct": false
+    },
+    {
+      "id": "l2",
+      "section": "del1",
+      "type": "mcq",
+      "tags": [
+        "läs.janej",
+        "läs.slutsats"
+      ],
+      "prompt": "Ellen har alltid varit i bra form.",
+      "given": "Nej",
+      "expected": "Nej",
+      "correct": true
+    },
+    {
+      "id": "l3",
+      "section": "del1",
+      "type": "mcq",
+      "tags": [
+        "läs.janej",
+        "läs.detalj"
+      ],
+      "prompt": "Ellen springer ungefär femton kilometer varje gång hon tränar.",
+      "given": "Nej",
+      "expected": "Nej",
+      "correct": true
+    },
+    {
+      "id": "l4",
+      "section": "del1",
+      "type": "mcq",
+      "tags": [
+        "läs.janej",
+        "läs.synonym"
+      ],
+      "prompt": "Farid kommer att få sällskap när han tittar på loppet.",
+      "given": "Ja",
+      "expected": "Ja",
+      "correct": true
+    },
+    {
+      "id": "l5",
+      "section": "del1",
+      "type": "mcq",
+      "tags": [
+        "läs.janej",
+        "läs.detalj"
+      ],
+      "prompt": "Alla löpare börjar springa på samma gång.",
+      "given": "Nej",
+      "expected": "Nej",
+      "correct": true
+    },
+    {
+      "id": "l6",
+      "section": "del1",
+      "type": "mcq",
+      "tags": [
+        "läs.janej",
+        "läs.detalj"
+      ],
+      "prompt": "Den som anmäler sig i april betalar mer än den som anmäler sig i februari.",
+      "given": "Ja",
+      "expected": "Ja",
+      "correct": true
+    },
+    {
+      "id": "l7",
+      "section": "del1",
+      "type": "mcq",
+      "tags": [
+        "läs.janej",
+        "läs.synonym"
+      ],
+      "prompt": "Löparna kan få något att äta under loppet.",
+      "given": "Ja",
+      "expected": "Ja",
+      "correct": true
+    },
+    {
+      "id": "l8",
+      "section": "del1",
+      "type": "mcq",
+      "tags": [
+        "läs.janej"
+      ],
+      "prompt": "Man måste köpa en särskild biljett för att åka färja ut till öarna.",
+      "given": "Nej",
+      "expected": "Nej",
+      "correct": true
+    },
+    {
+      "id": "l9",
+      "section": "del1",
+      "type": "mcq",
+      "tags": [
+        "läs.janej",
+        "läs.synonym"
+      ],
+      "prompt": "Man kan handla mat på Styrsö.",
+      "given": "Ja",
+      "expected": "Ja",
+      "correct": true
+    },
+    {
+      "id": "l10",
+      "section": "del1",
+      "type": "mcq",
+      "tags": [
+        "läs.janej",
+        "läs.slutsats"
+      ],
+      "prompt": "Båtarna går lika ofta på lördagar som på tisdagar.",
+      "given": "Nej",
+      "expected": "Nej",
+      "correct": true
+    },
+    {
+      "id": "l11",
+      "section": "del2",
+      "type": "select",
+      "tags": [
+        "läs.matcha"
+      ],
+      "prompt": "Gunnel är 76 år och har bott ensam i ett stort hus sedan hennes man dog. Knäna har blivit sämre, och trappor är svåra för henne. Hon känner sig ofta ensam och skulle vilja lära känna andra i sin egen ålder.",
+      "given": "B.",
+      "expected": "B.",
+      "correct": true
+    },
+    {
+      "id": "l12",
+      "section": "del2",
+      "type": "select",
+      "tags": [
+        "läs.matcha"
+      ],
+      "prompt": "Familjen Haddad har tre barn i skolåldern och en katt som barnen älskar. De har hyrt i andra hand i flera år och är trötta på att flytta hela tiden. Nu vill de hitta ett hem där de kan stanna.",
+      "given": "D.",
+      "expected": "D.",
+      "correct": true
+    },
+    {
+      "id": "l13",
+      "section": "del2",
+      "type": "select",
+      "tags": [
+        "läs.matcha"
+      ],
+      "prompt": "Linus är 19 år och ska börja plugga heltid på universitetet i höst. Han har ont om pengar. Han har aldrig bott hemifrån och vill inte sitta ensam på kvällarna, utan gärna laga mat och umgås med andra i samma situation.",
+      "given": "E.",
+      "expected": "E.",
+      "correct": true
+    },
+    {
+      "id": "l14",
+      "section": "del2",
+      "type": "select",
+      "tags": [
+        "läs.matcha"
+      ],
+      "prompt": "Sara bor i Malmö men har fått ett vikariat på ett sjukhus i Göteborg från juli till och med december. Hon vill inte ta med sig sina möbler. Hon vill bo för sig själv och inte dela kök och badrum med någon.",
+      "given": "A.",
+      "expected": "A.",
+      "correct": true
+    },
+    {
+      "id": "l15",
+      "section": "del2",
+      "type": "select",
+      "tags": [
+        "läs.matcha"
+      ],
+      "prompt": "Mikael har två stora hundar som behöver mycket plats. Han är trött på stadens trafik och buller och vill bo nära naturen. Han har bil, men lönen är inte hög, så hyran måste vara låg.",
+      "given": "F.",
+      "expected": "F.",
+      "correct": true
+    },
+    {
+      "id": "l16",
+      "section": "del2",
+      "type": "select",
+      "tags": [
+        "läs.matcha"
+      ],
+      "prompt": "Nora och Jonas är 32 år och har ett eget kontrakt på en liten tvåa i ett hus med hiss utanför stan. De arbetar båda i centrum och går ofta på teater. Nu vill de ha ett rum till och bo mitt i stan, och de har inget emot att gå i trappor.",
+      "given": "G.",
+      "expected": "G.",
+      "correct": true
+    },
+    {
+      "id": "l17",
+      "section": "del3",
+      "type": "mcq",
+      "tags": [
+        "läs.detalj"
+      ],
+      "prompt": "Vad hände när skribenten skulle hälsa på sin syster?",
+      "given": "Han fick böter eftersom han inte kunde betala för parkeringen.",
+      "expected": "Han fick böter eftersom han inte kunde betala för parkeringen.",
+      "correct": true
+    },
+    {
+      "id": "l18",
+      "section": "del3",
+      "type": "mcq",
+      "tags": [
+        "läs.slutsats"
+      ],
+      "prompt": "Vad tycker skribenten om appar?",
+      "given": "De är praktiska för många, men passar inte alla.",
+      "expected": "De är praktiska för många, men passar inte alla.",
+      "correct": true
+    },
+    {
+      "id": "l19",
+      "section": "del3",
+      "type": "mcq",
+      "tags": [
+        "läs.detalj"
+      ],
+      "prompt": "Vad föreslår skribenten?",
+      "given": "Att det alltid ska finnas ett annat sätt än appen.",
+      "expected": "Att det alltid ska finnas ett annat sätt än appen.",
+      "correct": true
+    },
+    {
+      "id": "l20",
+      "section": "del3",
+      "type": "mcq",
+      "tags": [
+        "läs.huvudtanke"
+      ],
+      "prompt": "Vilket alternativ passar som rubrik för texten från Utan smart telefon?",
+      "given": "Ge oss ett val.",
+      "expected": "Ge oss ett val.",
+      "correct": true
+    },
+    {
+      "id": "l21",
+      "section": "del3",
+      "type": "mcq",
+      "tags": [
+        "läs.slutsats"
+      ],
+      "prompt": "Mamma till två bokmalar tycker att kommunen…",
+      "given": "…inte behöver spara pengar på biblioteket.",
+      "expected": "…borde stänga biblioteket när det har minst besökare.",
+      "correct": false
+    },
+    {
+      "id": "l22",
+      "section": "del3",
+      "type": "mcq",
+      "tags": [
+        "läs.huvudtanke"
+      ],
+      "prompt": "Vilket alternativ passar som rubrik för texten från Mamma till två bokmalar?",
+      "given": "Spara på rätt dag.",
+      "expected": "Spara på rätt dag.",
+      "correct": true
+    },
+    {
+      "id": "l23",
+      "section": "del4",
+      "type": "select",
+      "tags": [
+        "läs.synonym",
+        "läs.del4"
+      ],
+      "prompt": "För länge sedan var människor tvungna att passera andras mark när de skulle någonstans.",
+      "given": "4",
+      "expected": "4",
+      "correct": true
+    },
+    {
+      "id": "l24",
+      "section": "del4",
+      "type": "select",
+      "tags": [
+        "läs.synonym",
+        "läs.del4"
+      ],
+      "prompt": "Sedan mitten av nittiotalet är rätten att vara i naturen skriven i Sveriges viktigaste lag.",
+      "given": "5",
+      "expected": "5",
+      "correct": true
+    },
+    {
+      "id": "l25",
+      "section": "del4",
+      "type": "select",
+      "tags": [
+        "läs.synonym",
+        "läs.del4"
+      ],
+      "prompt": "Vissa ovanliga blommor måste man låta stå kvar.",
+      "given": "10",
+      "expected": "10",
+      "correct": true
+    },
+    {
+      "id": "l26",
+      "section": "del4",
+      "type": "select",
+      "tags": [
+        "läs.synonym",
+        "läs.del4"
+      ],
+      "prompt": "En skolklass som vill tälta måste få tillstånd av den som äger marken.",
+      "given": "15",
+      "expected": "15",
+      "correct": true
+    },
+    {
+      "id": "l27",
+      "section": "del4",
+      "type": "select",
+      "tags": [
+        "läs.synonym",
+        "läs.del4",
+        "läs.mening-0"
+      ],
+      "prompt": "Det är förbjudet att tälta i naturreservat.",
+      "given": "0",
+      "expected": "0",
+      "correct": true
+    },
+    {
+      "id": "l28",
+      "section": "del4",
+      "type": "select",
+      "tags": [
+        "läs.synonym",
+        "läs.del4"
+      ],
+      "prompt": "Under torra perioder kan man ibland inte grilla ens på platser som är byggda för det.",
+      "given": "20",
+      "expected": "20",
+      "correct": true
+    },
+    {
+      "id": "l29",
+      "section": "del4",
+      "type": "select",
+      "tags": [
+        "läs.synonym",
+        "läs.del4",
+        "läs.mening-0"
+      ],
+      "prompt": "Den som kör bil i skogen kan få betala böter.",
+      "given": "0",
+      "expected": "0",
+      "correct": true
+    },
+    {
+      "id": "l30",
+      "section": "del4",
+      "type": "select",
+      "tags": [
+        "läs.synonym",
+        "läs.del4"
+      ],
+      "prompt": "Under våren och sommaren ska hundar gå i koppel i naturen.",
+      "given": "27",
+      "expected": "27",
+      "correct": true
+    }
+  ],
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+  "savedAt": "2026-12-02T01:23:02"
+}

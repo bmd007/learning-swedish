@@ -90,3 +90,5 @@ Format: `tag` – count wrong / count seen – examples (lesson id)
 - `hör.siffror` (059 q17) – *tjugofem* → 20 (second half of the number lost again, like 1480/1804).
 - `hör.detalj` (059 q26) – *Min fru vill hellre ha fest hemma* → chose that the wife wants Thailand. *hellre* = wants something different. q16 *skriva ut* → *utan*.
 - `ordföljd.inversion` (031 speak) – *Om du är pensionär, du får* (får du) – after om-clause, 3rd time (035). `ordföljd.fråga` *eller du också måste* (måste du). Right: *eftersom jag inte kan*, *Så måste jag*. `ord.val` *en simhallen heter* (som heter).
+- `läs.negation` (073 l1) – *nästan inte gjort något annat än att jobba* (= very busy) read as Nej. `läs.slutsats` (073 l21) – insändare proposal is in the last sentence; picked an option the writer denies (*Jag förstår att kommunen måste spara*). 28/30 otherwise.
+- `skriv.stavning` (037 w1) – å/ä/ö words: vannor, jattetrött, åckso, nastan, varije, skögen, nara, aventyre; *trolig* for rolig. `ord.fras` *Det gör mycket bra med mig* (Jag mår bra), *också … inte* (inte heller), *vi se* (vi ses). Grammar (inversion, bisats) right.

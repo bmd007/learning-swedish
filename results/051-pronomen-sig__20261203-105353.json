@@ -1,0 +1,179 @@
+{
+  "lessonId": "051-pronomen-sig",
+  "attemptId": "2026-12-03T09-43-44-917Z",
+  "final": true,
+  "mode": "practice",
+  "startedAt": "2026-12-03T09:43:45.833Z",
+  "finishedAt": "2026-12-03T09:53:53.088Z",
+  "durationMin": 10,
+  "currentSection": null,
+  "sectionMinutes": {
+    "monster": 5.2,
+    "fraser": 3,
+    "lyssna": 1.8,
+    "sammanfattning": 0.1
+  },
+  "audioPlays": {
+    "f1": 2,
+    "d1": 2
+  },
+  "firstTry": {
+    "g8": false,
+    "l2": false,
+    "l1": true,
+    "l3": true
+  },
+  "flags": [],
+  "score": {
+    "fraser": {
+      "correct": 8,
+      "total": 8
+    },
+    "lyssna": {
+      "correct": 3,
+      "total": 3
+    }
+  },
+  "items": [
+    {
+      "id": "g1",
+      "section": "fraser",
+      "type": "gap",
+      "tags": [
+        "pronomen.reflexiv"
+      ],
+      "prompt": "Han tvättar ___ varje morgon.",
+      "given": "sig",
+      "expected": "sig",
+      "correct": true
+    },
+    {
+      "id": "g2",
+      "section": "fraser",
+      "type": "gap",
+      "tags": [
+        "pronomen.reflexiv"
+      ],
+      "prompt": "Jag känner ___ trött idag.",
+      "given": "mig",
+      "expected": "mig",
+      "correct": true
+    },
+    {
+      "id": "g3",
+      "section": "fraser",
+      "type": "gap",
+      "tags": [
+        "pronomen.reflexiv"
+      ],
+      "prompt": "Vi måste skynda ___!",
+      "given": "oss",
+      "expected": "oss",
+      "correct": true
+    },
+    {
+      "id": "g4",
+      "section": "fraser",
+      "type": "gap",
+      "tags": [
+        "pronomen.reflexiv"
+      ],
+      "prompt": "Hon har lärt ___ svenska på två år.",
+      "given": "sig",
+      "expected": "sig",
+      "correct": true
+    },
+    {
+      "id": "g5",
+      "section": "fraser",
+      "type": "gap",
+      "tags": [
+        "pronomen.reflexiv"
+      ],
+      "prompt": "Ska du klä på ___? Det är kallt ute.",
+      "given": "dig",
+      "expected": "dig",
+      "correct": true
+    },
+    {
+      "id": "g6",
+      "section": "fraser",
+      "type": "gap",
+      "tags": [
+        "pronomen.reflexiv"
+      ],
+      "prompt": "Sätt ___ här, snälla!",
+      "given": "dig",
+      "expected": "dig",
+      "correct": true
+    },
+    {
+      "id": "g7",
+      "section": "fraser",
+      "type": "gap",
+      "tags": [
+        "pronomen.reflexiv"
+      ],
+      "prompt": "Barnen lägger ___ klockan åtta.",
+      "given": "sig",
+      "expected": "sig",
+      "correct": true
+    },
+    {
+      "id": "g8",
+      "section": "fraser",
+      "type": "gap",
+      "tags": [
+        "pronomen.reflexiv"
+      ],
+      "prompt": "Ni bryr ___ inte om det.",
+      "given": "er",
+      "expected": "er",
+      "correct": true
+    },
+    {
+      "id": "l1",
+      "section": "lyssna",
+      "type": "short",
+      "tags": [
+        "hör.detalj",
+        "pronomen.reflexiv"
+      ],
+      "prompt": "Vad gör Elsa istället för att klä på sig?",
+      "given": "titta på tv",
+      "expected": "tv",
+      "correct": true,
+      "teacherCheck": true
+    },
+    {
+      "id": "l2",
+      "section": "lyssna",
+      "type": "short",
+      "tags": [
+        "hör.detalj",
+        "pronomen.reflexiv"
+      ],
+      "prompt": "Hur känner sig Lisa?",
+      "given": "så trött idag",
+      "expected": "trött",
+      "correct": true,
+      "teacherCheck": true
+    },
+    {
+      "id": "l3",
+      "section": "lyssna",
+      "type": "short",
+      "tags": [
+        "hör.detalj",
+        "pronomen.reflexiv"
+      ],
+      "prompt": "Vad ska Elsa sätta sig i?",
+      "given": "i billen",
+      "expected": "bilen",
+      "correct": true,
+      "teacherCheck": true
+    }
+  ],
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+  "savedAt": "2026-12-03T10:53:53"
+}

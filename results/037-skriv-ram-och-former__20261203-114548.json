@@ -1,0 +1,354 @@
+{
+  "lessonId": "037-skriv-ram-och-former",
+  "attemptId": "2026-12-03T09-54-07-708Z",
+  "final": true,
+  "mode": "practice",
+  "startedAt": "2026-12-03T09:54:10.301Z",
+  "finishedAt": "2026-12-03T10:45:48.456Z",
+  "durationMin": 52,
+  "currentSection": null,
+  "sectionMinutes": {
+    "ram": 1.4,
+    "langd": 1.8,
+    "substantiv": 3.8,
+    "verb": 3.6,
+    "skriv": 37.1
+  },
+  "audioPlays": {},
+  "firstTry": {
+    "r1": true,
+    "r2": true,
+    "r3": true,
+    "r4": true,
+    "r5": true,
+    "l1": true,
+    "l2": true,
+    "l3": true,
+    "n2": true,
+    "n3": false,
+    "n4": false,
+    "n5": false,
+    "n6": true,
+    "n7": false,
+    "v2": true,
+    "v3": true,
+    "v4": false,
+    "v5": true,
+    "v6": true,
+    "v8": true
+  },
+  "flags": [],
+  "score": {
+    "ram": {
+      "correct": 5,
+      "total": 5
+    },
+    "langd": {
+      "correct": 3,
+      "total": 3
+    },
+    "substantiv": {
+      "correct": 7,
+      "total": 7
+    },
+    "verb": {
+      "correct": 8,
+      "total": 8
+    }
+  },
+  "items": [
+    {
+      "id": "r1",
+      "section": "ram",
+      "type": "mcq",
+      "tags": [
+        "skriv.ram"
+      ],
+      "prompt": "Du skriver till en vän. Vilken avslutning passar bäst?",
+      "given": "Kram, Mahdi",
+      "expected": "Kram, Mahdi",
+      "correct": true
+    },
+    {
+      "id": "r2",
+      "section": "ram",
+      "type": "mcq",
+      "tags": [
+        "skriv.ram"
+      ],
+      "prompt": "Uppgiften: \"Svara på mejlet från Maria.\" Vilken hälsning är rätt?",
+      "given": "Hej Maria!",
+      "expected": "Hej Maria!",
+      "correct": true
+    },
+    {
+      "id": "r3",
+      "section": "ram",
+      "type": "mcq",
+      "tags": [
+        "skriv.ram"
+      ],
+      "prompt": "Du mejlar tandläkarmottagningen för att boka om en tid. Vilken avslutning passar?",
+      "given": "Med vänliga hälsningar, Mahdi",
+      "expected": "Med vänliga hälsningar, Mahdi",
+      "correct": true
+    },
+    {
+      "id": "r4",
+      "section": "ram",
+      "type": "mcq",
+      "tags": [
+        "skriv.ram"
+      ],
+      "prompt": "Här är ett mejl: \"Hej Sara! I måndags hade jag ett möte hos tandläkaren. I tisdags hade jag en jobbintervju. På torsdag ska jag gå på bio.\" Vad saknas?",
+      "given": "Avslutning och ditt namn",
+      "expected": "Avslutning och ditt namn",
+      "correct": true
+    },
+    {
+      "id": "r5",
+      "section": "ram",
+      "type": "mcq",
+      "tags": [
+        "skriv.ram"
+      ],
+      "prompt": "När använder du MVH (Med vänliga hälsningar)?",
+      "given": "Mejl till ett företag eller en myndighet",
+      "expected": "Mejl till ett företag eller en myndighet",
+      "correct": true
+    },
+    {
+      "id": "l1",
+      "section": "langd",
+      "type": "mcq",
+      "tags": [
+        "skriv.längd"
+      ],
+      "prompt": "Uppgiften frågar: Hur ser ditt område ut? Vilken dag passar? Vilken mat gillar du? Vilken mening kan du ta bort?",
+      "given": "Min soffa köpte jag förra sommaren på IKEA i Kungens kurva.",
+      "expected": "Min soffa köpte jag förra sommaren på IKEA i Kungens kurva.",
+      "correct": true
+    },
+    {
+      "id": "l2",
+      "section": "langd",
+      "type": "mcq",
+      "tags": [
+        "skriv.längd"
+      ],
+      "prompt": "Hur många ord är det? \"Jag bor i en lägenhet nära centrum.\"",
+      "given": "7",
+      "expected": "7",
+      "correct": true
+    },
+    {
+      "id": "l3",
+      "section": "langd",
+      "type": "mcq",
+      "tags": [
+        "skriv.längd"
+      ],
+      "prompt": "Vilken version säger samma sak, men kortare? \"Jag tycker att det är jättebra att du kommer och jag längtar väldigt mycket efter att få träffa dig.\"",
+      "given": "Kul att du kommer! Jag längtar.",
+      "expected": "Kul att du kommer! Jag längtar.",
+      "correct": true
+    },
+    {
+      "id": "n1",
+      "section": "substantiv",
+      "type": "gap",
+      "tags": [
+        "substantiv.form"
+      ],
+      "prompt": "Jag har just flyttat. Min ___ ligger nära centrum.",
+      "given": "lägenhet",
+      "expected": "lägenhet",
+      "correct": true
+    },
+    {
+      "id": "n2",
+      "section": "substantiv",
+      "type": "gap",
+      "tags": [
+        "substantiv.en-ett"
+      ],
+      "prompt": "Igår hade jag ___ möte med min chef.",
+      "given": "ett",
+      "expected": "ett",
+      "correct": true
+    },
+    {
+      "id": "n3",
+      "section": "substantiv",
+      "type": "gap",
+      "tags": [
+        "substantiv.plural"
+      ],
+      "prompt": "Man kan gå till många olika ___ varje dag.",
+      "given": "affärer",
+      "expected": "affärer",
+      "correct": true
+    },
+    {
+      "id": "n4",
+      "section": "substantiv",
+      "type": "gap",
+      "tags": [
+        "substantiv.plural"
+      ],
+      "prompt": "Du kan sova hos mig hur många ___ du vill.",
+      "given": "nätter",
+      "expected": "nätter",
+      "correct": true
+    },
+    {
+      "id": "n5",
+      "section": "substantiv",
+      "type": "gap",
+      "tags": [
+        "substantiv.plural"
+      ],
+      "prompt": "Vi ska titta på två ___ på bio.",
+      "given": "filmer",
+      "expected": "filmer",
+      "correct": true
+    },
+    {
+      "id": "n6",
+      "section": "substantiv",
+      "type": "gap",
+      "tags": [
+        "adjektiv.kongruens"
+      ],
+      "prompt": "Jag hoppas att båda filmerna är ___.",
+      "given": "intressanta",
+      "expected": "intressanta",
+      "correct": true
+    },
+    {
+      "id": "n7",
+      "section": "substantiv",
+      "type": "gap",
+      "tags": [
+        "ord.förväxling"
+      ],
+      "prompt": "Sara lagar jättegod mat. Hon är en bra ___.",
+      "given": "kock",
+      "expected": "kock",
+      "correct": true
+    },
+    {
+      "id": "v1",
+      "section": "verb",
+      "type": "gap",
+      "tags": [
+        "verb.infinitiv"
+      ],
+      "prompt": "Efter lunch ska jag ___ mina kläder i tvättstugan.",
+      "given": "tvätta",
+      "expected": "tvätta",
+      "correct": true
+    },
+    {
+      "id": "v2",
+      "section": "verb",
+      "type": "gap",
+      "tags": [
+        "verb.infinitiv"
+      ],
+      "prompt": "Jag hinner inte ___ idag. Det är rörigt hemma.",
+      "given": "städa",
+      "expected": "städa",
+      "correct": true
+    },
+    {
+      "id": "v3",
+      "section": "verb",
+      "type": "mcq",
+      "tags": [
+        "verb.infinitiv"
+      ],
+      "prompt": "Vilken mening är rätt?",
+      "given": "Man behöver inte åka bil.",
+      "expected": "Man behöver inte åka bil.",
+      "correct": true
+    },
+    {
+      "id": "v4",
+      "section": "verb",
+      "type": "gap",
+      "tags": [
+        "verb.infinitiv"
+      ],
+      "prompt": "Du behöver inte ta med något ___ sova här.",
+      "given": "för att",
+      "expected": "för att",
+      "correct": true
+    },
+    {
+      "id": "v5",
+      "section": "verb",
+      "type": "gap",
+      "tags": [
+        "tid.signalord"
+      ],
+      "prompt": "I ___ hade jag ett möte med tandläkaren. (Det var i måndags, förra veckan.)",
+      "given": "måndags",
+      "expected": "måndags",
+      "correct": true
+    },
+    {
+      "id": "v6",
+      "section": "verb",
+      "type": "mcq",
+      "tags": [
+        "tid.signalord"
+      ],
+      "prompt": "Idag är det onsdag. Tisdag var igår. Jag hade en intervju ___.",
+      "given": "i tisdags",
+      "expected": "i tisdags",
+      "correct": true
+    },
+    {
+      "id": "v7",
+      "section": "verb",
+      "type": "order",
+      "tags": [
+        "ordföljd.inversion"
+      ],
+      "prompt": "Sätt orden i rätt ordning.",
+      "given": "I tisdags hade jag en jobbintervju",
+      "expected": "I tisdags hade jag en jobbintervju",
+      "correct": true
+    },
+    {
+      "id": "v8",
+      "section": "verb",
+      "type": "order",
+      "tags": [
+        "ordföljd.bisats"
+      ],
+      "prompt": "Sätt orden i rätt ordning.",
+      "given": "Jag tycker att det inte ska bli tråkigt",
+      "expected": "Jag tycker att det inte ska bli tråkigt",
+      "correct": true
+    },
+    {
+      "id": "w1",
+      "section": "skriv",
+      "type": "write",
+      "tags": [
+        "skriv.mejl.informell",
+        "skriv.ram",
+        "skriv.längd",
+        "skriv.mejl.svar"
+      ],
+      "prompt": "Svara på mejlet från Elin (cirka 50 ord).",
+      "given": "Hej Elin,\n\nTack för mejlet. Det gör mycket bra med mig. I lördags spelade jag volleyboll med mina vannor i fyra timmar. Sedan var jag jattetrött men jat mårde pigg. Rest av veckan åckso var inte trolig eftersom jag hade fest nastan varije kväll. På helgen ska jag cykla i den stora skögen som ligger nara Uppsala. Det kommer att bli en viktig aventyre. Jag hoppas vi se senare.\n\nKram,\nMahdi",
+      "expected": null,
+      "correct": null
+    }
+  ],
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+  "savedAt": "2026-12-03T11:45:48"
+}
