@@ -256,3 +256,9 @@ Newest first. Write down anything that changes the plan, a preference, or a fact
   timing with a time plan per part. Treat a score of ~27/30 on our mocks as "about the line" on the real test.
 - Speaking: the real examiner was neutral/uninvolved (normal in Swedex – examiners don't help). Future speaking mocks:
   examiner voice gives no encouragement, no rephrasing.
+
+## 2026-12-04 – SFI D samples: what exists
+- Full SFI D tests are confidential (reused). Public: Skolverket example tasks (3 D listening tasks with audio, D writing,
+  reading + speaking examples) + SU documents → downloaded to materials/sfi-d-official/ (see docs/sources.md).
+- Real D: Höra 24 items; Läsa 38–39 items in two parts. Ask the SFI teacher for the password-protected
+  "Samtal på gång, kurs D" and any practice tests the school has.

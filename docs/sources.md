@@ -59,3 +59,13 @@ No free Swedish child speakers found.
 | Swedex A2B1 model test | Folkuniversitetet | © – private | `materials/swedex-a2b1/` | – |
 | Examiner voice reference (17 s: "Del 1 – Telefonmeddelanden … Varje meddelande repeteras direkt.") | cut from `a2b1-hf-modell-1-3.mp3` at 18.0–35.0 s | © – private, used only as Chatterbox voice reference for paper-exam instructions | `materials/voices/refs/swedex-examinator.wav` | `ffmpeg -ss 18 -to 35 -i a2b1-hf-modell-1-3.mp3 -af loudnorm=I=-20:TP=-2 -ac 1 -ar 24000` |
 | Old Swedex B1 + A2 model tests (pre-2022): B1 listening 4 mp3 (~37 min) + `b1hf.pdf` questions + `swedex_b1_facit_hf_transkription.pdf`, B1 reading, writing, oral (topics, picture prompt, script, assessment form), A2 reading/listening, A2B1 oral task, B2C1 format | folkuniversitetet.se `/globalassets/dokumentbanken/lokala-dokument/dokument_region_vast/goteborg/swedex/` (`modelltest-b1/…`, list via web.archive.org CDX; see docs/research.md 2026-11-18) | © – private | `materials/swedex-old/` | curl the direct links (2026-11-18) |
+
+## SFI D official example tasks (downloaded 2026-12-04) – `materials/sfi-d-official/`
+- Skolverket "Gamla nationella prov" page, sfi section: https://www.skolverket.se/prov-och-bedomning/nationella-prov/bestall-nationella-prov/gamla-nationella-prov
+  Marked "fria från sekretess och får användas". Example tasks only – full old SFI tests stay secret (reused).
+- Höra D: boka en resa, bio, bo när de blir gamla (task PDF + mp3 each). Skriva: D insändarsvar (Del 2), C brev (Del 1).
+  Läsa: example tasks B/C/D (9 pages). Tala: example tasks all levels (5 pages).
+- SU (Stockholm University, test maker): vägledning för samtalsledare kurs D; uppföljning D6 & D7 (2024) – Höra 24 items,
+  Läsa 38–39 items in two parts (Läsa A + B); teacher comments: reading time short for slow readers, students miss
+  bullet points in Skriva. https://www.su.se/nationella-prov-i-sfi/om-sfi-proven
+- Password-protected (via school): Skolverket bedömningsstöd "Samtal på gång, kurs D" (recorded + commented test talks).
