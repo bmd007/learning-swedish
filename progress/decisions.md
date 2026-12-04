@@ -248,3 +248,11 @@ Newest first. Write down anything that changes the plan, a preference, or a fact
   everything (one fixed track, no pause). Answers typed into the app afterwards (#/svar/<id>) so auto-grading and the
   learner model keep working. Tool: tools/paper_exam.py. Start with 1 reading (073) + 1 listening (059), review, then more
   (goal 3 + 3).
+
+## 2026-12-04 – After the real Swedex A2B1
+- Real reading was much harder than our generated reading mocks: options very close, no easy items, needs cross-referencing;
+  last part (sentence placement in a long text) ran out of time. → Future reading mocks: calibrate to the real exam, not
+  to our own: close distractors (all options mentioned in the text, one detail decides), longer Del 4 text, strict 60-min
+  timing with a time plan per part. Treat a score of ~27/30 on our mocks as "about the line" on the real test.
+- Speaking: the real examiner was neutral/uninvolved (normal in Swedex – examiners don't help). Future speaking mocks:
+  examiner voice gives no encouragement, no rephrasing.

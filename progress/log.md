@@ -550,3 +550,12 @@
 ## 2026-12-03 – 087 speaking mock: A2 solid pass, best so far
 - 036 (borderline) → 082 (A2) → micro lessons 083–086 → 087 (A2 solid, Del 2 B/Del 3 near B1).
 - **Next step:** exam 2026-12-04. 088 spare speaking mock. After the exam: ask how it went, then SFI D plan.
+
+## 2026-12-04 – Swedex A2B1 taken (real exam)
+- Learner's report: **reading very hard** – options very close, no easy A2 questions, had to double/triple check and
+  cross-reference; **no time for the last part** (sentences → places in a long text about tomtar: jultomte, gårdstomte …),
+  guessed in a hurry. **Listening and writing OK.** **Speaking not so OK** – mainly because the examiner was uninvolved.
+- Our mocks: official sample 070 = 22/30 (exactly B1 line, "harder than expected"); our own 068/073 = 27–28 → our reading
+  mocks were too easy vs the real exam (options not close enough). Timing on Del 4 never trained under real difficulty.
+- **Next step:** wait for the result. Then: reading at real difficulty (close options, cross-referencing) + timed Del 4;
+  SFI D plan.
