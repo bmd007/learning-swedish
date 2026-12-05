@@ -29,3 +29,7 @@ nt-access.txt
 tools/download/*
 !tools/download/*.sh
 !tools/download/*.ps1
+
+# Encrypted materials archives (local only)
+materials.zip
+materials.7z
